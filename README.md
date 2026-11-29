@@ -189,6 +189,23 @@ Real-time recognition of **15** ASL phrases via MediaPipe hand landmarks + XGBoo
 
 ---
 
+### ✦ GitHub Telemetry
+
+<div align="center">
+
+<!-- Adaptive M3 Expressive GitHub Analytics (auto-refreshed daily by GitHub Actions) -->
+<a href="https://github.com/shravnchandr?tab=repositories">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./github/analytics-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./github/analytics-light.svg">
+    <img alt="GitHub Analytics — 12-month contributions, 26-week heatmap, and top languages" src="./github/analytics-dark.svg" width="100%">
+  </picture>
+</a>
+
+</div>
+
+---
+
 ### ✦ Beyond the Models
 
 Accessibility is personal for me — a deaf childhood friend was routinely left out of conversations, which is what got me building sign-language systems in the first place. Projects like [Project Euphonia](https://sites.research.google/euphonia/about/) and [Project Relate](https://sites.research.google/relate/) are the kind of work I want to spend my career on. When I'm away from a terminal, I'm playing guitar or hunting for good 80s music.
