@@ -224,24 +224,41 @@ def render_analytics(data: dict, mode: str, t: dict) -> str:
     active_days, best_streak = compute_streaks(days)
     langs = summarize_languages(data['languages'])
 
-    # Build 26-week (182-day) heatmap grid
-    last_days = days[-182:]
-    # Pad front if needed so length is multiple of 7
-    while len(last_days) < 182:
+    # Build full 52-week (364-day) heatmap grid matching the 12-month stats above
+    last_days = days[-364:]
+    while len(last_days) < 364:
         last_days.insert(0, ('', 0, 0))
 
+    # Month labels across the 52 columns (placed where a new month starts, spaced ≥6 cols apart)
+    month_labels = []
+    last_mo = ''
+    last_col = -10
+    gx0, gy0 = 24, 140
+    cw, ch, gax, gay = 6, 9, 2, 3.5   # 52*6 + 51*2 = 414px exact (x=24..438), height = 84px
+    for col in range(52):
+        col_date = last_days[col * 7][0]
+        if col_date and len(col_date) >= 7:
+            ym = col_date[:7]
+            if ym != last_mo:
+                last_mo = ym
+                if col - last_col >= 6 and col <= 48:
+                    mo_abbr = datetime.strptime(col_date, '%Y-%m-%d').strftime('%b')
+                    mx = gx0 + col * (cw + gax)
+                    month_labels.append(
+                        f'<text x="{mx}" y="133" class="mono" font-size="9" font-weight="600" fill="{t["muted"]}">{mo_abbr}</text>'
+                    )
+                    last_col = col
+
     grid_rects = []
-    gx0, gy0 = 24, 128
-    cell, gap = 12, 4
-    for col in range(26):
+    for col in range(52):
         for row in range(7):
             idx = col * 7 + row
             _, level, _ = last_days[idx]
             level = max(0, min(4, int(level)))
-            cx = gx0 + col * (cell + gap)
-            cy = gy0 + row * (cell + gap)
+            cx = gx0 + col * (cw + gax)
+            cy = gy0 + row * (ch + gay)
             grid_rects.append(
-                f'<rect x="{cx}" y="{cy}" width="{cell}" height="{cell}" rx="3.5" fill="{t["heat"][level]}"/>'
+                f'<rect x="{cx}" y="{cy:.1f}" width="{cw}" height="{ch}" rx="2" fill="{t["heat"][level]}"/>'
             )
 
     # Legend squares
@@ -339,13 +356,14 @@ def render_analytics(data: dict, mode: str, t: dict) -> str:
     <text x="298" y="45" class="sans" font-size="10.5" font-weight="700" fill="{t['on_ter_c']}" opacity="0.86">active days · {best_streak}d best</text>
   </g>
 
-  <!-- 26-Week Jade Heatmap -->
+  <!-- 52-Week (12-Month) Jade Heatmap -->
   <g>
+    {chr(10).join("    " + m for m in month_labels)}
     {chr(10).join("    " + r for r in grid_rects)}
   </g>
 
   <!-- Heatmap Footer Legend -->
-  <text x="24" y="255" class="mono" font-size="10" font-weight="600" fill="{t['muted']}">26-week cadence · live via GitHub Actions</text>
+  <text x="24" y="255" class="mono" font-size="10" font-weight="600" fill="{t['muted']}">52-week heatmap · live via GitHub Actions</text>
   <text x="334" y="255" text-anchor="end" class="mono" font-size="9.5" fill="{t['muted']}">Less</text>
   {chr(10).join("  " + r for r in legend_rects)}
   <text x="417" y="255" class="mono" font-size="9.5" fill="{t['muted']}">More</text>

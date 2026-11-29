@@ -198,7 +198,7 @@ Real-time recognition of **15** ASL phrases via MediaPipe hand landmarks + XGBoo
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./github/analytics-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./github/analytics-light.svg">
-    <img alt="GitHub Analytics — 12-month contributions, 26-week heatmap, and top languages" src="./github/analytics-dark.svg" width="100%">
+    <img alt="GitHub Analytics — 12-month contributions, 52-week heatmap, and top languages" src="./github/analytics-dark.svg" width="100%">
   </picture>
 </a>
 
