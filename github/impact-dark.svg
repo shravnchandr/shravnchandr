@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 176" width="880" height="176" role="img" aria-label="At a Glance KPIs: 4 months shorter testing cycles at Bosch, 1 to 2 minute lookups with Valfred GenAI, 84 percent unseen-signer accuracy on ASL Guide">
+  <defs>
+        <clipPath id="clip-c0"><path d="M 30 0 H 254 Q 284 0 284 30 V 162 Q 284 176 270 176 H 30 Q 0 176 0 146 V 30 Q 0 0 30 0 Z"/></clipPath>
+    <clipPath id="clip-c1"><path d="M 312 0 H 552 Q 582 0 582 30 V 146 Q 582 176 552 176 H 328 Q 298 176 298 146 V 14 Q 298 0 312 0 Z"/></clipPath>
+    <clipPath id="clip-c2"><path d="M 626 0 H 866 Q 880 0 880 14 V 146 Q 880 176 850 176 H 626 Q 596 176 596 146 V 30 Q 596 0 626 0 Z"/></clipPath>
+    <style>
+      .sans { font-family: 'Roboto Flex','Google Sans','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; }
+      .mono { font-family: 'Fira Code','SF Mono',ui-monospace,Menlo,Consolas,monospace; }
+    </style>
+  </defs>
+  <g clip-path="url(#clip-c0)">
+    <path d="M 30 0 H 254 Q 284 0 284 30 V 162 Q 284 176 270 176 H 30 Q 0 176 0 146 V 30 Q 0 0 30 0 Z" fill="#07543E"/>
+    <g transform="translate(174, -36) scale(1.45)" opacity="0.11">
+      <path d="M50 2 C56 2 60 8 66 10 C72 12 78 9 83 14 C88 19 85 25 87 31 C89 37 95 41 95 47 C95 53 89 57 87 63 C85 69 88 75 83 80 C78 85 72 82 66 84 C60 86 56 92 50 92 C44 92 40 86 34 84 C28 82 22 85 17 80 C12 75 15 69 13 63 C11 57 5 53 5 47 C5 41 11 37 13 31 C15 25 12 19 17 14 C22 9 28 12 34 10 C40 8 44 2 50 2 Z" fill="#A6F7D8"/>
+    </g>
+    <rect x="20" y="18" width="184" height="24" rx="12" fill="rgba(0,0,0,0.24)"/>
+    <circle cx="32" cy="30" r="3.5" fill="#6CE5BA"/>
+    <text x="42" y="33.5" class="sans" font-size="10" font-weight="800" letter-spacing="0.5" fill="#A6F7D8">BOSCH · PRODUCTION ML</text>
+
+    <text x="20" y="88" class="sans" font-size="38" font-weight="900" letter-spacing="-1.4" fill="#A6F7D8">4 months</text>
+    <text x="20" y="112" class="sans" font-size="13" font-weight="700" fill="#A6F7D8">shorter testing cycles</text>
+    <text x="20" y="129" class="sans" font-size="12" font-weight="600" fill="#A6F7D8" opacity="0.88">est. €300K+ annual savings</text>
+
+    <line x1="20" y1="143" x2="264" y2="143" stroke="#A6F7D8" stroke-opacity="0.18" stroke-width="1"/>
+    <text x="20" y="161" class="mono" font-size="10.5" font-weight="600" fill="#A6F7D8" opacity="0.90">Autoencoder anomaly · 40+ TB</text>
+  </g>
+  <g clip-path="url(#clip-c1)">
+    <path d="M 312 0 H 552 Q 582 0 582 30 V 146 Q 582 176 552 176 H 328 Q 298 176 298 146 V 14 Q 298 0 312 0 Z" fill="#6E3906"/>
+    <g transform="translate(472, -36) scale(1.45)" opacity="0.11">
+      <path d="M50 8 C64 8 74 16 74 28 C86 28 94 38 94 50 C94 64 84 74 72 74 C72 86 62 94 50 94 C36 94 26 84 26 72 C14 72 6 62 6 50 C6 36 16 26 28 26 C28 14 38 8 50 8 Z" fill="#FFDCC2"/>
+    </g>
+    <rect x="318" y="18" width="184" height="24" rx="12" fill="rgba(0,0,0,0.24)"/>
+    <circle cx="330" cy="30" r="3.5" fill="#FFB77C"/>
+    <text x="340" y="33.5" class="sans" font-size="10" font-weight="800" letter-spacing="0.5" fill="#FFDCC2">BOSCH · APPLIED GENAI</text>
+
+    <text x="318" y="88" class="sans" font-size="38" font-weight="900" letter-spacing="-1.4" fill="#FFDCC2">1–2 min</text>
+    <text x="318" y="112" class="sans" font-size="13" font-weight="700" fill="#FFDCC2">per natural-language lookup</text>
+    <text x="318" y="129" class="sans" font-size="12" font-weight="600" fill="#FFDCC2" opacity="0.88">down from 10–15 min · ~81%</text>
+
+    <line x1="318" y1="143" x2="562" y2="143" stroke="#FFDCC2" stroke-opacity="0.18" stroke-width="1"/>
+    <text x="318" y="161" class="mono" font-size="10.5" font-weight="600" fill="#FFDCC2" opacity="0.90">Valfred multi-agent SQL · Databricks</text>
+  </g>
+  <g clip-path="url(#clip-c2)">
+    <path d="M 626 0 H 866 Q 880 0 880 14 V 146 Q 880 176 850 176 H 626 Q 596 176 596 146 V 30 Q 596 0 626 0 Z" fill="#004C72"/>
+    <g transform="translate(770, -36) scale(1.45)" opacity="0.11">
+      <path d="M50 3 L60 15 L76 11 L79 27 L94 33 L88 48 L96 62 L82 71 L82 87 L66 86 L56 97 L44 87 L28 90 L24 75 L9 70 L14 55 L4 42 L18 33 L18 17 L34 18 L44 6 Z" fill="#CBE7FF"/>
+    </g>
+    <rect x="616" y="18" width="198" height="24" rx="12" fill="rgba(0,0,0,0.24)"/>
+    <circle cx="628" cy="30" r="3.5" fill="#89CEFF"/>
+    <text x="638" y="33.5" class="sans" font-size="10" font-weight="800" letter-spacing="0.5" fill="#CBE7FF">ACCESSIBLE AI · LIVE APP</text>
+
+    <text x="616" y="88" class="sans" font-size="38" font-weight="900" letter-spacing="-1.4" fill="#CBE7FF">84%</text>
+    <text x="616" y="112" class="sans" font-size="13" font-weight="700" fill="#CBE7FF">unseen signers · 36 classes</text>
+    <text x="616" y="129" class="sans" font-size="12" font-weight="600" fill="#CBE7FF" opacity="0.88">31/31 Gemini eval · 462 tests</text>
+
+    <line x1="616" y1="143" x2="860" y2="143" stroke="#CBE7FF" stroke-opacity="0.18" stroke-width="1"/>
+    <text x="616" y="161" class="mono" font-size="10.5" font-weight="600" fill="#CBE7FF" opacity="0.90">ASL Guide · Cloud Run · ONNX</text>
+  </g>
+</svg>

@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 280" width="880" height="280" role="img" aria-label="Shravan Chandra — Machine Learning Engineer: Production ML, Applied GenAI, Accessible AI">
+  <defs>
+    <clipPath id="clip-hero"><rect x="0" y="0" width="570" height="280" rx="32"/></clipPath>
+    <clipPath id="clip-stage"><rect x="584" y="0" width="296" height="280" rx="32"/></clipPath>
+    <radialGradient id="bloom-a" cx="15%" cy="15%" r="60%">
+      <stop offset="0%" stop-color="#00946C" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#00946C" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bloom-b" cx="92%" cy="88%" r="55%">
+      <stop offset="0%" stop-color="#E0721E" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#E0721E" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="stage-glow" cx="50%" cy="52%" r="50%">
+      <stop offset="0%" stop-color="#6CE5BA" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#6CE5BA" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M 22 0 L 0 0 0 22" fill="none" stroke="rgba(108,229,186,0.10)" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="conf-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6CE5BA"/>
+      <stop offset="100%" stop-color="#FFB77C"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: 'Roboto Flex','Google Sans','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; }
+      .mono { font-family: 'Fira Code','SF Mono',ui-monospace,Menlo,Consolas,monospace; }
+      @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.42; } }
+      @keyframes float { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(-5px); } }
+      .dot-pulse { animation: pulse 2s ease-in-out infinite; }
+      .deco-float { animation: float 9s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .dot-pulse, .deco-float { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <!-- Left: M3 Expressive Focal Identity Card -->
+  <g clip-path="url(#clip-hero)">
+    <rect x="0" y="0" width="570" height="280" fill="#D5F2E4"/>
+    <rect x="0" y="0" width="570" height="280" fill="url(#bloom-a)"/>
+    <rect x="0" y="0" width="570" height="280" fill="url(#bloom-b)"/>
+    <!-- Floating M3 organic shapes (outer group positions, inner group animates) -->
+    <g transform="translate(408,-42) scale(1.9)" opacity="0.12">
+      <g class="deco-float"><path d="M50 2 C56 2 60 8 66 10 C72 12 78 9 83 14 C88 19 85 25 87 31 C89 37 95 41 95 47 C95 53 89 57 87 63 C85 69 88 75 83 80 C78 85 72 82 66 84 C60 86 56 92 50 92 C44 92 40 86 34 84 C28 82 22 85 17 80 C12 75 15 69 13 63 C11 57 5 53 5 47 C5 41 11 37 13 31 C15 25 12 19 17 14 C22 9 28 12 34 10 C40 8 44 2 50 2 Z" fill="#006C51"/></g>
+    </g>
+    <g transform="translate(-38,188) scale(1.25)" opacity="0.12">
+      <path d="M50 8 C64 8 74 16 74 28 C86 28 94 38 94 50 C94 64 84 74 72 74 C72 86 62 94 50 94 C36 94 26 84 26 72 C14 72 6 62 6 50 C6 36 16 26 28 26 C28 14 38 8 50 8 Z" fill="#A64B00"/>
+    </g>
+  </g>
+  <rect x="0.75" y="0.75" width="568.5" height="278.5" rx="31.25" fill="none" stroke="#A3DEC5" stroke-width="1.5"/>
+
+  <!-- Status Pill -->
+  <rect x="28" y="26" width="330" height="30" rx="15" fill="rgba(255,255,255,0.82)" stroke="#A3DEC5" stroke-width="1"/>
+  <rect x="33" y="31" width="60" height="20" rx="10" fill="#006C51"/>
+  <circle class="dot-pulse" cx="44" cy="41" r="3" fill="#FFFFFF"/>
+  <text x="52" y="44.5" class="sans" font-size="9.5" font-weight="800" letter-spacing="0.8" fill="#FFFFFF">OPEN</text>
+  <text x="103" y="45" class="sans" font-size="11.5" font-weight="700" fill="#09291E">Part-time Jan 2027 · Full-time Jul 2027</text>
+
+  <!-- Expressive Display Name -->
+  <text x="28" y="114" class="sans" font-size="48" font-weight="900" letter-spacing="-1.6" fill="#09291E">Shravan <tspan font-weight="700" fill="#006C51">Chandra</tspan></text>
+  <text x="29" y="142" class="sans" font-size="15.5" font-weight="700" letter-spacing="-0.15" fill="#275142">Machine Learning Engineer · UBC MDS ’27 · Ex-Senior ML @ Bosch</text>
+
+  <!-- 3 Tonal Domain Chips -->
+  <g transform="translate(28, 162)">
+    <rect x="0" y="0" width="132" height="30" rx="15" fill="rgba(255,255,255,0.82)" stroke="rgba(0,60,44,0.14)" stroke-width="1"/>
+    <circle cx="15" cy="15" r="5" fill="#006C51"/>
+    <text x="27" y="19.5" class="sans" font-size="12.5" font-weight="800" fill="#002117">Production ML</text>
+
+    <rect x="140" y="0" width="130" height="30" rx="15" fill="#FFDCC2" stroke="rgba(0,60,44,0.14)" stroke-width="1"/>
+    <circle cx="155" cy="15" r="5" fill="#A64B00"/>
+    <text x="167" y="19.5" class="sans" font-size="12.5" font-weight="800" fill="#361700">Applied GenAI</text>
+
+    <rect x="278" y="0" width="128" height="30" rx="15" fill="#CBE6FF" stroke="rgba(0,60,44,0.14)" stroke-width="1"/>
+    <circle cx="293" cy="15" r="5" fill="#006494"/>
+    <text x="305" y="19.5" class="sans" font-size="12.5" font-weight="800" fill="#001E30">Accessible AI</text>
+  </g>
+
+  <!-- Tagline with signature wavy underline -->
+  <text x="29" y="236" class="sans" font-size="16" font-weight="800" letter-spacing="-0.2" fill="#09291E">I build AI that <tspan font-style="italic">actually works</tspan> for the people who need it.</text>
+  <path d="M136 244 C 156 239, 178 247, 198 242 S 230 246, 245 241" fill="none" stroke="#A64B00" stroke-width="3.2" stroke-linecap="round"/>
+
+  <!-- Right: Live ASL Landmark Telemetry Studio Card -->
+  <g clip-path="url(#clip-stage)">
+    <rect x="584" y="0" width="296" height="280" fill="#10251E"/>
+    <rect x="584" y="0" width="296" height="280" fill="url(#grid)"/>
+    <rect x="584" y="0" width="296" height="280" fill="url(#stage-glow)"/>
+  </g>
+  <rect x="584.75" y="0.75" width="294.5" height="278.5" rx="31.25" fill="none" stroke="#A3DEC5" stroke-width="1.5"/>
+
+  <!-- Top Telemetry Header -->
+  <rect x="602" y="18" width="170" height="24" rx="12" fill="rgba(108,229,186,0.13)"/>
+  <circle class="dot-pulse" cx="614" cy="30" r="3.5" fill="#52E09B"/>
+  <text x="624" y="33.5" class="mono" font-size="9.5" font-weight="700" letter-spacing="0.4" fill="#6CE5BA">ASL GUIDE · 21 PTS</text>
+  <rect x="782" y="18" width="80" height="24" rx="12" fill="rgba(255,255,255,0.08)"/>
+  <text x="822" y="33.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#C7DCD2">ON-DEVICE</text>
+
+  <!-- 21-Landmark Hand Skeleton -->
+  <g transform="translate(596, 52) scale(2.72)">
+    <g transform="translate(-26, -63)">
+      <polygon points="50,112 36,104 40,96 48,95 56,96 64,98" fill="#6CE5BA" fill-opacity="0.16"/>
+      <line x1="50" y1="112" x2="36" y2="104" stroke="#6CE5BA" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.92"/>
+      <line x1="36" y1="104" x2="40" y2="102" stroke="#6CE5BA" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.92"/>
+      <line x1="40" y1="102" x2="46" y2="101" stroke="#6CE5BA" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.92"/>
+      <line x1="46" y1="101" x2="52" y2="101" stroke="#6CE5BA" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.92"/>
+      <line x1="50" y1="112" x2="40" y2="96" stroke="#6CE5BA" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.92"/>
+      <line x1="40" y1="96" x2="40" y2="86" stroke="#6CE5BA" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.92"/>
+      <line x1="40" y1="86" x2="40" y2="78" stroke="#6CE5BA" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.92"/>
+      <line x1="40" y1="78" x2="40" y2="71" stroke="#6CE5BA" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.92"/>
+      <line x1="40" y1="96" x2="48" y2="95" stroke="#6CE5BA" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.92"/>
+      <line x1="48" y1="95" x2="48" y2="85" stroke="#6CE5BA" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.92"/>
+      <line x1="48" y1="85" x2="48" y2="77" stroke="#6CE5BA" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.92"/>
+      <line x1="48" y1="77" x2="48" y2="70" stroke="#6CE5BA" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.92"/>
+      <line x1="48" y1="95" x2="56" y2="96" stroke="#6CE5BA" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.92"/>
+      <line x1="56" y1="96" x2="56" y2="86" stroke="#6CE5BA" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.92"/>
+      <line x1="56" y1="86" x2="56" y2="78" stroke="#6CE5BA" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.92"/>
+      <line x1="56" y1="78" x2="56" y2="71" stroke="#6CE5BA" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.92"/>
+      <line x1="56" y1="96" x2="64" y2="98" stroke="#6CE5BA" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.92"/>
+      <line x1="50" y1="112" x2="64" y2="98" stroke="#6CE5BA" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.92"/>
+      <line x1="64" y1="98" x2="64" y2="88" stroke="#6CE5BA" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.92"/>
+      <line x1="64" y1="88" x2="64" y2="80" stroke="#6CE5BA" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.92"/>
+      <line x1="64" y1="80" x2="64" y2="73" stroke="#6CE5BA" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.92"/>
+      <circle cx="50" cy="112" r="1.35" fill="#6CE5BA"/>
+      <circle cx="36" cy="104" r="1.35" fill="#6CE5BA"/>
+      <circle cx="40" cy="102" r="1.35" fill="#6CE5BA"/>
+      <circle cx="46" cy="101" r="1.35" fill="#6CE5BA"/>
+      <circle cx="52" cy="101" r="2.2" fill="#FFB77C"/>
+      <circle cx="40" cy="96" r="1.35" fill="#6CE5BA"/>
+      <circle cx="40" cy="86" r="1.35" fill="#6CE5BA"/>
+      <circle cx="40" cy="78" r="1.35" fill="#6CE5BA"/>
+      <circle cx="40" cy="71" r="2.2" fill="#FFB77C"/>
+      <circle cx="48" cy="95" r="1.35" fill="#6CE5BA"/>
+      <circle cx="48" cy="85" r="1.35" fill="#6CE5BA"/>
+      <circle cx="48" cy="77" r="1.35" fill="#6CE5BA"/>
+      <circle cx="48" cy="70" r="2.2" fill="#FFB77C"/>
+      <circle cx="56" cy="96" r="1.35" fill="#6CE5BA"/>
+      <circle cx="56" cy="86" r="1.35" fill="#6CE5BA"/>
+      <circle cx="56" cy="78" r="1.35" fill="#6CE5BA"/>
+      <circle cx="56" cy="71" r="2.2" fill="#FFB77C"/>
+      <circle cx="64" cy="98" r="1.35" fill="#6CE5BA"/>
+      <circle cx="64" cy="88" r="1.35" fill="#6CE5BA"/>
+      <circle cx="64" cy="80" r="1.35" fill="#6CE5BA"/>
+      <circle cx="64" cy="73" r="2.2" fill="#FFB77C"/>
+    </g>
+  </g>
+
+  <!-- Right Prediction Readout inside Stage -->
+  <g transform="translate(746, 62)">
+    <text x="0" y="10" class="mono" font-size="9" font-weight="700" letter-spacing="1.2" fill="#9AB2A6">PREDICTION</text>
+    <!-- Signature M3 Expressive Squircle Prediction Badge -->
+    <rect x="0" y="18" width="114" height="96" rx="30" fill="#FFB77C"/>
+    <text x="57" y="84" text-anchor="middle" class="sans" font-size="54" font-weight="900" fill="#3B1D00">B</text>
+    <text x="0" y="134" class="mono" font-size="9" font-weight="600" fill="#C7DCD2">confidence</text>
+    <text x="114" y="134" text-anchor="end" class="mono" font-size="9.5" font-weight="700" fill="#6CE5BA">95.2%</text>
+    <rect x="0" y="141" width="114" height="6" rx="3" fill="rgba(255,255,255,0.12)"/>
+    <rect x="0" y="141" width="108" height="6" rx="3" fill="url(#conf-grad)"/>
+    <text x="0" y="162" class="mono" font-size="9" fill="#9AB2A6">TF.js · ONNX Web</text>
+  </g>
+
+  <!-- Bottom Stage Status Pill -->
+  <rect x="602" y="242" width="260" height="22" rx="11" fill="rgba(255,255,255,0.08)"/>
+  <text x="614" y="256.5" class="mono" font-size="9.5" font-weight="600" fill="#E8F4EE">SIGNING: B · ZERO FRAMES UPLOADED</text>
+</svg>
