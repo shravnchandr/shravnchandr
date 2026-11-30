@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 286" width="880" height="286" role="img" aria-label="Career line map: Goldman Sachs intern 2021, Bosch Software Developer 2021–2023, ML Engineer 2023–2024, Senior ML Engineer 2025–2026, now Master of Data Science at UBC until June 2027.">
+<style>.s{font-family:'Helvetica Neue',Helvetica,Arial,sans-serif}.m{font-family:'Fira Code','SF Mono',ui-monospace,Menlo,Consolas,monospace}</style>
+<rect x="30.0" y="78" width="176.0" height="8" fill="#00873c"/>
+<rect x="206.0" y="62" width="176.0" height="8" fill="#ff6319"/>
+<rect x="382.0" y="62" width="176.0" height="8" fill="#ff6319"/>
+<rect x="382.0" y="30" width="176.0" height="8" fill="#0062cf"/>
+<rect x="558.0" y="46" width="176.0" height="8" fill="#b933ad"/>
+<rect x="558.0" y="62" width="176.0" height="8" fill="#ff6319"/>
+<rect x="558.0" y="30" width="176.0" height="8" fill="#0062cf"/>
+<rect x="734.0" y="30" width="140.0" height="8" fill="#0062cf" opacity="0.35"/>
+<rect x="734.0" y="46" width="140.0" height="8" fill="#b933ad" opacity="0.35"/>
+<rect x="734.0" y="62" width="140.0" height="8" fill="#ff6319" opacity="0.35"/>
+<rect x="21.0" y="73" width="18" height="18" rx="9" fill="#ffffff" stroke="#0a0a0a" stroke-width="3"/>
+<circle cx="29.0" cy="122" r="9.0" fill="#00873c"/><text x="29.0" y="125.87" class="s" font-size="11.2" font-weight="700" fill="#ffffff" text-anchor="middle">S</text>
+<text x="20.0" y="156" class="s" font-size="11" font-weight="700" fill="#949494" text-anchor="start">Jan–Jul 2021</text>
+<text x="20.0" y="178" class="s" font-size="13.5" font-weight="700" fill="#f2f2f2" text-anchor="start" letter-spacing="-0.2">Junior Analyst (Intern)</text>
+<text x="20.0" y="196" class="s" font-size="12" font-weight="400" fill="#cccccc" text-anchor="start">Goldman Sachs</text>
+<text x="20.0" y="222" class="s" font-size="11.5" font-weight="400" fill="#cccccc" text-anchor="start">Trade bookings 65% faster:</text>
+<text x="20.0" y="238" class="s" font-size="11.5" font-weight="400" fill="#cccccc" text-anchor="start">automated booking verification.</text>
+<rect x="197.0" y="57" width="18" height="34" rx="9" fill="#ffffff" stroke="#0a0a0a" stroke-width="3"/>
+<circle cx="205.0" cy="122" r="9.0" fill="#ff6319"/><text x="205.0" y="125.87" class="s" font-size="11.2" font-weight="700" fill="#0a0a0a" text-anchor="middle">D</text>
+<circle cx="226.0" cy="122" r="9.0" fill="#00873c"/><text x="226.0" y="125.87" class="s" font-size="11.2" font-weight="700" fill="#ffffff" text-anchor="middle">S</text>
+<text x="196.0" y="156" class="s" font-size="11" font-weight="700" fill="#949494" text-anchor="start">Aug 2021 – Aug 2023</text>
+<text x="196.0" y="178" class="s" font-size="14.5" font-weight="700" fill="#f2f2f2" text-anchor="start" letter-spacing="-0.2">Software Developer</text>
+<text x="196.0" y="196" class="s" font-size="12" font-weight="400" fill="#cccccc" text-anchor="start">Bosch</text>
+<text x="196.0" y="222" class="s" font-size="11.5" font-weight="400" fill="#cccccc" text-anchor="start">45% less manual analysis</text>
+<text x="196.0" y="238" class="s" font-size="11.5" font-weight="400" fill="#cccccc" text-anchor="start">for 25+ engineers.</text>
+<rect x="373.0" y="25" width="18" height="50" rx="9" fill="#ffffff" stroke="#0a0a0a" stroke-width="3"/>
+<circle cx="381.0" cy="122" r="9.0" fill="#0062cf"/><text x="381.0" y="125.87" class="s" font-size="11.2" font-weight="700" fill="#ffffff" text-anchor="middle">M</text>
+<circle cx="402.0" cy="122" r="9.0" fill="#ff6319"/><text x="402.0" y="125.87" class="s" font-size="11.2" font-weight="700" fill="#0a0a0a" text-anchor="middle">D</text>
+<text x="372.0" y="156" class="s" font-size="11" font-weight="700" fill="#949494" text-anchor="start">Aug 2023 – Dec 2024</text>
+<text x="372.0" y="178" class="s" font-size="14.5" font-weight="700" fill="#f2f2f2" text-anchor="start" letter-spacing="-0.2">ML Engineer</text>
+<text x="372.0" y="196" class="s" font-size="12" font-weight="400" fill="#cccccc" text-anchor="start">Bosch</text>
+<text x="372.0" y="222" class="s" font-size="11.5" font-weight="400" fill="#cccccc" text-anchor="start">Errors predicted 30 s ahead</text>
+<text x="372.0" y="238" class="s" font-size="11.5" font-weight="400" fill="#cccccc" text-anchor="start">at 0.92 recall; drift detection.</text>
+<rect x="549.0" y="25" width="18" height="50" rx="9" fill="#ffffff" stroke="#0a0a0a" stroke-width="3"/>
+<circle cx="557.0" cy="122" r="9.0" fill="#0062cf"/><text x="557.0" y="125.87" class="s" font-size="11.2" font-weight="700" fill="#ffffff" text-anchor="middle">M</text>
+<circle cx="578.0" cy="122" r="9.0" fill="#b933ad"/><text x="578.0" y="125.87" class="s" font-size="11.2" font-weight="700" fill="#ffffff" text-anchor="middle">G</text>
+<circle cx="599.0" cy="122" r="9.0" fill="#ff6319"/><text x="599.0" y="125.87" class="s" font-size="11.2" font-weight="700" fill="#0a0a0a" text-anchor="middle">D</text>
+<text x="548.0" y="156" class="s" font-size="11" font-weight="700" fill="#949494" text-anchor="start">Jan 2025 – Jun 2026</text>
+<text x="548.0" y="178" class="s" font-size="14.5" font-weight="700" fill="#f2f2f2" text-anchor="start" letter-spacing="-0.2">Senior ML Engineer</text>
+<text x="548.0" y="196" class="s" font-size="12" font-weight="400" fill="#cccccc" text-anchor="start">Bosch</text>
+<text x="548.0" y="222" class="s" font-size="11.5" font-weight="400" fill="#cccccc" text-anchor="start">4-month shorter testing cycles;</text>
+<text x="548.0" y="238" class="s" font-size="11.5" font-weight="400" fill="#cccccc" text-anchor="start">Valfred, 10–15 → 1–2 min.</text>
+<rect x="725.0" y="25" width="18" height="50" rx="9" fill="#ffffff" stroke="#0a0a0a" stroke-width="3"/>
+<rect x="725.0" y="25" width="18" height="50" rx="9" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="1" transform="translate(0,0)"/>
+<circle cx="733.0" cy="122" r="9.0" fill="#0062cf"/><text x="733.0" y="125.87" class="s" font-size="11.2" font-weight="700" fill="#ffffff" text-anchor="middle">M</text>
+<circle cx="754.0" cy="122" r="9.0" fill="#b933ad"/><text x="754.0" y="125.87" class="s" font-size="11.2" font-weight="700" fill="#ffffff" text-anchor="middle">G</text>
+<circle cx="775.0" cy="122" r="9.0" fill="#ff6319"/><text x="775.0" y="125.87" class="s" font-size="11.2" font-weight="700" fill="#0a0a0a" text-anchor="middle">D</text>
+<rect x="789.0" y="113" width="38" height="18" rx="2" fill="#00873c"/>
+<text x="808.0" y="126" class="s" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="0.8">NOW</text>
+<text x="724.0" y="156" class="s" font-size="11" font-weight="700" fill="#949494" text-anchor="start">Aug 2026 – Jun 2027</text>
+<text x="724.0" y="178" class="s" font-size="13.5" font-weight="700" fill="#f2f2f2" text-anchor="start" letter-spacing="-0.2">Master of Data Science</text>
+<text x="724.0" y="196" class="s" font-size="12" font-weight="400" fill="#cccccc" text-anchor="start">UBC · Vancouver</text>
+<text x="724.0" y="222" class="s" font-size="11.5" font-weight="400" fill="#cccccc" text-anchor="start">Now · graduating June 2027.</text>
+<text x="724.0" y="238" class="s" font-size="11.5" font-weight="400" fill="#cccccc" text-anchor="start">Part-time roles from Jan 2027.</text>
+</svg>

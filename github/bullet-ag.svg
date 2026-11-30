@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 46 26" width="46" height="26" role="img" aria-label="Transfer: lines A and G">
+<style>.s{font-family:'Helvetica Neue',Helvetica,Arial,sans-serif}.m{font-family:'Fira Code','SF Mono',ui-monospace,Menlo,Consolas,monospace}</style>
+<rect x="2" y="0" width="42" height="26" rx="13" fill="#ffffff" stroke="#0a0a0a" stroke-width="3"/>
+<circle cx="14.0" cy="13" r="8.0" fill="#fccc0a"/><text x="14.0" y="16.44" class="s" font-size="9.9" font-weight="700" fill="#0a0a0a" text-anchor="middle">A</text>
+<circle cx="32.0" cy="13" r="8.0" fill="#b933ad"/><text x="32.0" y="16.44" class="s" font-size="9.9" font-weight="700" fill="#ffffff" text-anchor="middle">G</text>
+</svg>

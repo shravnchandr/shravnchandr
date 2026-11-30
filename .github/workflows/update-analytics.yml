@@ -1,4 +1,4 @@
-name: Update M3E GitHub Analytics
+name: Update GitHub analytics card
 
 on:
   schedule:
@@ -15,7 +15,7 @@ jobs:
       - name: Checkout profile repo
         uses: actions/checkout@v4
 
-      - name: Generate M3E analytics SVGs
+      - name: Generate analytics SVGs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: ${{ github.repository_owner }}
@@ -27,6 +27,6 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add github/analytics-dark.svg github/analytics-light.svg
           if ! git diff --cached --quiet; then
-            git commit -m "chore: refresh M3E GitHub analytics SVGs"
+            git commit -m "chore: refresh GitHub analytics card"
             git push
           fi
