@@ -13,7 +13,7 @@ portfolio's honest caveats, such as "on people it never saw", "in beta" and "est
 | README part | Comes from (portfolio) |
 |---|---|
 | Hero sign (`hero.svg`) | `html/hero.html`: status badge, routes, intro, hiring board |
-| 1 · At a Glance (`impact-*.svg`) | `html/impact.html` tiles |
+| 1 · At a Glance (`glance-*.svg`) | `html/impact.html` tiles |
 | 2 · Experience (`line-*.svg` + details) | `html/story.html` |
 | 3 · Selected Work | `html/work.html` case summaries |
 | 4 · Research | `html/research.html` |
@@ -33,7 +33,7 @@ GITHUB_TOKEN=$(gh auth token) python3 github/update_analytics.py   # analytics c
 All text content of the SVGs lives in the dicts in `build_profile.py`: `SECTIONS`,
 `TILES`, `STOPS`, `STACK`, `BUTTONS`. SVG text doesn't wrap, so lines are split by hand.
 `text_w()` only estimates widths, so render and look after any copy change.
-`.github/workflows/update-analytics.yml` refreshes `analytics-*.svg` daily at 06:00 UTC
+`.github/workflows/update-analytics.yml` refreshes `activity-*.svg` daily at 06:00 UTC
 and commits only when they change.
 
 To preview: `gh api markdown -f mode=gfm -f context=shravnchandr/shravnchandr -f text="$(cat README.md)"`,

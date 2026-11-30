@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Generate the daily GitHub analytics card (analytics-dark.svg / analytics-light.svg) in the
+"""Generate the daily GitHub analytics card (activity-dark.svg / activity-light.svg) in the
 portfolio's NYC Subway signage design.
 
-Writes analytics-dark.svg and analytics-light.svg into the same directory as this script.
+Writes activity-dark.svg and activity-light.svg into the same directory as this script.
 - In GitHub Actions: reads GITHUB_TOKEN and queries GitHub GraphQL API (100% live, no rate limits).
 - Locally with --from-cache: reads /tmp/gh_stats.json + /tmp/gh_contrib.html for offline preview.
 Standard library only — zero external dependencies.
@@ -269,7 +269,7 @@ def main():
         data = fetch_graphql(token)
 
     for mode, tokens in THEMES.items():
-        out_path = OUT_DIR / f'analytics-{mode}.svg'
+        out_path = OUT_DIR / f'activity-{mode}.svg'
         out_path.write_text(render_analytics(data, mode, tokens))
         print(f'Wrote {out_path} ({data["total_contributions"]} contributions, {data["own_repos"]} repos)')
 

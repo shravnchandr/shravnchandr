@@ -228,7 +228,7 @@ def linemap(th):
     b = []
     # Stripes between consecutive stops for the lines they share
     for i in range(len(STOPS) - 1):
-        shared = set(STOPS[i][3]) & set(STOPS[i + 1][3])
+        shared = [k for k in ORDER if k in STOPS[i][3] and k in STOPS[i + 1][3]]   # fixed order: stable SVGs
         for k in shared:
             stroke = f' stroke="{th["outline"]}" stroke-width="1"' if th['outline'] != 'none' else ''
             b.append(f'<rect x="{xs[i]}" y="{ty[k] - 4}" width="{xs[i + 1] - xs[i]}" height="8" fill="{ROUTES[TRACKS[k]][0]}"{stroke}/>')
@@ -355,7 +355,7 @@ def main():
         write(f'bullet-{name}.svg', route_bullet(letters))
     write('hero.svg', hero())
     for mode, th in THEMES.items():
-        write(f'impact-{mode}.svg', impact(th))
+        write(f'glance-{mode}.svg', impact(th))
         write(f'line-{mode}.svg', linemap(th))
         write(f'stack-{mode}.svg', stack(th))
         for n in SECTIONS:

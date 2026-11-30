@@ -2,11 +2,11 @@
 <style>.s{font-family:'Helvetica Neue',Helvetica,Arial,sans-serif}.m{font-family:'Fira Code','SF Mono',ui-monospace,Menlo,Consolas,monospace}</style>
 <rect x="30.0" y="78" width="176.0" height="8" fill="#00873c"/>
 <rect x="206.0" y="62" width="176.0" height="8" fill="#ff6319"/>
-<rect x="382.0" y="62" width="176.0" height="8" fill="#ff6319"/>
 <rect x="382.0" y="30" width="176.0" height="8" fill="#0062cf"/>
+<rect x="382.0" y="62" width="176.0" height="8" fill="#ff6319"/>
+<rect x="558.0" y="30" width="176.0" height="8" fill="#0062cf"/>
 <rect x="558.0" y="46" width="176.0" height="8" fill="#b933ad"/>
 <rect x="558.0" y="62" width="176.0" height="8" fill="#ff6319"/>
-<rect x="558.0" y="30" width="176.0" height="8" fill="#0062cf"/>
 <rect x="734.0" y="30" width="140.0" height="8" fill="#0062cf" opacity="0.35"/>
 <rect x="734.0" y="46" width="140.0" height="8" fill="#b933ad" opacity="0.35"/>
 <rect x="734.0" y="62" width="140.0" height="8" fill="#ff6319" opacity="0.35"/>

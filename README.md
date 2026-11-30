@@ -22,8 +22,8 @@
 
 <a href="https://shravnchandr.github.io/#work">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./github/impact-dark.svg">
-    <img src="./github/impact-light.svg" width="100%" alt="At a glance: predictive maintenance at Bosch shortened testing cycles by 4 months, an estimated €300K+ a year; Valfred cut data lookups to 1–2 minutes from 10–15; ASL Guide recognizes fingerspelling at 84% accuracy on people it never saw.">
+    <source media="(prefers-color-scheme: dark)" srcset="./github/glance-dark.svg">
+    <img src="./github/glance-light.svg" width="100%" alt="At a glance: predictive maintenance at Bosch shortened testing cycles by 4 months, an estimated €300K+ a year; Valfred cut data lookups to 1–2 minutes from 10–15; ASL Guide recognizes fingerspelling at 84% accuracy on people it never saw.">
   </picture>
 </a>
 
@@ -144,8 +144,8 @@ ResNet50 transfer learning on fundus images (EyePACS → APTOS): **0.96** quadra
 
 <a href="https://github.com/shravnchandr?tab=repositories">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./github/analytics-dark.svg">
-    <img src="./github/analytics-light.svg" width="100%" alt="GitHub activity over the last 12 months: contributions, original repositories, active days and top languages. Refreshed daily.">
+    <source media="(prefers-color-scheme: dark)" srcset="./github/activity-dark.svg">
+    <img src="./github/activity-light.svg" width="100%" alt="GitHub activity over the last 12 months: contributions, original repositories, active days and top languages. Refreshed daily.">
   </picture>
 </a>
 
