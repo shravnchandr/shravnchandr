@@ -98,7 +98,7 @@ def hero():
     # Availability tag (green enamel, like the portfolio's OPEN badge)
     b.append(f'<rect x="36" y="38" width="50" height="20" rx="2" fill="{ROUTES["green"][0]}"/>')
     b.append(t(61, 52, 'OPEN', 11, '#ffffff', 700, 'middle', ls=0.9))
-    b.append(t(98, 52.5, 'PART-TIME FROM JAN 2027 · FULL-TIME FROM JULY 2027', 12, SIGN['text'], 700, ls=0.6))
+    b.append(t(98, 52.5, 'FULL-TIME FROM JULY 2027', 12, SIGN['text'], 700, ls=0.6))
     b.append(t(34, 126, 'Shravan Chandra', 58, SIGN['text'], 700, ls=-1.6))
     b.append(t(36, 162, 'Machine Learning Engineer', 21, SIGN['text'], 500))
     x = 36
@@ -115,7 +115,7 @@ def hero():
     b.append(f'<rect x="{bx - 22}" y="36" width="1" height="238" fill="{SIGN["line"]}"/>')
     b.append(t(bx, 52, 'HIRING INFORMATION', 11, SIGN['dim'], 700, ls=1.1))
     rows = (('BASED IN', 'Vancouver, BC', 'Relocation in Canada & the US, or remote'),
-            ('LOOKING FOR', 'ML Engineer or Data Scientist', 'Part-time Jan 2027 · full-time July 2027'),
+            ('LOOKING FOR', 'ML Engineer or Data Scientist', 'Full-time from July 2027'),
             ('WORK AUTHORIZATION', 'Eligible to work in Canada', 'PGWP-eligible · no sponsorship needed'))
     y = 86
     for dt, dd, sub in rows:
@@ -124,7 +124,7 @@ def hero():
         b.append(t(bx, y + 39, sub, 11.5, SIGN['dim']))
         y += 64
     return svg(W, H, '\n'.join(b), 'Shravan Chandra, Machine Learning Engineer: Production ML, Applied GenAI, '
-               'Accessible AI. Open to roles part-time from January 2027 and full-time from July 2027; based in '
+               'Accessible AI. Open to full-time roles from July 2027; based in '
                'Vancouver, eligible to work in Canada.')
 
 
@@ -215,7 +215,7 @@ STOPS = (
     ('Jan 2025 – Jun 2026', 'Senior ML Engineer', 'Bosch', 'MGD',
      ['4-month shorter testing cycles;', 'Valfred, 10–15 → 1–2 min.']),
     ('Aug 2026 – Jun 2027', 'Master of Data Science', 'UBC · Vancouver', 'MGD',
-     ['Now · graduating June 2027.', 'Part-time roles from Jan 2027.']),
+     ['Now · graduating June 2027.', 'Full-time roles from July 2027.']),
 )
 
 

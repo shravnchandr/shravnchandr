@@ -2,7 +2,7 @@
      github/build_profile.py (static) and github/update_analytics.py (daily, via GitHub Actions). -->
 
 <a href="https://shravnchandr.github.io/">
-  <img src="./github/hero.svg" width="100%" alt="Shravan Chandra, Machine Learning Engineer: Production ML, Applied GenAI, Accessible AI. Open to roles part-time from January 2027 and full-time from July 2027; based in Vancouver, eligible to work in Canada.">
+  <img src="./github/hero.svg" width="100%" alt="Shravan Chandra, Machine Learning Engineer: Production ML, Applied GenAI, Accessible AI. Open to full-time roles from July 2027; based in Vancouver, eligible to work in Canada.">
 </a>
 
 <p>
@@ -156,7 +156,7 @@ ResNet50 transfer learning on fundus images (EyePACS → APTOS): **0.96** quadra
   <img src="./github/h8-light.svg" width="100%" alt="8 · Next Stop">
 </picture>
 
-**Open to ML Engineer or Data Scientist roles:** part-time from January 2027 (up to 24 h/week) and full-time from July 2027, after graduating. Based in Vancouver, open to relocating in Canada and the US, or remote. Eligible to work in Canada; no sponsorship required. Accessibility-tech collaborations always welcome.
+**Open to full-time ML Engineer or Data Scientist roles** from July 2027, after graduating. Based in Vancouver, open to relocating in Canada and the US, or remote. Eligible to work in Canada; no sponsorship required. Accessibility-tech collaborations always welcome.
 
 Accessibility is personal for me: a deaf childhood friend was routinely left out of conversations, which is what got me building sign-language systems. Projects like [Project Euphonia](https://sites.research.google/euphonia/about/) and [Project Relate](https://sites.research.google/relate/) are the kind of work I want to spend my career on. Away from a terminal, I'm playing guitar or hunting for good 80s music.
 
