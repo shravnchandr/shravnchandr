@@ -134,6 +134,7 @@ SECTIONS = {
     2: ('blue', 'Experience', 'Now at UBC · nearly 5 years at Bosch · nearly 3 in ML'),
     3: ('orange', 'Selected Work', '3 case studies · ownership → decision → result'),
     4: ('purple', 'Research', '3 projects · 1 IEEE publication'),
+    5: ('yellow', 'Live Demo', 'Runs in your browser · nothing uploaded'),
     6: ('green', 'Stack', 'What I reach for'),
     7: ('brown', 'Now', 'Updated Nov 2026'),
     8: ('grey', 'Next Stop', "Let's build something real"),
@@ -195,7 +196,10 @@ def impact(th):
         b.append(f'<rect x="{x + 21}" y="177" width="{cw - 42}" height="1" fill="{th["border"]}"/>')
         b.append(t(x + 21, 199, owned[0], 12.5, th['dim']))
         b.append(t(x + 21, 216, owned[1], 12.5, th['dim']))
-        b.append(t(x + 21, 238, 'Case study →', 12, th['text'], 700, extra=' text-decoration="underline"'))
+        b.append(t(x + 21, 238, 'Case study', 12, th['text'], 700, extra=' text-decoration="underline"'))
+        ax = round(x + 21 + text_w('Case study', 12, True) * 0.93 + 14, 1)     # NYCTA arrow, as on the buttons
+        b.append(f'<g transform="translate({ax},234)" fill="{th["text"]}">'
+                 f'<rect x="-6" y="-1.25" width="9" height="2.5"/><path d="M2 -5 L7 0 L2 5 Z"/></g>')
     return svg(W, H, '\n'.join(b), 'At a glance: predictive maintenance at Bosch shortened testing cycles by 4 months, '
                'an estimated €300K+ a year; Valfred cut data lookups to 1–2 minutes from 10–15; ASL Guide recognizes '
                'fingerspelling at 84% accuracy on people it never saw.')
@@ -215,12 +219,17 @@ STOPS = (
     ('Jan 2025 – Jun 2026', 'Senior ML Engineer', 'Bosch', 'MGD',
      ['4-month shorter testing cycles;', 'Valfred, 10–15 → 1–2 min.']),
     ('Aug 2026 – Jun 2027', 'Master of Data Science', 'UBC · Vancouver', 'MGD',
-     ['Now · graduating June 2027.', 'Full-time roles from July 2027.']),
+     ['Now · graduating', 'in June 2027.']),
 )
 
 
+NEXT = ('Next stop', 'Full-time from July 2027')
+KEY = (('M', 'blue', 'Production ML'), ('G', 'purple', 'Applied GenAI'),
+       ('D', 'orange', 'Data infrastructure'), ('S', 'green', 'Software & tooling'))
+
+
 def linemap(th):
-    H = 286
+    H = 312
     col = W / len(STOPS)
     ty0, tgap = 34, 16            # first track y, spacing
     ty = {k: ty0 + i * tgap for i, k in enumerate(ORDER)}
@@ -232,9 +241,18 @@ def linemap(th):
         for k in shared:
             stroke = f' stroke="{th["outline"]}" stroke-width="1"' if th['outline'] != 'none' else ''
             b.append(f'<rect x="{xs[i]}" y="{ty[k] - 4}" width="{xs[i + 1] - xs[i]}" height="8" fill="{ROUTES[TRACKS[k]][0]}"{stroke}/>')
-    # Lines continue past the current stop (the line goes on)
+    # Track not yet run, to the next stop: dashed, as on the portfolio (8 on, 5 off)
+    nx = W - 22
     for k in STOPS[-1][3]:
-        b.append(f'<rect x="{xs[-1]}" y="{ty[k] - 4}" width="{W - xs[-1] - 6}" height="8" fill="{ROUTES[TRACKS[k]][0]}" opacity="0.35"/>')
+        b.append(f'<line x1="{xs[-1]}" y1="{ty[k]}" x2="{nx}" y2="{ty[k]}" stroke="{ROUTES[TRACKS[k]][0]}" '
+                 f'stroke-width="8" stroke-dasharray="8 5"/>')
+    nrows = [ty[k] for k in STOPS[-1][3]]
+    ntop, nbot = min(nrows) - 9, max(nrows) + 9
+    b.append(f'<rect x="{nx - 9}" y="{ntop}" width="18" height="{nbot - ntop}" rx="9" fill="#ffffff" stroke="#0a0a0a" stroke-width="3"/>')
+    if th['outline'] == 'none':
+        b.append(f'<rect x="{nx - 13}" y="{ntop - 4}" width="26" height="{nbot - ntop + 8}" rx="13" fill="none" stroke="{th["ring"]}" stroke-width="1"/>')
+    b.append(t(nx + 11, 14, NEXT[0].upper(), 10, th['text'], 700, 'end', ls=1))
+    b.append(t(nx + 11, ntop + (nbot - ntop) + 22, NEXT[1], 11, th['dim'], 400, 'end'))
     for i, (when, role, org, lines, out) in enumerate(STOPS):
         x = xs[i]
         rows = [ty[k] for k in lines]
@@ -242,25 +260,40 @@ def linemap(th):
         now = i == len(STOPS) - 1
         b.append(f'<rect x="{x - 9}" y="{top}" width="18" height="{bot - top}" rx="9" fill="#ffffff" '
                  f'stroke="#0a0a0a" stroke-width="3"/>')
-        if now:
-            b.append(f'<rect x="{x - 9}" y="{top}" width="18" height="{bot - top}" rx="9" fill="none" stroke="{th["ring"]}" stroke-width="1" transform="translate(0,0)"/>')
+        if th['outline'] == 'none':   # dark: a faint ring outside the black border, as on the portfolio
+            b.append(f'<rect x="{x - 13}" y="{top - 4}" width="26" height="{bot - top + 8}" rx="13" fill="none" '
+                     f'stroke="{th["ring"]}" stroke-width="1"/>')
         # Bullets for the lines this stop serves
         bx = x - 10
         by = ty0 + 4 * tgap + 24
         for k in lines:
             b.append(bullet(bx + 9, by, 18, k, TRACKS[k], th['outline']))
             bx += 21
-        if now:
-            b.append(f'<rect x="{bx + 2}" y="{by - 9}" width="38" height="18" rx="2" fill="{ROUTES["green"][0]}"/>')
-            b.append(t(bx + 21, by + 4, 'NOW', 10, '#ffffff', 700, 'middle', ls=0.8))
+        if now:   # the express diamond and a black-and-white NOW tag (colour stays for routes)
+            dx = bx + 11
+            b.append(f'<rect x="{dx - 6.5}" y="{by - 6.5}" width="13" height="13" fill="{ROUTES["yellow"][0]}" '
+                     f'transform="rotate(45 {dx} {by})"/>')
+            b.append(t(dx, by + 3, '★', 8, ROUTES['yellow'][1], 700, 'middle'))
+            b.append(f'<rect x="{dx + 13}" y="{by - 9}" width="38" height="18" rx="2" fill="{th["text"]}"/>')
+            b.append(t(dx + 32, by + 4, 'NOW', 10, th['surface'], 700, 'middle', ls=0.8))
         ly = by + 34
         b.append(t(x - 10, ly, when, 11, th['muted'], 700))
         b.append(t(x - 10, ly + 22, role, 14.5 if len(role) < 22 else 13.5, th['text'], 700, ls=-0.2))
         b.append(t(x - 10, ly + 40, org, 12, th['dim']))
         b.append(t(x - 10, ly + 66, out[0], 11.5, th['dim']))
         b.append(t(x - 10, ly + 82, out[1], 11.5, th['dim']))
+    # Line key: what each track means
+    kx, ky = 20, H - 14
+    b.append(f'<rect x="0" y="{ky - 22}" width="{W}" height="1" fill="{th["border"]}"/>')
+    for letter, route, name in KEY:
+        b.append(bullet(kx, ky - 4, 16, letter, route, th['outline']))
+        b.append(t(kx + 13, ky + 0.5, name, 12, th['dim']))
+        kx += 13 + text_w(name, 12) * 0.93 + 30
+    b.append(t(W - 4, ky + 0.5, 'Dashed: not yet running', 12, th['muted'], 400, 'end'))
     return svg(W, H, '\n'.join(b), 'Career line map: Goldman Sachs intern 2021, Bosch Software Developer 2021–2023, '
-               'ML Engineer 2023–2024, Senior ML Engineer 2025–2026, now Master of Data Science at UBC until June 2027.')
+               'ML Engineer 2023–2024, Senior ML Engineer 2025–2026, now Master of Data Science at UBC until June 2027; '
+               'next stop: full-time from July 2027. Lines: M Production ML, G Applied GenAI, D Data infrastructure, '
+               'S Software and tooling.')
 
 
 # ── 6 · Stack: five route tiles ───────────────────────────────────────────
@@ -324,6 +357,7 @@ BUTTONS = {
     'portfolio': ('Portfolio', True), 'live': ('Try ASL Guide live', True), 'resume': ('Résumé (PDF)', False),
     'linkedin': ('LinkedIn', False), 'contact': ('Say hi', False), 'source': ('Source on GitHub', False),
     'log': ('Experiment log', False), 'case': ('Case studies', False), 'paper': ('IEEE paper', False),
+    'demo': ('Open the live demo', True),
 }
 
 

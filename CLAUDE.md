@@ -17,11 +17,14 @@ portfolio's honest caveats, such as "on people it never saw", "in beta" and "est
 | 2 · Experience (`line-*.svg` + details) | `html/story.html` |
 | 3 · Selected Work | `html/work.html` case summaries |
 | 4 · Research | `html/research.html` |
+| 5 · Live Demo (`h5-*.svg`, `btn-demo.svg`) | `html/demo.html` + the hero's Try live: a short pointer, since the demos only run on the portfolio |
 | 6 · Stack (`stack-*.svg`) | `html/stack.html` (plus XGBoost, GPT-4o, GitHub Actions, LLM evaluation) |
 | 7 · Now | `html/now.html` |
 | 8 · Next Stop | `html/contact.html` + the personal note from the LinkedIn About |
 
-Section numbers match the portfolio. 5 (Pipeline Replay) is a live demo, so it's skipped here.
+Section numbers match the portfolio. 5 is a short pointer to the live demos, which can't run on GitHub.
+
+The line map (`linemap()`) ends at a **next stop** (`NEXT`: full-time from July 2027) reached by dashed track (8 on, 5 off — the portfolio's "not yet running"), and carries a line key (`KEY`) under it. In dark mode every station gets a faint ring outside its black border; the current stop is marked by the yellow express diamond and a black-and-white NOW tag (never a route colour).
 
 ## Building
 
@@ -31,7 +34,7 @@ GITHUB_TOKEN=$(gh auth token) python3 github/update_analytics.py   # analytics c
 ```
 
 All text content of the SVGs lives in the dicts in `build_profile.py`: `SECTIONS`,
-`TILES`, `STOPS`, `STACK`, `BUTTONS`. SVG text doesn't wrap, so lines are split by hand.
+`TILES`, `STOPS`, `NEXT`, `KEY`, `STACK`, `BUTTONS`. SVG text doesn't wrap, so lines are split by hand.
 `text_w()` only estimates widths, so render and look after any copy change.
 `.github/workflows/update-analytics.yml` refreshes `activity-*.svg` daily at 06:00 UTC
 and commits only when they change.
@@ -45,7 +48,7 @@ open it from a file next to `github/` so the relative images load.
 - **Colour = route.** Accent colours only on route bullets and lines; text stays black/white.
   M blue Production ML · G purple Applied GenAI · D orange Data · S green Software ·
   A yellow Accessible AI · R teal Research & coursework · L grey Languages. Section strips use
-  the portfolio's section colours (1 red · 2 blue · 3 orange · 4 purple · 6 green · 7 brown · 8 grey).
+  the portfolio's section colours (1 red · 2 blue · 3 orange · 4 purple · 5 yellow · 6 green · 7 brown · 8 grey).
 - **Signs are black in both themes** (`hero.svg`, buttons), with a thin white rule near the top.
 - **Circles only for route bullets.** Everything else is a 4px-radius rectangle. Two lines meeting
   (ASL Guide, A + G) get a transfer pill. Language legend uses line swatches, not lettered bullets.

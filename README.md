@@ -37,7 +37,7 @@
 <a href="https://shravnchandr.github.io/#story">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./github/line-dark.svg">
-    <img src="./github/line-light.svg" width="100%" alt="Career line map: Goldman Sachs intern 2021, Bosch Software Developer 2021–2023, ML Engineer 2023–2024, Senior ML Engineer 2025–2026, now Master of Data Science at UBC until June 2027.">
+    <img src="./github/line-light.svg" width="100%" alt="Career line map: Goldman Sachs intern 2021, Bosch Software Developer 2021–2023, ML Engineer 2023–2024, Senior ML Engineer 2025–2026, now Master of Data Science at UBC until June 2027; next stop: full-time from July 2027. Lines: M Production ML, G Applied GenAI, D Data infrastructure, S Software and tooling.">
   </picture>
 </a>
 
@@ -118,6 +118,19 @@ Real-time recognition of 15 sign phrases from MediaPipe hand landmarks with XGBo
 #### <img src="./github/bullet-r.svg" height="22" alt="Line R"> [Diabetic Retinopathy Classifier](https://github.com/shravnchandr/Diabetic-Retinopathy)
 
 ResNet50 transfer learning on fundus images (EyePACS → APTOS): **0.96** quadratic weighted kappa and **92.95%** accuracy over 5 severity grades, with Grad-CAM, Grad-CAM++ and Score-CAM maps so each prediction can be checked against the regions that drove it.
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./github/h5-dark.svg">
+  <img src="./github/h5-light.svg" width="100%" alt="5 · Live Demo">
+</picture>
+
+Two demos run on the portfolio, entirely in your browser: **Try live** reads your fingerspelling from the webcam (MediaPipe Hands → 63 landmark values → a small MLP; nothing is uploaded), and **Pipeline Replay** walks HELLO WORLD through recognition and a prototype grammar pass.
+
+<p>
+<a href="https://shravnchandr.github.io/#demo"><img src="./github/btn-demo.svg" height="34" alt="Open the live demo"></a>
+</p>
 
 <br>
 

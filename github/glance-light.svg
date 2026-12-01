@@ -10,7 +10,8 @@
 <rect x="21.0" y="177" width="242.0" height="1" fill="#d6d0c4"/>
 <text x="21.0" y="199" class="s" font-size="12.5" font-weight="400" fill="#333333" text-anchor="start">Owned the anomaly-detection model,</text>
 <text x="21.0" y="216" class="s" font-size="12.5" font-weight="400" fill="#333333" text-anchor="start">from data to production.</text>
-<text x="21.0" y="238" class="s" font-size="12" font-weight="700" fill="#111111" text-anchor="start" text-decoration="underline">Case study →</text>
+<text x="21.0" y="238" class="s" font-size="12" font-weight="700" fill="#111111" text-anchor="start" text-decoration="underline">Case study</text>
+<g transform="translate(95.9,234)" fill="#111111"><rect x="-6" y="-1.25" width="9" height="2.5"/><path d="M2 -5 L7 0 L2 5 Z"/></g>
 <clipPath id="c298.0_0"><rect x="298.0" y="0" width="284.0" height="250" rx="4"/></clipPath><rect x="298.5" y="0.5" width="283.0" height="249" rx="4" fill="#fdfcf9" stroke="#d6d0c4"/><rect x="298.0" y="0" width="284.0" height="6" fill="#b933ad" clip-path="url(#c298.0_0)"/>
 <circle cx="329.0" cy="36" r="10.0" fill="#b933ad" stroke="rgba(0,0,0,0.18)" stroke-width="1"/><text x="329.0" y="40.3" class="s" font-size="12.4" font-weight="700" fill="#ffffff" text-anchor="middle">G</text>
 <text x="346.0" y="40.5" class="s" font-size="11" font-weight="700" fill="#111111" text-anchor="start" letter-spacing="0.9">BOSCH · APPLIED GENAI</text>
@@ -21,7 +22,8 @@
 <rect x="319.0" y="177" width="242.0" height="1" fill="#d6d0c4"/>
 <text x="319.0" y="199" class="s" font-size="12.5" font-weight="400" fill="#333333" text-anchor="start">Wrote the design doc and orchestrated</text>
 <text x="319.0" y="216" class="s" font-size="12.5" font-weight="400" fill="#333333" text-anchor="start">the multi-agent assistant on Databricks.</text>
-<text x="319.0" y="238" class="s" font-size="12" font-weight="700" fill="#111111" text-anchor="start" text-decoration="underline">Case study →</text>
+<text x="319.0" y="238" class="s" font-size="12" font-weight="700" fill="#111111" text-anchor="start" text-decoration="underline">Case study</text>
+<g transform="translate(393.9,234)" fill="#111111"><rect x="-6" y="-1.25" width="9" height="2.5"/><path d="M2 -5 L7 0 L2 5 Z"/></g>
 <clipPath id="c596.0_0"><rect x="596.0" y="0" width="284.0" height="250" rx="4"/></clipPath><rect x="596.5" y="0.5" width="283.0" height="249" rx="4" fill="#fdfcf9" stroke="#d6d0c4"/><rect x="596.0" y="0" width="284.0" height="6" fill="#fccc0a" clip-path="url(#c596.0_0)"/>
 <rect x="616.0" y="23" width="42" height="26" rx="13" fill="#ffffff" stroke="#0a0a0a" stroke-width="3"/>
 <circle cx="628.0" cy="36" r="8.0" fill="#fccc0a"/><text x="628.0" y="39.44" class="s" font-size="9.9" font-weight="700" fill="#0a0a0a" text-anchor="middle">A</text>
@@ -34,5 +36,6 @@
 <rect x="617.0" y="177" width="242.0" height="1" fill="#d6d0c4"/>
 <text x="617.0" y="199" class="s" font-size="12.5" font-weight="400" fill="#333333" text-anchor="start">Built and launched the whole platform:</text>
 <text x="617.0" y="216" class="s" font-size="12.5" font-weight="400" fill="#333333" text-anchor="start">recognition, translation, practice.</text>
-<text x="617.0" y="238" class="s" font-size="12" font-weight="700" fill="#111111" text-anchor="start" text-decoration="underline">Case study →</text>
+<text x="617.0" y="238" class="s" font-size="12" font-weight="700" fill="#111111" text-anchor="start" text-decoration="underline">Case study</text>
+<g transform="translate(691.9,234)" fill="#111111"><rect x="-6" y="-1.25" width="9" height="2.5"/><path d="M2 -5 L7 0 L2 5 Z"/></g>
 </svg>
