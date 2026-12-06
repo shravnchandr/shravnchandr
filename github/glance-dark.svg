@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 250" width="880" height="250" role="img" aria-label="At a glance: predictive maintenance at Bosch shortened testing cycles by 4 months, an estimated €300K+ a year; Valfred cut data lookups to 1–2 minutes from 10–15; ASL Guide recognizes fingerspelling at 84% accuracy on people it never saw.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 250" width="880" height="250" role="img" aria-label="At a glance: predictive maintenance at Bosch shortened testing cycles by 4 months, an estimated €300K+ a year; Valfred answers data questions in 1–2 minutes instead of hours to days; ASL Guide recognizes fingerspelling at 84% accuracy on people it never saw.">
 <style>.s{font-family:'Helvetica Neue',Helvetica,Arial,sans-serif}.m{font-family:'Fira Code','SF Mono',ui-monospace,Menlo,Consolas,monospace}</style>
 <clipPath id="c0.0_0"><rect x="0.0" y="0" width="284.0" height="250" rx="4"/></clipPath><rect x="0.5" y="0.5" width="283.0" height="249" rx="4" fill="#141414" stroke="#2c2c2c"/><rect x="0.0" y="0" width="284.0" height="6" fill="#0062cf" clip-path="url(#c0.0_0)"/>
 <circle cx="31.0" cy="36" r="10.0" fill="#0062cf"/><text x="31.0" y="40.3" class="s" font-size="12.4" font-weight="700" fill="#ffffff" text-anchor="middle">M</text>
 <text x="48.0" y="40.5" class="s" font-size="11" font-weight="700" fill="#f2f2f2" text-anchor="start" letter-spacing="0.9">BOSCH · PRODUCTION ML</text>
 <text x="21.0" y="72" class="s" font-size="17" font-weight="700" fill="#f2f2f2" text-anchor="start" letter-spacing="-0.2">Predictive maintenance</text>
-<text x="19.0" y="122" class="s" font-size="44" font-weight="700" fill="#f2f2f2" text-anchor="start" letter-spacing="-1.6">4 months</text>
-<text x="21.0" y="146" class="s" font-size="12.5" font-weight="700" fill="#f2f2f2" text-anchor="start">shorter testing cycles · an estimated</text>
-<text x="21.0" y="163" class="s" font-size="12.5" font-weight="700" fill="#f2f2f2" text-anchor="start">€300K+ a year</text>
+<text x="19.0" y="122" class="s" font-size="44" font-weight="700" fill="#f2f2f2" text-anchor="start" letter-spacing="-1.6">€300K+</text>
+<text x="21.0" y="146" class="s" font-size="12.5" font-weight="700" fill="#f2f2f2" text-anchor="start">a year, estimated · testing cycles</text>
+<text x="21.0" y="163" class="s" font-size="12.5" font-weight="700" fill="#f2f2f2" text-anchor="start">4 months shorter</text>
 <rect x="21.0" y="177" width="242.0" height="1" fill="#2c2c2c"/>
 <text x="21.0" y="199" class="s" font-size="12.5" font-weight="400" fill="#cccccc" text-anchor="start">Owned the anomaly-detection model,</text>
 <text x="21.0" y="216" class="s" font-size="12.5" font-weight="400" fill="#cccccc" text-anchor="start">from data to production.</text>
@@ -17,8 +17,8 @@
 <text x="346.0" y="40.5" class="s" font-size="11" font-weight="700" fill="#f2f2f2" text-anchor="start" letter-spacing="0.9">BOSCH · APPLIED GENAI</text>
 <text x="319.0" y="72" class="s" font-size="17" font-weight="700" fill="#f2f2f2" text-anchor="start" letter-spacing="-0.2">Valfred: GenAI data assistant</text>
 <text x="317.0" y="122" class="s" font-size="44" font-weight="700" fill="#f2f2f2" text-anchor="start" letter-spacing="-1.6">1–2 min</text>
-<text x="319.0" y="146" class="s" font-size="12.5" font-weight="700" fill="#f2f2f2" text-anchor="start">per data lookup, down from</text>
-<text x="319.0" y="163" class="s" font-size="12.5" font-weight="700" fill="#f2f2f2" text-anchor="start">10–15 minutes</text>
+<text x="319.0" y="146" class="s" font-size="12.5" font-weight="700" fill="#f2f2f2" text-anchor="start">self-serve answers, instead of data</text>
+<text x="319.0" y="163" class="s" font-size="12.5" font-weight="700" fill="#f2f2f2" text-anchor="start">requests that took hours to days</text>
 <rect x="319.0" y="177" width="242.0" height="1" fill="#2c2c2c"/>
 <text x="319.0" y="199" class="s" font-size="12.5" font-weight="400" fill="#cccccc" text-anchor="start">Wrote the design doc and orchestrated</text>
 <text x="319.0" y="216" class="s" font-size="12.5" font-weight="400" fill="#cccccc" text-anchor="start">the multi-agent assistant on Databricks.</text>
@@ -31,8 +31,8 @@
 <text x="666.0" y="40.5" class="s" font-size="11" font-weight="700" fill="#f2f2f2" text-anchor="start" letter-spacing="0.9">PERSONAL PROJECT · LIVE</text>
 <text x="617.0" y="72" class="s" font-size="17" font-weight="700" fill="#f2f2f2" text-anchor="start" letter-spacing="-0.2">ASL Guide</text>
 <text x="615.0" y="122" class="s" font-size="44" font-weight="700" fill="#f2f2f2" text-anchor="start" letter-spacing="-1.6">84%</text>
-<text x="617.0" y="146" class="s" font-size="12.5" font-weight="700" fill="#f2f2f2" text-anchor="start">fingerspelling accuracy on people it</text>
-<text x="617.0" y="163" class="s" font-size="12.5" font-weight="700" fill="#f2f2f2" text-anchor="start">never saw · 36 classes</text>
+<text x="617.0" y="146" class="s" font-size="12.5" font-weight="700" fill="#f2f2f2" text-anchor="start">fingerspelling recognized for people it</text>
+<text x="617.0" y="163" class="s" font-size="12.5" font-weight="700" fill="#f2f2f2" text-anchor="start">never saw, in a free app anyone can use</text>
 <rect x="617.0" y="177" width="242.0" height="1" fill="#2c2c2c"/>
 <text x="617.0" y="199" class="s" font-size="12.5" font-weight="400" fill="#cccccc" text-anchor="start">Built and launched the whole platform:</text>
 <text x="617.0" y="216" class="s" font-size="12.5" font-weight="400" fill="#cccccc" text-anchor="start">recognition, translation, practice.</text>

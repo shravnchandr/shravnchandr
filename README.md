@@ -2,7 +2,7 @@
      github/build_profile.py (static) and github/update_analytics.py (daily, via GitHub Actions). -->
 
 <a href="https://shravnchandr.github.io/">
-  <img src="./github/hero.svg" width="100%" alt="Shravan Chandra, Machine Learning Engineer: Production ML, Applied GenAI, Accessible AI. Open to full-time roles from July 2027; based in Vancouver, eligible to work in Canada.">
+  <img src="./github/hero.svg" width="100%" alt="Shravan Chandra, Machine Learning Engineer: Production ML, Applied GenAI, Accessible AI. Based in Vancouver; Master of Data Science at UBC, graduating June 2027.">
 </a>
 
 <p>
@@ -23,7 +23,7 @@
 <a href="https://shravnchandr.github.io/#work">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./github/glance-dark.svg">
-    <img src="./github/glance-light.svg" width="100%" alt="At a glance: predictive maintenance at Bosch shortened testing cycles by 4 months, an estimated €300K+ a year; Valfred cut data lookups to 1–2 minutes from 10–15; ASL Guide recognizes fingerspelling at 84% accuracy on people it never saw.">
+    <img src="./github/glance-light.svg" width="100%" alt="At a glance: predictive maintenance at Bosch shortened testing cycles by 4 months, an estimated €300K+ a year; Valfred answers data questions in 1–2 minutes instead of hours to days; ASL Guide recognizes fingerspelling at 84% accuracy on people it never saw.">
   </picture>
 </a>
 
@@ -37,7 +37,7 @@
 <a href="https://shravnchandr.github.io/#story">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./github/line-dark.svg">
-    <img src="./github/line-light.svg" width="100%" alt="Career line map: Goldman Sachs intern 2021, Bosch Software Developer 2021–2023, ML Engineer 2023–2024, Senior ML Engineer 2025–2026, now Master of Data Science at UBC until June 2027; next stop: full-time from July 2027. Lines: M Production ML, G Applied GenAI, D Data infrastructure, S Software and tooling.">
+    <img src="./github/line-light.svg" width="100%" alt="Career line map: Goldman Sachs intern 2021, Bosch Software Developer 2021–2023, ML Engineer 2023–2024, Senior ML Engineer 2025–2026, now Master of Data Science at UBC until June 2027. Lines: M Production ML, G Applied GenAI, D Data infrastructure, S Software and tooling.">
   </picture>
 </a>
 
@@ -45,8 +45,8 @@
 <summary><b>More about each stop</b></summary>
 <br>
 
-- **Senior ML Engineer, Bosch** (Jan 2025 – Jun 2026). Shortened component testing cycles by **4 months** (an estimated **€300K+** a year) with production anomaly detection; cut data lookups from 10–15 minutes to **1–2 minutes** with Valfred; cut per-partition processing time by **over 50%** on a 40+ TB Databricks/PySpark pipeline. Technical point of contact for 5+ initiatives across India, Germany and China; mentored 3 interns into full-time roles.
-- **ML Engineer, Bosch** (Aug 2023 – Dec 2024). Predicted system errors **30 seconds ahead at 0.92 recall** on recorded vehicle diagnostic (AUTOSAR) data. Built online drift detection (KL divergence + hypothesis tests) across 100+ ECUs at **98% precision and 99.8% recall**, later adapted to trace a production model's decline to data drift and trigger retraining. Led the TensorFlow 1.x → PyTorch migration on multi-GPU Azure (DistributedDataParallel, tuned data loading), cutting training time by **48%**.
+- **Senior ML Engineer, Bosch** (Jan 2025 – Jun 2026). Shortened component testing cycles by **4 months** (an estimated **€300K+** a year) with production anomaly detection; let engineers answer their own data questions in **1–2 minutes** with Valfred, instead of requests to data engineers that took an hour to a few days; **halved** processing time and Databricks compute on a 40+ TB PySpark pipeline. Technical point of contact for 5+ initiatives across India, Germany and China; mentored 3 interns into full-time roles.
+- **ML Engineer, Bosch** (Aug 2023 – Dec 2024). Predicted system errors **30 seconds ahead at 0.92 recall** on recorded vehicle diagnostic (AUTOSAR) data. Built online drift detection (KL divergence + hypothesis tests) across 100+ ECUs at **98% precision and 99.8% recall**, later adapted to trace a production model's decline to data drift and trigger retraining. Led the TensorFlow 1.x → PyTorch migration on multi-GPU Azure (DistributedDataParallel, tuned data loading), **roughly halving** training time across projects.
 - **Software Developer, Bosch** (Aug 2021 – Aug 2023). Cut manual data-analysis time by **45%** for 25+ engineers; cut circuit-board cost-estimate error by 30% against the previous methods, and processing from 90 to 5 minutes.
 - **Junior Analyst (Intern), Goldman Sachs** (Jan – Jul 2021). Made trade bookings **65% faster** than the manual process by automating booking verification.
 - **Earlier:** BTech, Electrical & Electronics, PES University (2017–2021); capstone published at IEEE ICCAR 2022.
@@ -80,7 +80,7 @@ Owned an autoencoder that learns what a normal 12-second sensor window looks lik
 
 #### <img src="./github/bullet-g.svg" height="22" alt="Line G"> [Valfred](https://shravnchandr.github.io/#case-valfred) · Bosch, applied GenAI
 
-Wrote the design doc, then orchestrated a multi-agent GPT-4o assistant that turns questions into SQL and repairs failed queries from their own error messages. For about 30 beta users, a 10–15 minute lookup became **1–2 minutes**; on ~500 test queries, **65%** correct first time and **~81%** within three attempts.
+Wrote the design doc, then orchestrated a multi-agent GPT-4o assistant that turns questions into SQL and repairs failed queries from their own error messages. Engineers who used to wait an hour to a few days on a data request got an answer in **1–2 minutes**. Beta-tested with about 30 engineers and ready for production rollout; **~81%** of ~500 test queries answered correctly within three attempts.
 
 <p>
 <a href="https://shravnchandr.github.io/#work"><img src="./github/btn-case.svg" height="34" alt="Case studies"></a>
@@ -169,7 +169,7 @@ Two demos run on the portfolio, entirely in your browser: **Try live** reads you
   <img src="./github/h8-light.svg" width="100%" alt="8 · Next Stop">
 </picture>
 
-**Open to full-time ML Engineer or Data Scientist roles** from July 2027, after graduating. Based in Vancouver, open to relocating in Canada and the US, or remote. Eligible to work in Canada; no sponsorship required. Accessibility-tech collaborations always welcome.
+**ML Engineer or Data Scientist roles.** Based in Vancouver, open to relocating in Canada and the US, or remote. Accessibility-tech collaborations always welcome.
 
 Accessibility is personal for me: a deaf childhood friend was routinely left out of conversations, which is what got me building sign-language systems. Projects like [Project Euphonia](https://sites.research.google/euphonia/about/) and [Project Relate](https://sites.research.google/relate/) are the kind of work I want to spend my career on. Away from a terminal, I'm playing guitar or hunting for good 80s music.
 

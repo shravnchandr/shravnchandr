@@ -24,7 +24,7 @@ portfolio's honest caveats, such as "on people it never saw", "in beta" and "est
 
 Section numbers match the portfolio. 5 is a short pointer to the live demos, which can't run on GitHub.
 
-The line map (`linemap()`) ends at a **next stop** (`NEXT`: full-time from July 2027) reached by dashed track (8 on, 5 off — the portfolio's "not yet running"), and carries a line key (`KEY`) under it. In dark mode every station gets a faint ring outside its black border; the current stop is marked by the yellow express diamond and a black-and-white NOW tag (never a route colour).
+The line map (`linemap()`) carries its lines on past the current stop (the line goes on) and has a line key (`KEY`) under it. Availability, PGWP and sponsorship are deliberately left off the profile and the hero (mentor feedback, Dec 2026). In dark mode every station gets a faint ring outside its black border; the current stop is marked by the yellow express diamond and a black-and-white NOW tag (never a route colour).
 
 ## Building
 
@@ -34,7 +34,7 @@ GITHUB_TOKEN=$(gh auth token) python3 github/update_analytics.py   # analytics c
 ```
 
 All text content of the SVGs lives in the dicts in `build_profile.py`: `SECTIONS`,
-`TILES`, `STOPS`, `NEXT`, `KEY`, `STACK`, `BUTTONS`. SVG text doesn't wrap, so lines are split by hand.
+`TILES`, `STOPS`, `KEY`, `STACK`, `BUTTONS`. SVG text doesn't wrap, so lines are split by hand.
 `text_w()` only estimates widths, so render and look after any copy change.
 `.github/workflows/update-analytics.yml` refreshes `activity-*.svg` daily at 06:00 UTC
 and commits only when they change.

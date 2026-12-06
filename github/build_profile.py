@@ -95,10 +95,7 @@ def write(name, content):
 def hero():
     H = 300
     b = [sign_rect(0, 0, W, H, lg=True)]
-    # Availability tag (green enamel, like the portfolio's OPEN badge)
-    b.append(f'<rect x="36" y="38" width="50" height="20" rx="2" fill="{ROUTES["green"][0]}"/>')
-    b.append(t(61, 52, 'OPEN', 11, '#ffffff', 700, 'middle', ls=0.9))
-    b.append(t(98, 52.5, 'FULL-TIME FROM JULY 2027', 12, SIGN['text'], 700, ls=0.6))
+    b.append(t(36, 52.5, 'VANCOUVER, BC · CANADA & US', 12, SIGN['dim'], 700, ls=0.9))
     b.append(t(34, 126, 'Shravan Chandra', 58, SIGN['text'], 700, ls=-1.6))
     b.append(t(36, 162, 'Machine Learning Engineer', 21, SIGN['text'], 500))
     x = 36
@@ -115,8 +112,8 @@ def hero():
     b.append(f'<rect x="{bx - 22}" y="36" width="1" height="238" fill="{SIGN["line"]}"/>')
     b.append(t(bx, 52, 'HIRING INFORMATION', 11, SIGN['dim'], 700, ls=1.1))
     rows = (('BASED IN', 'Vancouver, BC', 'Relocation in Canada & the US, or remote'),
-            ('LOOKING FOR', 'ML Engineer or Data Scientist', 'Full-time from July 2027'),
-            ('WORK AUTHORIZATION', 'Eligible to work in Canada', 'PGWP-eligible · no sponsorship needed'))
+            ('LOOKING FOR', 'ML Engineer or Data Scientist', 'Production ML · applied GenAI · data'),
+            ('EDUCATION', 'Master of Data Science, UBC', 'Graduating June 2027'))
     y = 86
     for dt, dd, sub in rows:
         b.append(t(bx, y, dt, 10, SIGN['dim'], 700, ls=1))
@@ -124,8 +121,7 @@ def hero():
         b.append(t(bx, y + 39, sub, 11.5, SIGN['dim']))
         y += 64
     return svg(W, H, '\n'.join(b), 'Shravan Chandra, Machine Learning Engineer: Production ML, Applied GenAI, '
-               'Accessible AI. Open to full-time roles from July 2027; based in '
-               'Vancouver, eligible to work in Canada.')
+               'Accessible AI. Based in Vancouver; Master of Data Science at UBC, graduating June 2027.')
 
 
 # ── Section header: a route strip (6px rule, bullet + name, summary right) ──
@@ -153,12 +149,12 @@ def header(n, th):
 
 # ── 1 · At a Glance: three line cards ─────────────────────────────────────
 TILES = (
-    ('blue', [('M', 'blue')], 'BOSCH · PRODUCTION ML', 'Predictive maintenance', '4 months',
-     ['shorter testing cycles · an estimated', '€300K+ a year'], ['Owned the anomaly-detection model,', 'from data to production.']),
+    ('blue', [('M', 'blue')], 'BOSCH · PRODUCTION ML', 'Predictive maintenance', '€300K+',
+     ['a year, estimated · testing cycles', '4 months shorter'], ['Owned the anomaly-detection model,', 'from data to production.']),
     ('purple', [('G', 'purple')], 'BOSCH · APPLIED GENAI', 'Valfred: GenAI data assistant', '1–2 min',
-     ['per data lookup, down from', '10–15 minutes'], ['Wrote the design doc and orchestrated', 'the multi-agent assistant on Databricks.']),
+     ['self-serve answers, instead of data', 'requests that took hours to days'], ['Wrote the design doc and orchestrated', 'the multi-agent assistant on Databricks.']),
     ('yellow', [('A', 'yellow'), ('G', 'purple')], 'PERSONAL PROJECT · LIVE', 'ASL Guide', '84%',
-     ['fingerspelling accuracy on people it', 'never saw · 36 classes'], ['Built and launched the whole platform:', 'recognition, translation, practice.']),
+     ['fingerspelling recognized for people it', 'never saw, in a free app anyone can use'], ['Built and launched the whole platform:', 'recognition, translation, practice.']),
 )
 
 
@@ -201,7 +197,7 @@ def impact(th):
         b.append(f'<g transform="translate({ax},234)" fill="{th["text"]}">'
                  f'<rect x="-6" y="-1.25" width="9" height="2.5"/><path d="M2 -5 L7 0 L2 5 Z"/></g>')
     return svg(W, H, '\n'.join(b), 'At a glance: predictive maintenance at Bosch shortened testing cycles by 4 months, '
-               'an estimated €300K+ a year; Valfred cut data lookups to 1–2 minutes from 10–15; ASL Guide recognizes '
+               'an estimated €300K+ a year; Valfred answers data questions in 1–2 minutes instead of hours to days; ASL Guide recognizes '
                'fingerspelling at 84% accuracy on people it never saw.')
 
 
@@ -217,13 +213,12 @@ STOPS = (
     ('Aug 2023 – Dec 2024', 'ML Engineer', 'Bosch', 'MD',
      ['Errors predicted 30 s ahead', 'at 0.92 recall; drift detection.']),
     ('Jan 2025 – Jun 2026', 'Senior ML Engineer', 'Bosch', 'MGD',
-     ['4-month shorter testing cycles;', 'Valfred, 10–15 → 1–2 min.']),
+     ['€300K+ a year (est.);', 'testing cycles 4 months shorter.']),
     ('Aug 2026 – Jun 2027', 'Master of Data Science', 'UBC · Vancouver', 'MGD',
      ['Now · graduating', 'in June 2027.']),
 )
 
 
-NEXT = ('Next stop', 'Full-time from July 2027')
 KEY = (('M', 'blue', 'Production ML'), ('G', 'purple', 'Applied GenAI'),
        ('D', 'orange', 'Data infrastructure'), ('S', 'green', 'Software & tooling'))
 
@@ -241,18 +236,9 @@ def linemap(th):
         for k in shared:
             stroke = f' stroke="{th["outline"]}" stroke-width="1"' if th['outline'] != 'none' else ''
             b.append(f'<rect x="{xs[i]}" y="{ty[k] - 4}" width="{xs[i + 1] - xs[i]}" height="8" fill="{ROUTES[TRACKS[k]][0]}"{stroke}/>')
-    # Track not yet run, to the next stop: dashed, as on the portfolio (8 on, 5 off)
-    nx = W - 22
+    # Lines continue past the current stop (the line goes on)
     for k in STOPS[-1][3]:
-        b.append(f'<line x1="{xs[-1]}" y1="{ty[k]}" x2="{nx}" y2="{ty[k]}" stroke="{ROUTES[TRACKS[k]][0]}" '
-                 f'stroke-width="8" stroke-dasharray="8 5"/>')
-    nrows = [ty[k] for k in STOPS[-1][3]]
-    ntop, nbot = min(nrows) - 9, max(nrows) + 9
-    b.append(f'<rect x="{nx - 9}" y="{ntop}" width="18" height="{nbot - ntop}" rx="9" fill="#ffffff" stroke="#0a0a0a" stroke-width="3"/>')
-    if th['outline'] == 'none':
-        b.append(f'<rect x="{nx - 13}" y="{ntop - 4}" width="26" height="{nbot - ntop + 8}" rx="13" fill="none" stroke="{th["ring"]}" stroke-width="1"/>')
-    b.append(t(nx + 11, 14, NEXT[0].upper(), 10, th['text'], 700, 'end', ls=1))
-    b.append(t(nx + 11, ntop + (nbot - ntop) + 22, NEXT[1], 11, th['dim'], 400, 'end'))
+        b.append(f'<rect x="{xs[-1]}" y="{ty[k] - 4}" width="{W - xs[-1] - 6}" height="8" fill="{ROUTES[TRACKS[k]][0]}"/>')
     for i, (when, role, org, lines, out) in enumerate(STOPS):
         x = xs[i]
         rows = [ty[k] for k in lines]
@@ -289,10 +275,9 @@ def linemap(th):
         b.append(bullet(kx, ky - 4, 16, letter, route, th['outline']))
         b.append(t(kx + 13, ky + 0.5, name, 12, th['dim']))
         kx += 13 + text_w(name, 12) * 0.93 + 30
-    b.append(t(W - 4, ky + 0.5, 'Dashed: not yet running', 12, th['muted'], 400, 'end'))
     return svg(W, H, '\n'.join(b), 'Career line map: Goldman Sachs intern 2021, Bosch Software Developer 2021–2023, '
-               'ML Engineer 2023–2024, Senior ML Engineer 2025–2026, now Master of Data Science at UBC until June 2027; '
-               'next stop: full-time from July 2027. Lines: M Production ML, G Applied GenAI, D Data infrastructure, '
+               'ML Engineer 2023–2024, Senior ML Engineer 2025–2026, now Master of Data Science at UBC until June 2027. '
+               'Lines: M Production ML, G Applied GenAI, D Data infrastructure, '
                'S Software and tooling.')
 
 
