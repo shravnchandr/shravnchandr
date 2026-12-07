@@ -126,7 +126,7 @@ ResNet50 transfer learning on fundus images (EyePACS → APTOS): **0.96** quadra
   <img src="./github/h5-light.svg" width="100%" alt="5 · Live Demo">
 </picture>
 
-Two demos run on the portfolio, entirely in your browser: **Try live** reads your fingerspelling from the webcam (MediaPipe Hands → 63 landmark values → a small MLP; nothing is uploaded), and **Pipeline Replay** walks HELLO WORLD through recognition and a prototype grammar pass.
+Two demos run on the portfolio, entirely in your browser: **Try live** reads your fingerspelling from the webcam (MediaPipe Hands → 63 landmark values → a small MLP; nothing is uploaded), and the **pipeline replay** in the ASL Guide case study walks HELLO WORLD through recognition and a prototype grammar pass.
 
 <p>
 <a href="https://shravnchandr.github.io/#demo"><img src="./github/btn-demo.svg" height="34" alt="Open the live demo"></a>
