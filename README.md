@@ -80,7 +80,7 @@ Owned an autoencoder that learns what a normal 12-second sensor window looks lik
 
 #### <img src="./github/bullet-g.svg" height="22" alt="Line G"> [Valfred](https://shravnchandr.github.io/#case-valfred) · Bosch, applied GenAI
 
-Wrote the design doc, then orchestrated a multi-agent GPT-4o assistant that turns questions into SQL and repairs failed queries from their own error messages. Engineers who used to wait an hour to a few days on a data request got an answer in **1–2 minutes**. Beta-tested with about 30 engineers and ready for production rollout; **~81%** of ~500 test queries answered correctly within three attempts.
+Wrote the design doc, then orchestrated a multi-agent GPT-4o assistant that finds the relevant tables and columns with embeddings, turns questions into SQL and repairs failed queries from their own error messages. Engineers who used to wait an hour to a few days on a data request got an answer in **1–2 minutes**. Beta-tested with about 30 engineers and ready for production rollout; **~81%** of ~500 test queries answered correctly within three attempts.
 
 <p>
 <a href="https://shravnchandr.github.io/#work"><img src="./github/btn-case.svg" height="34" alt="Case studies"></a>
