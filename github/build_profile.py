@@ -282,15 +282,14 @@ def linemap(th):
 
 
 # ── 6 · Stack: five route tiles ───────────────────────────────────────────
-STACK = (
-    ('M', 'blue', 'Machine Learning & Deep Learning', ['PyTorch', 'TensorFlow', 'Keras', 'Scikit-Learn', 'Transformers',
-                                                       'OpenCV', 'MediaPipe', 'TensorFlow.js', 'ONNX', 'NLTK', 'XGBoost']),
-    ('G', 'purple', 'Generative AI & LLMs', ['Gemini API', 'GPT-4o', 'LangGraph', 'LangChain', 'RAG', 'Prompt Eng.',
-                                            'AI Agents', 'LLM evaluation', 'Chroma']),
-    ('D', 'orange', 'Data & MLOps', ['PySpark', 'Databricks', 'Pandas', 'Azure ML', 'Power BI', 'MLflow']),
-    ('S', 'green', 'Infrastructure & tooling', ['Docker', 'Kubernetes', 'Cloud Run', 'GitHub Actions', 'Git', 'FastAPI',
-                                                'PostgreSQL', 'Redis', 'Flask', 'Jupyter']),
-    ('L', 'grey', 'Languages', ['Python', 'JavaScript', 'TypeScript', 'SQL', 'R', 'HTML/CSS']),
+STACK = (   # mirrors html/stack.html in the portfolio (34 tools, Dec 2026)
+    ('M', 'blue', 'Machine Learning & Deep Learning', ['PyTorch', 'TensorFlow', 'Scikit-Learn', 'XGBoost', 'Transformers',
+                                                       'OpenCV', 'MediaPipe', 'TensorFlow.js', 'ONNX', 'NLTK']),
+    ('G', 'purple', 'Generative AI & LLMs', ['LangGraph', 'LangChain', 'RAG', 'Prompt Eng.', 'AI Agents', 'Chroma']),
+    ('D', 'orange', 'Data & MLOps', ['PySpark', 'Databricks', 'Azure ML', 'MLflow', 'Unity Catalog']),
+    ('S', 'green', 'Infrastructure & tooling', ['Docker', 'Kubernetes', 'Cloud Run', 'Git', 'FastAPI', 'PostgreSQL',
+                                                'Redis', 'Flask']),
+    ('L', 'grey', 'Languages', ['Python', 'JavaScript', 'TypeScript', 'SQL', 'R']),
 )
 
 

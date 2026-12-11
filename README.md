@@ -46,7 +46,7 @@
 <br>
 
 - **Senior ML Engineer, Bosch** (Jan 2025 – Jun 2026). Shortened component testing cycles by **4 months** (an estimated **€300K+** a year) with production anomaly detection; let engineers answer their own data questions in **1–2 minutes** with Valfred, instead of requests to data engineers that took an hour to a few days; **halved** processing time and Databricks compute on a 40+ TB PySpark pipeline. Technical point of contact for 5+ initiatives across India, Germany and China; mentored 3 interns into full-time roles.
-- **ML Engineer, Bosch** (Aug 2023 – Dec 2024). Predicted system errors **30 seconds ahead at 0.92 recall** on recorded vehicle diagnostic (AUTOSAR) data. Built online drift detection (KL divergence + hypothesis tests) across 100+ ECUs at **98% precision and 99.8% recall**, later adapted to trace a production model's decline to data drift and trigger retraining. Led the TensorFlow 1.x → PyTorch migration on multi-GPU Azure (DistributedDataParallel, tuned data loading), **roughly halving** training time across projects.
+- **ML Engineer, Bosch** (Aug 2023 – Dec 2024). Predicted system errors **30 seconds ahead at 0.92 recall** on recorded vehicle diagnostic (AUTOSAR) data, with an Elastic Net model benchmarked against XGBoost. Built online drift detection (KL divergence + hypothesis tests) across 100+ ECUs at **98% precision and 99.8% recall**, later adapted to trace a production model's decline to data drift and trigger retraining. Led the TensorFlow 1.x → PyTorch migration on multi-GPU Azure (DistributedDataParallel, tuned data loading), **roughly halving** training time across projects.
 - **Software Developer, Bosch** (Aug 2021 – Aug 2023). Cut manual data-analysis time by **45%** for 25+ engineers; cut circuit-board cost-estimate error by 30% against the previous methods, and processing from 60–90 minutes to 5–10.
 - **Junior Analyst (Intern), Goldman Sachs** (Jan – Jul 2021). Made trade bookings **65% faster** than the manual process by automating booking verification.
 - **Earlier:** BTech, Electrical & Electronics, PES University (2017–2021); capstone published at IEEE ICCAR 2022.
@@ -141,7 +141,7 @@ Two demos run on the portfolio, entirely in your browser: **Try live** reads you
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./github/stack-dark.svg">
-  <img src="./github/stack-light.svg" width="100%" alt="Stack. Machine learning: PyTorch, TensorFlow, Keras, Scikit-Learn, Transformers, OpenCV, MediaPipe, TensorFlow.js, ONNX, NLTK, XGBoost. Generative AI: Gemini API, GPT-4o, LangGraph, LangChain, RAG, prompt engineering, AI agents, LLM evaluation, Chroma. Data and MLOps: PySpark, Databricks, Pandas, Azure ML, Power BI, MLflow. Infrastructure: Docker, Kubernetes, Cloud Run, GitHub Actions, Git, FastAPI, PostgreSQL, Redis, Flask, Jupyter. Languages: Python, JavaScript, TypeScript, SQL, R, HTML/CSS.">
+  <img src="./github/stack-light.svg" width="100%" alt="Stack. Machine learning: PyTorch, TensorFlow, Scikit-Learn, XGBoost, Transformers, OpenCV, MediaPipe, TensorFlow.js, ONNX, NLTK. Generative AI: LangGraph, LangChain, RAG, prompt engineering, AI agents, Chroma. Data and MLOps: PySpark, Databricks, Azure ML, MLflow, Unity Catalog. Infrastructure: Docker, Kubernetes, Cloud Run, Git, FastAPI, PostgreSQL, Redis, Flask. Languages: Python, JavaScript, TypeScript, SQL, R.">
 </picture>
 
 <br><br>

@@ -24,7 +24,7 @@ portfolio's honest caveats, such as "on people it never saw", "in beta" and "est
 
 Section numbers match the portfolio. 5 is a short pointer to the live demos, which can't run on GitHub.
 
-The line map (`linemap()`) carries its lines on past the current stop (the line goes on) and has a line key (`KEY`) under it. Availability, PGWP and sponsorship are deliberately left off the profile and the hero (mentor feedback, Dec 2026). In dark mode every station gets a faint ring outside its black border; the current stop is marked by the yellow express diamond and a black-and-white NOW tag (never a route colour).
+The line map (`linemap()`) carries its lines on past the current stop (the line goes on) and has a line key (`KEY`) under it. Availability, start-date and work-eligibility lines are deliberately left off the profile and the hero (mentor feedback, Dec 2026). In dark mode every station gets a faint ring outside its black border; the current stop is marked by the yellow express diamond and a black-and-white NOW tag (never a route colour).
 
 ## Building
 
