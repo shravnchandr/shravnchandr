@@ -141,7 +141,7 @@ Two demos run on the portfolio, entirely in your browser: **Try live** reads you
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./github/stack-dark.svg">
-  <img src="./github/stack-light.svg" width="100%" alt="Stack. Machine learning: PyTorch, TensorFlow, Scikit-Learn, XGBoost, Transformers, OpenCV, MediaPipe, TensorFlow.js, ONNX, NLTK. Generative AI: LangGraph, LangChain, RAG, prompt engineering, AI agents, Chroma. Data and MLOps: PySpark, Databricks, Azure ML, MLflow, Unity Catalog. Infrastructure: Docker, Kubernetes, Cloud Run, Git, FastAPI, PostgreSQL, Redis, Flask. Languages: Python, JavaScript, TypeScript, SQL, R.">
+  <img src="./github/stack-light.svg" width="100%" alt="Stack. Machine learning: PyTorch, TensorFlow, Scikit-Learn, XGBoost, Transformers, OpenCV, MediaPipe, TensorFlow.js, ONNX, NLTK. Generative AI: Gemini API, GPT-4o, LangGraph, LangChain, RAG, prompt engineering, AI agents, LLM evaluation, Chroma. Data and MLOps: PySpark, Databricks, Azure ML, MLflow, Unity Catalog. Infrastructure: Docker, Kubernetes, Cloud Run, Git, FastAPI, PostgreSQL, Redis, Flask. Languages: Python, JavaScript, TypeScript, SQL, R.">
 </picture>
 
 <br><br>

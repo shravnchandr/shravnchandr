@@ -282,10 +282,11 @@ def linemap(th):
 
 
 # ── 6 · Stack: five route tiles ───────────────────────────────────────────
-STACK = (   # mirrors html/stack.html in the portfolio (34 tools, Dec 2026)
+STACK = (   # mirrors html/stack.html in the portfolio (37 tools, Dec 2026)
     ('M', 'blue', 'Machine Learning & Deep Learning', ['PyTorch', 'TensorFlow', 'Scikit-Learn', 'XGBoost', 'Transformers',
                                                        'OpenCV', 'MediaPipe', 'TensorFlow.js', 'ONNX', 'NLTK']),
-    ('G', 'purple', 'Generative AI & LLMs', ['LangGraph', 'LangChain', 'RAG', 'Prompt Eng.', 'AI Agents', 'Chroma']),
+    ('G', 'purple', 'Generative AI & LLMs', ['Gemini API', 'GPT-4o', 'LangGraph', 'LangChain', 'RAG', 'Prompt Eng.',
+                                            'AI Agents', 'LLM Evaluation', 'Chroma']),
     ('D', 'orange', 'Data & MLOps', ['PySpark', 'Databricks', 'Azure ML', 'MLflow', 'Unity Catalog']),
     ('S', 'green', 'Infrastructure & tooling', ['Docker', 'Kubernetes', 'Cloud Run', 'Git', 'FastAPI', 'PostgreSQL',
                                                 'Redis', 'Flask']),
