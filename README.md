@@ -1,66 +1,83 @@
-<!-- Styled after the portfolio (shravnchandr.github.io): NYC Subway signage. SVGs are built by
-     github/build_profile.py (static) and github/update_analytics.py (daily, via GitHub Actions). -->
+<!-- Styled after the portfolio (shravnchandr.github.io): an LP, SC-2027, with an industry Side A and a
+     research Side B. SVGs are built by github/build_profile.py (static) and github/update_analytics.py
+     (daily, via GitHub Actions). Content mirrors the portfolio's html/*.html. -->
 
 <a href="https://shravnchandr.github.io/">
-  <img src="./github/hero.svg" width="100%" alt="Shravan Chandra, Machine Learning Engineer: Production ML, Applied GenAI, Accessible AI. Based in Vancouver; Master of Data Science at UBC, graduating June 2027.">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./github/hero-dark.svg">
+    <img src="./github/hero-light.svg" width="100%" alt="Shravan Chandra, Machine Learning Engineer, Vancouver. I build AI that actually works for the people who need it. Nearly five years at Bosch: production ML, 40 TB-scale data pipelines and multi-agent GenAI; now completing a Master of Data Science at UBC, graduating June 2027.">
+  </picture>
 </a>
 
 <p>
-  <a href="https://shravnchandr.github.io/"><img src="./github/btn-portfolio.svg" height="34" alt="Portfolio"></a>
-  <a href="https://asl-app-673053352013.us-central1.run.app"><img src="./github/btn-live.svg" height="34" alt="Try ASL Guide live"></a>
-  <a href="https://shravnchandr.github.io/Shravan_Chandra_Resume.pdf"><img src="./github/btn-resume.svg" height="34" alt="Résumé (PDF)"></a>
-  <a href="https://linkedin.com/in/shravnchandr"><img src="./github/btn-linkedin.svg" height="34" alt="LinkedIn"></a>
-  <a href="https://shravnchandr.github.io/#contact"><img src="./github/btn-contact.svg" height="34" alt="Say hi"></a>
+  <a href="https://shravnchandr.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="./github/btn-portfolio-dark.svg"><img src="./github/btn-portfolio-light.svg" height="34" alt="Play the record (portfolio)"></picture></a>
+  <a href="https://shravnchandr.github.io/app"><picture><source media="(prefers-color-scheme: dark)" srcset="./github/btn-live-dark.svg"><img src="./github/btn-live-light.svg" height="34" alt="Try ASL Guide live"></picture></a>
+  <a href="https://shravnchandr.github.io/Shravan_Chandra_Resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="./github/btn-resume-dark.svg"><img src="./github/btn-resume-light.svg" height="34" alt="Résumé (PDF)"></picture></a>
+  <a href="https://linkedin.com/in/shravnchandr"><picture><source media="(prefers-color-scheme: dark)" srcset="./github/btn-linkedin-dark.svg"><img src="./github/btn-linkedin-light.svg" height="34" alt="LinkedIn"></picture></a>
+  <a href="https://shravnchandr.github.io/#booking"><picture><source media="(prefers-color-scheme: dark)" srcset="./github/btn-contact-dark.svg"><img src="./github/btn-contact-light.svg" height="34" alt="Booking (contact)"></picture></a>
 </p>
 
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./github/h1-dark.svg">
-  <img src="./github/h1-light.svg" width="100%" alt="1 · At a Glance">
+  <source media="(prefers-color-scheme: dark)" srcset="./github/h-tracklist-dark.svg">
+  <img src="./github/h-tracklist-light.svg" width="100%" alt="Tracklist">
 </picture>
 
-<a href="https://shravnchandr.github.io/#work">
+<a href="https://shravnchandr.github.io/#tracks">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./github/glance-dark.svg">
-    <img src="./github/glance-light.svg" width="100%" alt="At a glance: predictive maintenance at Bosch shortened testing cycles by 4 months, an estimated €300K+ a year; Valfred answers data questions in 1–2 minutes instead of hours to days; ASL Guide recognizes fingerspelling at 84% accuracy on people it never saw.">
+    <source media="(prefers-color-scheme: dark)" srcset="./github/tracklist-dark.svg">
+    <img src="./github/tracklist-light.svg" width="100%" alt="Tracklist. Side A, industry: A1 Predictive maintenance, €300K+ a year and testing 4 months shorter; A2 Valfred, data requests from hours to 2 minutes; A3 40 TB telemetry pipeline, half the processing time and compute; A4 Circuit-board cost estimates, 60–90 minutes down to 5–10 with 30% less error; A5 Goldman Sachs, trade bookings 65% faster. Side B, research and accessible AI: B1 ASL Guide, 84% on signers it never saw; B2 Signer-independent recognition, 53% to 73% for new Deaf signers; B3 A Skip Is Not a No, 38% more artists people come to love; B4 IEEE ICCAR 2022, 90%+ on 15 sign phrases in real time; B5 Retinopathy classifier, 0.96 kappa; and a hidden track, ASL Guide live on your camera.">
   </picture>
 </a>
 
 <br><br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./github/h2-dark.svg">
-  <img src="./github/h2-light.svg" width="100%" alt="2 · Experience">
+  <source media="(prefers-color-scheme: dark)" srcset="./github/h-side-a-dark.svg">
+  <img src="./github/h-side-a-light.svg" width="100%" alt="Side A · Industry">
 </picture>
 
-<a href="https://shravnchandr.github.io/#story">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./github/line-dark.svg">
-    <img src="./github/line-light.svg" width="100%" alt="Career line map: Goldman Sachs intern 2021, Bosch Software Developer 2021–2023, ML Engineer 2023–2024, Senior ML Engineer 2025–2026, now Master of Data Science at UBC until June 2027. Lines: M Production ML, G Applied GenAI, D Data infrastructure, S Software and tooling.">
-  </picture>
-</a>
+<sub>Internal work · no public code · described at a public-safe level</sub>
 
-<details>
-<summary><b>More about each stop</b></summary>
-<br>
+#### <img src="./github/track-a1.svg" height="22" alt="A1"> [Predictive maintenance](https://shravnchandr.github.io/a1/) · Bosch, production ML
 
-- **Senior ML Engineer, Bosch** (Jan 2025 – Jun 2026). Shortened component testing cycles by **4 months** (an estimated **€300K+** a year) with production anomaly detection; let engineers answer their own data questions in **1–2 minutes** with Valfred, instead of requests to data engineers that took an hour to a few days; **halved** processing time and Databricks compute on a 40+ TB PySpark pipeline. Technical point of contact for 5+ initiatives across India, Germany and China; mentored 3 interns into full-time roles.
-- **ML Engineer, Bosch** (Aug 2023 – Dec 2024). Predicted system errors **30 seconds ahead at 0.92 recall** on recorded vehicle diagnostic (AUTOSAR) data, with an Elastic Net model benchmarked against XGBoost. Built online drift detection (KL divergence + hypothesis tests) across 100+ ECUs at **98% precision and 99.8% recall**, later adapted to trace a production model's decline to data drift and trigger retraining. Led the TensorFlow 1.x → PyTorch migration on multi-GPU Azure (DistributedDataParallel, tuned data loading), **roughly halving** training time across projects.
-- **Software Developer, Bosch** (Aug 2021 – Aug 2023). Cut manual data-analysis time by **45%** for 25+ engineers; cut circuit-board cost-estimate error by 30% against the previous methods, and processing from 60–90 minutes to 5–10.
-- **Junior Analyst (Intern), Goldman Sachs** (Jan – Jul 2021). Made trade bookings **65% faster** than the manual process by automating booking verification.
-- **Earlier:** BTech, Electrical & Electronics, PES University (2017–2021); capstone published at IEEE ICCAR 2022.
+Owned an autoencoder that learns what a normal 12-second sensor window looks like, end to end on 40+ TB of telemetry (Databricks/PySpark), run as scheduled jobs. Testing cycles got **4 months shorter**, an estimated **€300K+** a year.
 
-</details>
+<p>
+<a href="https://shravnchandr.github.io/a1/"><picture><source media="(prefers-color-scheme: dark)" srcset="./github/btn-case-dark.svg"><img src="./github/btn-case-light.svg" height="34" alt="Read the full case"></picture></a>
+</p>
+
+#### <img src="./github/track-a2.svg" height="22" alt="A2"> [Valfred](https://shravnchandr.github.io/a2/) · Bosch, applied GenAI
+
+Wrote the design doc, then orchestrated a multi-agent GPT-4o assistant that finds the relevant tables and columns with embeddings, turns questions into SQL and repairs failed queries from their own error messages. Engineers who used to wait an hour to a few days on a data request got an answer in **1–2 minutes**. Beta-tested with about 30 engineers and ready for production rollout; **~81%** of ~500 test queries answered correctly within three attempts.
+
+<p>
+<a href="https://shravnchandr.github.io/a2/"><picture><source media="(prefers-color-scheme: dark)" srcset="./github/btn-case-dark.svg"><img src="./github/btn-case-light.svg" height="34" alt="Read the full case"></picture></a>
+</p>
+
+#### <img src="./github/track-a3.svg" height="22" alt="A3"> [40 TB telemetry pipeline](https://shravnchandr.github.io/#notes-a3) · Bosch, data infrastructure
+
+Architected the Databricks/PySpark batch pipeline that preprocesses high-frequency sensor data for anomaly detection and other projects, using query optimisations and broadcast joins: **half** the processing time and compute.
+
+#### <img src="./github/track-a4.svg" height="22" alt="A4"> [Circuit-board cost estimates](https://shravnchandr.github.io/#notes-a4) · Bosch, Software Developer
+
+A Python and Flask tool that estimates the price of a circuit board's components, from an Excel file to an Excel estimate: processing time from **60–90 minutes to 5–10**, with **30%** less estimate error against quoted prices.
+
+#### <img src="./github/track-a5.svg" height="22" alt="A5"> [Goldman Sachs](https://shravnchandr.github.io/#notes-a5) · Junior Analyst (Intern), 2021
+
+Automated the step where people copied trade details from one form to another and checked them, making trade bookings **65% faster** than the manual process.
 
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./github/h3-dark.svg">
-  <img src="./github/h3-light.svg" width="100%" alt="3 · Selected Work">
+  <source media="(prefers-color-scheme: dark)" srcset="./github/h-side-b-dark.svg">
+  <img src="./github/h-side-b-light.svg" width="100%" alt="Side B · Research and accessible AI">
 </picture>
 
-#### <img src="./github/bullet-ag.svg" height="22" alt="Lines A and G"> [ASL Guide](https://github.com/shravnchandr/ASL-App) · personal project, live on Cloud Run
+*Research on the people models miss: Deaf signers they've never seen, and artists too small to be heard.*
+
+#### <img src="./github/track-b1.svg" height="22" alt="B1"> [ASL Guide](https://github.com/shravnchandr/ASL-App) · personal project, live on Cloud Run
 
 I built the whole platform end to end: recognition, translation and practice.
 
@@ -70,30 +87,12 @@ I built the whole platform end to end: recognition, translation and practice.
 - 462 automated tests; every push to `main` deploys to Cloud Run once they pass, with keyless auth (Workload Identity Federation).
 
 <p>
-<a href="https://asl-app-673053352013.us-central1.run.app"><img src="./github/btn-live.svg" height="34" alt="Try ASL Guide live"></a>
-<a href="https://github.com/shravnchandr/ASL-App"><img src="./github/btn-source.svg" height="34" alt="Source on GitHub"></a>
+<a href="https://shravnchandr.github.io/app"><picture><source media="(prefers-color-scheme: dark)" srcset="./github/btn-live-dark.svg"><img src="./github/btn-live-light.svg" height="34" alt="Try ASL Guide live"></picture></a>
+<a href="https://github.com/shravnchandr/ASL-App"><picture><source media="(prefers-color-scheme: dark)" srcset="./github/btn-source-dark.svg"><img src="./github/btn-source-light.svg" height="34" alt="Source on GitHub"></picture></a>
+<a href="https://shravnchandr.github.io/b1/"><picture><source media="(prefers-color-scheme: dark)" srcset="./github/btn-case-dark.svg"><img src="./github/btn-case-light.svg" height="34" alt="Read the full case"></picture></a>
 </p>
 
-#### <img src="./github/bullet-m.svg" height="22" alt="Line M"> [Predictive maintenance](https://shravnchandr.github.io/#case-maintenance) · Bosch, production ML
-
-Owned an autoencoder that learns what a normal 12-second sensor window looks like, end to end on 40+ TB of telemetry (Databricks/PySpark), run as scheduled jobs. Testing cycles got **4 months shorter**, an estimated **€300K+** a year.
-
-#### <img src="./github/bullet-g.svg" height="22" alt="Line G"> [Valfred](https://shravnchandr.github.io/#case-valfred) · Bosch, applied GenAI
-
-Wrote the design doc, then orchestrated a multi-agent GPT-4o assistant that finds the relevant tables and columns with embeddings, turns questions into SQL and repairs failed queries from their own error messages. Engineers who used to wait an hour to a few days on a data request got an answer in **1–2 minutes**. Beta-tested with about 30 engineers and ready for production rollout; **~81%** of ~500 test queries answered correctly within three attempts.
-
-<p>
-<a href="https://shravnchandr.github.io/#work"><img src="./github/btn-case.svg" height="34" alt="Case studies"></a>
-</p>
-
-<br><br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./github/h4-dark.svg">
-  <img src="./github/h4-light.svg" width="100%" alt="4 · Research">
-</picture>
-
-#### <img src="./github/bullet-a.svg" height="22" alt="Line A"> [Signer-Independent Sign Recognition](https://github.com/shravnchandr/Sign-Language-Translation) · 2024–present
+#### <img src="./github/track-b2.svg" height="22" alt="B2"> [Signer-independent recognition](https://github.com/shravnchandr/Sign-Language-Translation) · 2024–present
 
 From 250 isolated signs toward continuous signing, tested on people and cameras the model has never seen.
 
@@ -103,52 +102,95 @@ From 250 isolated signs toward continuous signing, tested on people and cameras 
 - Runs on the user's device through ONNX Runtime Web, in beta in ASL Guide.
 
 <p>
-<a href="https://github.com/shravnchandr/Sign-Language-Translation"><img src="./github/btn-source.svg" height="34" alt="Source on GitHub"></a>
-<a href="https://github.com/shravnchandr/Sign-Language-Translation/tree/main/docs/experiments"><img src="./github/btn-log.svg" height="34" alt="Experiment log"></a>
+<a href="https://github.com/shravnchandr/Sign-Language-Translation"><picture><source media="(prefers-color-scheme: dark)" srcset="./github/btn-source-dark.svg"><img src="./github/btn-source-light.svg" height="34" alt="Source on GitHub"></picture></a>
+<a href="https://github.com/shravnchandr/Sign-Language-Translation/tree/main/docs/experiments"><picture><source media="(prefers-color-scheme: dark)" srcset="./github/btn-log-dark.svg"><img src="./github/btn-log-light.svg" height="34" alt="Experiment log"></picture></a>
+<a href="https://shravnchandr.github.io/b2/"><picture><source media="(prefers-color-scheme: dark)" srcset="./github/btn-case-dark.svg"><img src="./github/btn-case-light.svg" height="34" alt="Read the full case"></picture></a>
 </p>
 
-#### <img src="./github/bullet-a.svg" height="22" alt="Line A"> Dynamic Sign Language Translator · IEEE ICCAR 2022
+#### <img src="./github/track-b3.svg" height="22" alt="B3"> [A Skip Is Not a No](https://github.com/shravnchandr/music_discovery) · research, music discovery
+
+Should a music app show you an artist again after you skip them? Tested on ten months of public listening logs from Yandex Music (Yambda).
+
+- **Penalising skips didn't help;** it made recommendations slightly worse. Next to a similar song never heard, a skipped song was **3×** as likely to be chosen and finished later, so artists people sampled but never finished turned out to be some of the best places to look.
+- An XGBoost ranking model that knows *how* people skipped found **38% more loved discoveries** than a simple mix of two baselines, and **2.5×** as many by smaller artists, in one pre-registered test on 140,891 listeners kept aside from the start (58% more for smaller artists without their stated boost).
+- Every experiment is logged, including the ones that failed, with what the results don't show.
+
+<p>
+<a href="https://github.com/shravnchandr/music_discovery"><picture><source media="(prefers-color-scheme: dark)" srcset="./github/btn-source-dark.svg"><img src="./github/btn-source-light.svg" height="34" alt="Source on GitHub"></picture></a>
+<a href="https://github.com/shravnchandr/music_discovery/blob/main/EXPERIMENTS.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./github/btn-log-dark.svg"><img src="./github/btn-log-light.svg" height="34" alt="Experiment log"></picture></a>
+<a href="https://shravnchandr.github.io/b3/"><picture><source media="(prefers-color-scheme: dark)" srcset="./github/btn-case-dark.svg"><img src="./github/btn-case-light.svg" height="34" alt="Read the full case"></picture></a>
+</p>
+
+#### <img src="./github/track-b4.svg" height="22" alt="B4"> Dynamic Sign Language Translator · IEEE ICCAR 2022
 
 Real-time recognition of 15 sign phrases from MediaPipe hand landmarks with XGBoost, **90%+** accuracy.
 
 <p>
-<a href="https://doi.org/10.1109/ICCAR55106.2022.9782661"><img src="./github/btn-paper.svg" height="34" alt="IEEE paper"></a>
+<a href="https://doi.org/10.1109/ICCAR55106.2022.9782661"><picture><source media="(prefers-color-scheme: dark)" srcset="./github/btn-paper-dark.svg"><img src="./github/btn-paper-light.svg" height="34" alt="IEEE paper"></picture></a>
 </p>
 
-#### <img src="./github/bullet-r.svg" height="22" alt="Line R"> [Diabetic Retinopathy Classifier](https://github.com/shravnchandr/Diabetic-Retinopathy)
+#### <img src="./github/track-b5.svg" height="22" alt="B5"> [Diabetic Retinopathy Classifier](https://github.com/shravnchandr/Diabetic-Retinopathy)
 
 ResNet50 transfer learning on fundus images (EyePACS → APTOS): **0.96** quadratic weighted kappa and **92.95%** accuracy over 5 severity grades, with Grad-CAM, Grad-CAM++ and Score-CAM maps so each prediction can be checked against the regions that drove it.
 
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./github/h5-dark.svg">
-  <img src="./github/h5-light.svg" width="100%" alt="5 · Live Demo">
+  <source media="(prefers-color-scheme: dark)" srcset="./github/h-hidden-dark.svg">
+  <img src="./github/h-hidden-light.svg" width="100%" alt="Side B · 06 · Hidden track: Try ASL Guide live">
 </picture>
 
-Two demos run on the portfolio, entirely in your browser: **Try live** reads your fingerspelling from the webcam (MediaPipe Hands → 63 landmark values → a small MLP; nothing is uploaded), and the **pipeline replay** in the ASL Guide case study walks HELLO WORLD through recognition and a prototype grammar pass.
+The same fingerspelling model as ASL Guide (A–Z and 0–9, 84% on people it never saw) runs on your camera, in the portfolio page: hand landmarks → 63 values → a small network. Nothing is uploaded. With sound on, the letters A–G play their notes and are written on a staff as you spell.
 
 <p>
-<a href="https://shravnchandr.github.io/#demo"><img src="./github/btn-demo.svg" height="34" alt="Open the live demo"></a>
+<a href="https://shravnchandr.github.io/#bonus"><picture><source media="(prefers-color-scheme: dark)" srcset="./github/btn-demo-dark.svg"><img src="./github/btn-demo-light.svg" height="34" alt="Open the hidden track"></picture></a>
 </p>
 
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./github/h6-dark.svg">
-  <img src="./github/h6-light.svg" width="100%" alt="6 · Stack">
+  <source media="(prefers-color-scheme: dark)" srcset="./github/h-discography-dark.svg">
+  <img src="./github/h-discography-light.svg" width="100%" alt="Discography · experience, newest first">
 </picture>
 
+<a href="https://shravnchandr.github.io/#discography">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./github/discography-dark.svg">
+    <img src="./github/discography-light.svg" width="100%" alt="Discography, newest first: Master of Data Science, UBC, 2026–27 (now); Senior Machine Learning Engineer, Bosch, 2025–26; Machine Learning Engineer, Bosch, 2023–24; Software Developer, Bosch, 2021–23; Junior Analyst (Intern), Goldman Sachs, 2021; BTech, Electrical and Electronics, PES University, 2017–21.">
+  </picture>
+</a>
+
+<details>
+<summary><b>Liner notes for each role</b></summary>
+<br>
+
+- **Senior ML Engineer, Bosch** (Jan 2025 – Jun 2026). Shortened component testing cycles by **4 months** (an estimated **€300K+** a year) with production anomaly detection; let engineers answer their own data questions in **1–2 minutes** with Valfred, instead of requests to data engineers that took an hour to a few days; **halved** processing time and Databricks compute on a 40+ TB PySpark pipeline. Technical point of contact for 5+ initiatives across India, Germany and China; mentored 3 interns into full-time roles.
+- **ML Engineer, Bosch** (Aug 2023 – Dec 2024). Predicted system errors **30 seconds ahead at 0.92 recall** on recorded vehicle diagnostic (AUTOSAR) data, with an Elastic Net model benchmarked against XGBoost. Flagged sensor anomalies across 100+ ECUs at **98% precision and 99.8% recall** with online distribution-shift detection, later used to trace a production model's decline to data drift and trigger retraining. Led the TensorFlow 1.x → PyTorch migration across a multi-GPU Azure environment: training **30–70% faster** depending on the model.
+- **Software Developer, Bosch** (Aug 2021 – Aug 2023). Cut manual data-analysis time by **45%** for 25+ engineers; cut circuit-board cost-estimate error by 30% against quoted prices, and processing time from 60–90 minutes to 5–10.
+- **Junior Analyst (Intern), Goldman Sachs** (Jan – Jul 2021). Made trade bookings **65% faster** than the manual process by automating booking verification.
+- **BTech, Electrical & Electronics, PES University** (2017–2021); capstone published at IEEE ICCAR 2022.
+
+</details>
+
+<br>
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./github/stack-dark.svg">
-  <img src="./github/stack-light.svg" width="100%" alt="Stack. Machine learning: PyTorch, TensorFlow, Scikit-Learn, XGBoost, Transformers, OpenCV, MediaPipe, TensorFlow.js, ONNX, NLTK. Generative AI: Gemini API, GPT-4o, LangGraph, LangChain, RAG, prompt engineering, AI agents, LLM evaluation, Chroma. Data and MLOps: PySpark, Databricks, Azure ML, MLflow, Unity Catalog. Infrastructure: Docker, Kubernetes, Cloud Run, Git, FastAPI, PostgreSQL, Redis, Flask. Languages: Python, JavaScript, TypeScript, SQL, R.">
+  <source media="(prefers-color-scheme: dark)" srcset="./github/h-personnel-dark.svg">
+  <img src="./github/h-personnel-light.svg" width="100%" alt="Personnel · skills, the credits">
 </picture>
+
+<a href="https://shravnchandr.github.io/#personnel">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./github/personnel-dark.svg">
+    <img src="./github/personnel-light.svg" width="100%" alt="Personnel: bold tools play on at least one track. Machine learning: PyTorch (B1, B2, B3, B5), TensorFlow, Scikit-learn, XGBoost (B3, B4), Transformers, OpenCV (B4, B5), MediaPipe (B1, B2, B4), TensorFlow.js (B1), ONNX (B2), NLTK. Generative AI: Gemini API (B1), GPT-4o (A2), LangGraph, LangChain, RAG (A2), prompt engineering, AI agents (A2), LLM evaluation (A2, B1), Chroma. Data and MLOps: PySpark (A1, A3), Databricks (A1, A2, A3), Azure ML, MLflow (A2), Unity Catalog (A2), Polars (B3). Infrastructure: Docker, Cloud Run, FastAPI, PostgreSQL, Redis (all B1), Flask (A4), Kubernetes, Git. Languages: Python (every track but A5), JavaScript, TypeScript, SQL (A2), R.">
+  </picture>
+</a>
 
 <br><br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./github/h7-dark.svg">
-  <img src="./github/h7-light.svg" width="100%" alt="7 · Now">
+  <source media="(prefers-color-scheme: dark)" srcset="./github/h-now-dark.svg">
+  <img src="./github/h-now-light.svg" width="100%" alt="Now playing">
 </picture>
 
 - Testing my 250-sign recognition model in the live ASL Guide app (Signs mode, beta), running on-device.
@@ -165,18 +207,18 @@ Two demos run on the portfolio, entirely in your browser: **Try live** reads you
 <br><br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./github/h8-dark.svg">
-  <img src="./github/h8-light.svg" width="100%" alt="8 · Next Stop">
+  <source media="(prefers-color-scheme: dark)" srcset="./github/h-booking-dark.svg">
+  <img src="./github/h-booking-light.svg" width="100%" alt="Back cover · Let's make the next record">
 </picture>
 
-**ML Engineer or Data Scientist roles.** Based in Vancouver, open to relocating in Canada and the US, or remote. Accessibility-tech collaborations always welcome.
+**ML Engineer and Data Scientist roles:** production ML, applied GenAI, and AI that works for the people who need it. Based in Vancouver; open to relocation, or remote. Accessibility-tech collaborations always welcome.
 
 Accessibility is personal for me: a deaf childhood friend was routinely left out of conversations, which is what got me building sign-language systems. Projects like [Project Euphonia](https://sites.research.google/euphonia/about/) and [Project Relate](https://sites.research.google/relate/) are the kind of work I want to spend my career on. Away from a terminal, I'm playing guitar or hunting for good 80s music.
 
 <p>
-<a href="https://shravnchandr.github.io/#contact"><img src="./github/btn-contact.svg" height="34" alt="Say hi"></a>
-<a href="https://linkedin.com/in/shravnchandr"><img src="./github/btn-linkedin.svg" height="34" alt="LinkedIn"></a>
-<a href="https://shravnchandr.github.io/Shravan_Chandra_Resume.pdf"><img src="./github/btn-resume.svg" height="34" alt="Résumé (PDF)"></a>
+<a href="https://shravnchandr.github.io/#booking"><picture><source media="(prefers-color-scheme: dark)" srcset="./github/btn-contact-dark.svg"><img src="./github/btn-contact-light.svg" height="34" alt="Booking (contact)"></picture></a>
+<a href="https://linkedin.com/in/shravnchandr"><picture><source media="(prefers-color-scheme: dark)" srcset="./github/btn-linkedin-dark.svg"><img src="./github/btn-linkedin-light.svg" height="34" alt="LinkedIn"></picture></a>
+<a href="https://shravnchandr.github.io/Shravan_Chandra_Resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="./github/btn-resume-dark.svg"><img src="./github/btn-resume-light.svg" height="34" alt="Résumé (PDF)"></picture></a>
 </p>
 
-<sub>End of the line · styled after the 1970 NYCTA Graphics Standards Manual, like <a href="https://shravnchandr.github.io/">shravnchandr.github.io</a></sub>
+<sub>SC-2027 · Stereo · the profile edition of the record at <a href="https://shravnchandr.github.io/">shravnchandr.github.io</a></sub>

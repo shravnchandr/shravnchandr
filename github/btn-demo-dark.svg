@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 216 34" width="216" height="34" role="img" aria-label="Open the hidden track">
+<style>.d{font-family:'Archivo Black','Arial Black',Impact,sans-serif;font-weight:900;text-transform:uppercase}.s{font-family:Newsreader,Georgia,'Times New Roman',serif}.m{font-family:'IBM Plex Mono','SF Mono',ui-monospace,Menlo,Consolas,monospace}</style>
+<rect x="1" y="1" width="214" height="32" fill="#EFE7D6" stroke="#EFE7D6" stroke-width="2"/>
+<text x="16" y="21.5" class="m" font-size="13" font-weight="600" fill="#141416" text-anchor="start">Open the hidden track</text>
+<text x="200" y="21.5" class="m" font-size="13" font-weight="600" fill="#141416" text-anchor="end">↗</text>
+</svg>

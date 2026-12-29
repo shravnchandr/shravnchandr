@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 444" width="880" height="444" role="img" aria-label="Personnel. Bold tools play on at least one track. Machine Learning &amp; Deep Learning: PyTorch (on B1 B2 B3 B5), TensorFlow, Scikit-learn, XGBoost (on B3 B4), Transformers, OpenCV (on B4 B5), MediaPipe (on B1 B2 B4), TensorFlow.js (on B1), ONNX (on B2), NLTK; Generative AI &amp; LLMs: Gemini API (on B1), GPT-4o (on A2), LangGraph, LangChain, RAG (on A2), Prompt engineering, AI agents (on A2), LLM evaluation (on A2 B1), Chroma; Data &amp; MLOps: PySpark (on A1 A3), Databricks (on A1 A2 A3), Azure ML, MLflow (on A2), Unity Catalog (on A2), Polars (on B3); Infrastructure &amp; tooling: Docker (on B1), Kubernetes, Cloud Run (on B1), Git, FastAPI (on B1), PostgreSQL (on B1), Redis (on B1), Flask (on A4); Languages: Python (on A1 A2 A3 A4 B1 B2 B3 B4 B5), JavaScript, TypeScript, SQL (on A2), R">
+<style>.d{font-family:'Archivo Black','Arial Black',Impact,sans-serif;font-weight:900;text-transform:uppercase}.s{font-family:Newsreader,Georgia,'Times New Roman',serif}.m{font-family:'IBM Plex Mono','SF Mono',ui-monospace,Menlo,Consolas,monospace}</style>
+<rect x="0.5" y="0.5" width="879" height="443" fill="#141416" stroke="#EFE7D6" stroke-width="1"/>
+<text x="24.0" y="32" class="m" font-size="10.5" font-weight="600" fill="#EFE7D6" text-anchor="start" letter-spacing="0.8">Machine Learning &amp;</text>
+<text x="24.0" y="46" class="m" font-size="10.5" font-weight="600" fill="#EFE7D6" text-anchor="start" letter-spacing="0.8">Deep Learning</text>
+<rect x="24.0" y="56" width="155.2" height="2" fill="#EFE7D6"/>
+<text x="24.0" y="78" class="s" font-size="15" font-weight="600" fill="#EFE7D6" text-anchor="start">PyTorch</text>
+<text x="24.0" y="92" class="m" font-size="9.5" font-weight="600" fill="#9DB2FF" text-anchor="start">B1</text>
+<text x="45.0" y="92" class="m" font-size="9.5" font-weight="600" fill="#9DB2FF" text-anchor="start">B2</text>
+<text x="66.0" y="92" class="m" font-size="9.5" font-weight="600" fill="#9DB2FF" text-anchor="start">B3</text>
+<text x="87.0" y="92" class="m" font-size="9.5" font-weight="600" fill="#9DB2FF" text-anchor="start">B5</text>
+<text x="24.0" y="114" class="s" font-size="15" font-weight="400" fill="#8F897D" text-anchor="start">TensorFlow</text>
+<text x="24.0" y="150" class="s" font-size="15" font-weight="400" fill="#8F897D" text-anchor="start">Scikit-learn</text>
+<text x="24.0" y="186" class="s" font-size="15" font-weight="600" fill="#EFE7D6" text-anchor="start">XGBoost</text>
+<text x="24.0" y="200" class="m" font-size="9.5" font-weight="600" fill="#9DB2FF" text-anchor="start">B3</text>
+<text x="45.0" y="200" class="m" font-size="9.5" font-weight="600" fill="#9DB2FF" text-anchor="start">B4</text>
+<text x="24.0" y="222" class="s" font-size="15" font-weight="400" fill="#8F897D" text-anchor="start">Transformers</text>
+<text x="24.0" y="258" class="s" font-size="15" font-weight="600" fill="#EFE7D6" text-anchor="start">OpenCV</text>
+<text x="24.0" y="272" class="m" font-size="9.5" font-weight="600" fill="#9DB2FF" text-anchor="start">B4</text>
+<text x="45.0" y="272" class="m" font-size="9.5" font-weight="600" fill="#9DB2FF" text-anchor="start">B5</text>
+<text x="24.0" y="294" class="s" font-size="15" font-weight="600" fill="#EFE7D6" text-anchor="start">MediaPipe</text>
+<text x="24.0" y="308" class="m" font-size="9.5" font-weight="600" fill="#9DB2FF" text-anchor="start">B1</text>
+<text x="45.0" y="308" class="m" font-size="9.5" font-weight="600" fill="#9DB2FF" text-anchor="start">B2</text>
+<text x="66.0" y="308" class="m" font-size="9.5" font-weight="600" fill="#9DB2FF" text-anchor="start">B4</text>
+<text x="24.0" y="330" class="s" font-size="15" font-weight="600" fill="#EFE7D6" text-anchor="start">TensorFlow.js</text>
+<text x="24.0" y="344" class="m" font-size="9.5" font-weight="600" fill="#9DB2FF" text-anchor="start">B1</text>
+<text x="24.0" y="366" class="s" font-size="15" font-weight="600" fill="#EFE7D6" text-anchor="start">ONNX</text>
+<text x="24.0" y="380" class="m" font-size="9.5" font-weight="600" fill="#9DB2FF" text-anchor="start">B2</text>
+<text x="24.0" y="402" class="s" font-size="15" font-weight="400" fill="#8F897D" text-anchor="start">NLTK</text>
+<text x="193.2" y="46" class="m" font-size="10.5" font-weight="600" fill="#EFE7D6" text-anchor="start" letter-spacing="0.8">Generative AI &amp; LLMs</text>
+<rect x="193.2" y="56" width="155.2" height="2" fill="#EFE7D6"/>
+<text x="193.2" y="78" class="s" font-size="15" font-weight="600" fill="#EFE7D6" text-anchor="start">Gemini API</text>
+<text x="193.2" y="92" class="m" font-size="9.5" font-weight="600" fill="#9DB2FF" text-anchor="start">B1</text>
+<text x="193.2" y="114" class="s" font-size="15" font-weight="600" fill="#EFE7D6" text-anchor="start">GPT-4o</text>
+<text x="193.2" y="128" class="m" font-size="9.5" font-weight="600" fill="#F07A55" text-anchor="start">A2</text>
+<text x="193.2" y="150" class="s" font-size="15" font-weight="400" fill="#8F897D" text-anchor="start">LangGraph</text>
+<text x="193.2" y="186" class="s" font-size="15" font-weight="400" fill="#8F897D" text-anchor="start">LangChain</text>
+<text x="193.2" y="222" class="s" font-size="15" font-weight="600" fill="#EFE7D6" text-anchor="start">RAG</text>
+<text x="193.2" y="236" class="m" font-size="9.5" font-weight="600" fill="#F07A55" text-anchor="start">A2</text>
+<text x="193.2" y="258" class="s" font-size="15" font-weight="400" fill="#8F897D" text-anchor="start">Prompt engineering</text>
+<text x="193.2" y="294" class="s" font-size="15" font-weight="600" fill="#EFE7D6" text-anchor="start">AI agents</text>
+<text x="193.2" y="308" class="m" font-size="9.5" font-weight="600" fill="#F07A55" text-anchor="start">A2</text>
+<text x="193.2" y="330" class="s" font-size="15" font-weight="600" fill="#EFE7D6" text-anchor="start">LLM evaluation</text>
+<text x="193.2" y="344" class="m" font-size="9.5" font-weight="600" fill="#F07A55" text-anchor="start">A2</text>
+<text x="214.2" y="344" class="m" font-size="9.5" font-weight="600" fill="#9DB2FF" text-anchor="start">B1</text>
+<text x="193.2" y="366" class="s" font-size="15" font-weight="400" fill="#8F897D" text-anchor="start">Chroma</text>
+<text x="362.4" y="46" class="m" font-size="10.5" font-weight="600" fill="#EFE7D6" text-anchor="start" letter-spacing="0.8">Data &amp; MLOps</text>
+<rect x="362.4" y="56" width="155.2" height="2" fill="#EFE7D6"/>
+<text x="362.4" y="78" class="s" font-size="15" font-weight="600" fill="#EFE7D6" text-anchor="start">PySpark</text>
+<text x="362.4" y="92" class="m" font-size="9.5" font-weight="600" fill="#F07A55" text-anchor="start">A1</text>
+<text x="383.4" y="92" class="m" font-size="9.5" font-weight="600" fill="#F07A55" text-anchor="start">A3</text>
+<text x="362.4" y="114" class="s" font-size="15" font-weight="600" fill="#EFE7D6" text-anchor="start">Databricks</text>
+<text x="362.4" y="128" class="m" font-size="9.5" font-weight="600" fill="#F07A55" text-anchor="start">A1</text>
+<text x="383.4" y="128" class="m" font-size="9.5" font-weight="600" fill="#F07A55" text-anchor="start">A2</text>
+<text x="404.4" y="128" class="m" font-size="9.5" font-weight="600" fill="#F07A55" text-anchor="start">A3</text>
+<text x="362.4" y="150" class="s" font-size="15" font-weight="400" fill="#8F897D" text-anchor="start">Azure ML</text>
+<text x="362.4" y="186" class="s" font-size="15" font-weight="600" fill="#EFE7D6" text-anchor="start">MLflow</text>
+<text x="362.4" y="200" class="m" font-size="9.5" font-weight="600" fill="#F07A55" text-anchor="start">A2</text>
+<text x="362.4" y="222" class="s" font-size="15" font-weight="600" fill="#EFE7D6" text-anchor="start">Unity Catalog</text>
+<text x="362.4" y="236" class="m" font-size="9.5" font-weight="600" fill="#F07A55" text-anchor="start">A2</text>
+<text x="362.4" y="258" class="s" font-size="15" font-weight="600" fill="#EFE7D6" text-anchor="start">Polars</text>
+<text x="362.4" y="272" class="m" font-size="9.5" font-weight="600" fill="#9DB2FF" text-anchor="start">B3</text>
+<text x="531.6" y="32" class="m" font-size="10.5" font-weight="600" fill="#EFE7D6" text-anchor="start" letter-spacing="0.8">Infrastructure &amp;</text>
+<text x="531.6" y="46" class="m" font-size="10.5" font-weight="600" fill="#EFE7D6" text-anchor="start" letter-spacing="0.8">tooling</text>
+<rect x="531.6" y="56" width="155.2" height="2" fill="#EFE7D6"/>
+<text x="531.6" y="78" class="s" font-size="15" font-weight="600" fill="#EFE7D6" text-anchor="start">Docker</text>
+<text x="531.6" y="92" class="m" font-size="9.5" font-weight="600" fill="#9DB2FF" text-anchor="start">B1</text>
+<text x="531.6" y="114" class="s" font-size="15" font-weight="400" fill="#8F897D" text-anchor="start">Kubernetes</text>
+<text x="531.6" y="150" class="s" font-size="15" font-weight="600" fill="#EFE7D6" text-anchor="start">Cloud Run</text>
+<text x="531.6" y="164" class="m" font-size="9.5" font-weight="600" fill="#9DB2FF" text-anchor="start">B1</text>
+<text x="531.6" y="186" class="s" font-size="15" font-weight="400" fill="#8F897D" text-anchor="start">Git</text>
+<text x="531.6" y="222" class="s" font-size="15" font-weight="600" fill="#EFE7D6" text-anchor="start">FastAPI</text>
+<text x="531.6" y="236" class="m" font-size="9.5" font-weight="600" fill="#9DB2FF" text-anchor="start">B1</text>
+<text x="531.6" y="258" class="s" font-size="15" font-weight="600" fill="#EFE7D6" text-anchor="start">PostgreSQL</text>
+<text x="531.6" y="272" class="m" font-size="9.5" font-weight="600" fill="#9DB2FF" text-anchor="start">B1</text>
+<text x="531.6" y="294" class="s" font-size="15" font-weight="600" fill="#EFE7D6" text-anchor="start">Redis</text>
+<text x="531.6" y="308" class="m" font-size="9.5" font-weight="600" fill="#9DB2FF" text-anchor="start">B1</text>
+<text x="531.6" y="330" class="s" font-size="15" font-weight="600" fill="#EFE7D6" text-anchor="start">Flask</text>
+<text x="531.6" y="344" class="m" font-size="9.5" font-weight="600" fill="#F07A55" text-anchor="start">A4</text>
+<text x="700.8" y="46" class="m" font-size="10.5" font-weight="600" fill="#EFE7D6" text-anchor="start" letter-spacing="0.8">Languages</text>
+<rect x="700.8" y="56" width="155.2" height="2" fill="#EFE7D6"/>
+<text x="700.8" y="78" class="s" font-size="15" font-weight="600" fill="#EFE7D6" text-anchor="start">Python</text>
+<text x="700.8" y="92" class="m" font-size="9.5" font-weight="600" fill="#F07A55" text-anchor="start">A1</text>
+<text x="721.8" y="92" class="m" font-size="9.5" font-weight="600" fill="#F07A55" text-anchor="start">A2</text>
+<text x="742.8" y="92" class="m" font-size="9.5" font-weight="600" fill="#F07A55" text-anchor="start">A3</text>
+<text x="763.8" y="92" class="m" font-size="9.5" font-weight="600" fill="#F07A55" text-anchor="start">A4</text>
+<text x="784.8" y="92" class="m" font-size="9.5" font-weight="600" fill="#9DB2FF" text-anchor="start">B1</text>
+<text x="805.8" y="92" class="m" font-size="9.5" font-weight="600" fill="#9DB2FF" text-anchor="start">B2</text>
+<text x="826.8" y="92" class="m" font-size="9.5" font-weight="600" fill="#9DB2FF" text-anchor="start">B3</text>
+<text x="700.8" y="114" class="s" font-size="15" font-weight="400" fill="#8F897D" text-anchor="start">JavaScript</text>
+<text x="700.8" y="150" class="s" font-size="15" font-weight="400" fill="#8F897D" text-anchor="start">TypeScript</text>
+<text x="700.8" y="186" class="s" font-size="15" font-weight="600" fill="#EFE7D6" text-anchor="start">SQL</text>
+<text x="700.8" y="200" class="m" font-size="9.5" font-weight="600" fill="#F07A55" text-anchor="start">A2</text>
+<text x="700.8" y="222" class="s" font-size="15" font-weight="400" fill="#8F897D" text-anchor="start">R</text>
+</svg>

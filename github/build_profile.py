@@ -1,62 +1,55 @@
 #!/usr/bin/env python3
-"""Build the static SVGs for the GitHub profile README, in the portfolio's NYC Subway
-signage design (shravnchandr.github.io, after the 1970 NYCTA Graphics Standards Manual).
+"""Build the static SVGs for the GitHub profile README, in the portfolio's "Record" design
+(shravnchandr.github.io: the site is an LP, SC-2027, with an industry Side A and a research Side B).
 
     python3 github/build_profile.py        # writes github/*.svg
 
-Content mirrors the portfolio: update the portfolio first, then the dicts below.
-The daily analytics card is drawn separately by update_analytics.py (same tokens).
+Content mirrors the portfolio: update the portfolio first (html/*.html), then the data below.
+The daily analytics card is drawn separately by update_analytics.py (same tokens and helpers).
 Standard library only.
 
-Signage rules (same as the portfolio's CLAUDE.md):
-  · Colour = route. Accent colours only on route bullets and lines; text stays black/white.
-  · Signs are black in both themes, with a thin white rule near the top.
-  · Circles are reserved for route bullets; everything else is a 4px-radius rectangle.
-  · One sans (Helvetica stack): names 500, bullets 700. No gradients, glows or shadows.
+Design rules (same as the portfolio's css/variables.css):
+  · Two themes: "sleeve" (light: cream paper, ink) and "vinyl" (dark: the record, cream ink).
+  · Colour means one thing: red = Side A (industry), blue = Side B (research & accessible AI),
+    gold = "now" (the thing in progress). The album art stays dark in both themes.
+  · Archivo Black uppercase for titles and big numbers, Newsreader for text, IBM Plex Mono for labels.
+    In an <img> SVG GitHub can't load web fonts, so each stack falls back to a close system font
+    (Arial Black, Georgia, the system mono).
+  · Rectangles everywhere; circles only for records (and the album art's shapes).
 """
 from html import escape
 from pathlib import Path
 
 OUT = Path(__file__).resolve().parent
 
-SANS = "'Helvetica Neue',Helvetica,Arial,sans-serif"
-MONO = "'Fira Code','SF Mono',ui-monospace,Menlo,Consolas,monospace"
+DISP = "'Archivo Black','Arial Black',Impact,sans-serif"
+SERIF = "Newsreader,Georgia,'Times New Roman',serif"
+MONO = "'IBM Plex Mono','SF Mono',ui-monospace,Menlo,Consolas,monospace"
 W = 880          # README content width (GitHub renders ~830-890px; SVGs scale to 100%)
-R = 4            # --radius
-
-# Route fills + letter colour (css/variables.css)
-ROUTES = {
-    'blue':   ('#0062cf', '#ffffff'), 'purple': ('#b933ad', '#ffffff'),
-    'orange': ('#ff6319', '#0a0a0a'), 'green':  ('#00873c', '#ffffff'),
-    'yellow': ('#fccc0a', '#0a0a0a'), 'teal':   ('#00a1de', '#0a0a0a'),
-    'red':    ('#d6302a', '#ffffff'), 'brown':  ('#996633', '#ffffff'),
-    'grey':   ('#6d6e71', '#ffffff'), 'lime':   ('#6cbe45', '#0a0a0a'),
-}
-SIGN = {'bg': '#050505', 'text': '#f5f5f5', 'dim': '#bdbdbd', 'rule': '#f5f5f5', 'line': '#3a3a3a'}
 
 THEMES = {
-    'dark': {'surface': '#141414', 'hi': '#1e1e1e', 'border': '#2c2c2c', 'text': '#f2f2f2',
-             'dim': '#cccccc', 'muted': '#949494', 'ring': 'rgba(255,255,255,0.22)', 'outline': 'none'},
-    'light': {'surface': '#fdfcf9', 'hi': '#efebe4', 'border': '#d6d0c4', 'text': '#111111',
-              'dim': '#333333', 'muted': '#57534c', 'ring': 'rgba(0,0,0,0.14)', 'outline': 'rgba(0,0,0,0.18)'},
+    'light': {'bg': '#EFE7D6', 'card': '#FFFDF8', 'ink': '#17171A', 'dim': '#4A4740', 'muted': '#6B665C',
+              'line': '#D3C9B4', 'a': '#B5351A', 'b': '#1E44C2', 'a_fill': '#D2421B', 'b_fill': '#1E44C2',
+              'gold': '#E3A92B', 'on_fill': '#FFFDF8'},
+    'dark': {'bg': '#141416', 'card': '#202024', 'ink': '#EFE7D6', 'dim': '#B9B2A3', 'muted': '#8F897D',
+             'line': '#3A3A40', 'a': '#F07A55', 'b': '#9DB2FF', 'a_fill': '#E4572E', 'b_fill': '#3B5FE0',
+             'gold': '#E9B23C', 'on_fill': '#FFFDF8'},
 }
+ART = {'bg': '#16161A', 'ink': '#F4EFE3', 'red': '#D2421B', 'blue': '#1E44C2', 'gold': '#E3A92B'}   # album art, both themes
 
 
 # ── Helpers ────────────────────────────────────────────────────────────────
-def text_w(s, size, bold=False):
-    """Rough Helvetica advance width (no font metrics available in an <img> SVG)."""
-    narrow = set('ilI.,:;|!\'1 ()[]-ftjr')
-    wide = set('MWmw@%—')
-    w = 0.0
-    for ch in s:
-        w += 0.30 if ch in narrow else 0.86 if ch in wide else 0.70 if ch.isupper() or ch.isdigit() else 0.55
-    return w * size * (1.06 if bold else 1.0)
+def text_w(s, size, font='serif', ls=0.0):
+    """Rough advance width (no font metrics in an <img> SVG): mono 0.6em, display caps ~0.8em, serif ~0.5em."""
+    per = {'mono': 0.6, 'disp': 0.8, 'serif': 0.56}[font]   # serif generous: GitHub falls back to the reader's fonts
+    return len(s) * (size * per + ls)
 
 
 def svg(width, height, body, label):
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" width="{width}" '
             f'height="{height}" role="img" aria-label="{escape(label)}">\n'
-            f'<style>.s{{font-family:{SANS}}}.m{{font-family:{MONO}}}</style>\n{body}\n</svg>\n')
+            f'<style>.d{{font-family:{DISP};font-weight:900;text-transform:uppercase}}'
+            f'.s{{font-family:{SERIF}}}.m{{font-family:{MONO}}}</style>\n{body}\n</svg>\n')
 
 
 def t(x, y, s, size, fill, weight=400, anchor='start', cls='s', ls=None, extra=''):
@@ -65,25 +58,24 @@ def t(x, y, s, size, fill, weight=400, anchor='start', cls='s', ls=None, extra='
             f'fill="{fill}" text-anchor="{anchor}"{lsp}{extra}>{escape(s)}</text>')
 
 
-def bullet(cx, cy, d, letter, route, outline='none'):
-    fill, on = ROUTES[route]
-    stroke = f' stroke="{outline}" stroke-width="1"' if outline != 'none' else ''
-    return (f'<circle cx="{cx}" cy="{cy}" r="{d / 2}" fill="{fill}"{stroke}/>'
-            + t(cx, cy + d * 0.215, letter, round(d * 0.62, 1), on, 700, 'middle'))
+def chip(x, y, label, fill, ink='#FFFDF8', size=11):
+    """A side label, as on the site's tracklist (SIDE A, B1 …): a filled rectangle, mono caps."""
+    w = round(text_w(label, size, 'mono', 1.1) + 14, 1)
+    return (f'<rect x="{x}" y="{y}" width="{w}" height="{size + 9}" fill="{fill}"/>'
+            + t(x + 7, y + size + 3.5, label, size, ink, 600, cls='m', ls=1.1)), w
 
 
-def sign_rect(x, y, w, h, lg=False):
-    ry = y + (10 if lg else 8)
-    return (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{R}" fill="{SIGN["bg"]}"/>'
-            f'<rect x="{x}" y="{ry}" width="{w}" height="{3 if lg else 2}" fill="{SIGN["rule"]}"/>')
+def side_fill(th, code):
+    return th['a_fill'] if code[0].upper() == 'A' else th['b_fill']
 
 
-def line_card(x, y, w, h, route, th):
-    fill = ROUTES[route][0]
-    cid = f'c{x}_{y}'
-    return (f'<clipPath id="{cid}"><rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{R}"/></clipPath>'
-            f'<rect x="{x + .5}" y="{y + .5}" width="{w - 1}" height="{h - 1}" rx="{R}" fill="{th["surface"]}" stroke="{th["border"]}"/>'
-            f'<rect x="{x}" y="{y}" width="{w}" height="6" fill="{fill}" clip-path="url(#{cid})"/>')
+def side_ink(th, code):
+    return th['a'] if code[0].upper() == 'A' else th['b']
+
+
+def panel(w, h, th):
+    """Every block sits on its own paper (or vinyl) card, so it reads the same on GitHub's white or dark."""
+    return f'<rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" fill="{th["bg"]}" stroke="{th["ink"]}" stroke-width="1"/>'
 
 
 def write(name, content):
@@ -91,296 +83,276 @@ def write(name, content):
     print('wrote', name)
 
 
-# ── Hero: one black sign, the same in both themes ─────────────────────────
-def hero():
-    H = 300
-    b = [sign_rect(0, 0, W, H, lg=True)]
-    b.append(t(36, 52.5, 'VANCOUVER, BC · CANADA & US', 12, SIGN['dim'], 700, ls=0.9))
-    b.append(t(34, 126, 'Shravan Chandra', 58, SIGN['text'], 700, ls=-1.6))
-    b.append(t(36, 162, 'Machine Learning Engineer', 21, SIGN['text'], 500))
-    x = 36
-    for letter, route, name in (('M', 'blue', 'Production ML'), ('G', 'purple', 'Applied GenAI'),
-                                ('A', 'yellow', 'Accessible AI')):
-        b.append(bullet(x + 13, 199, 26, letter, route))
-        b.append(t(x + 34, 205.5, name, 17, SIGN['text'], 500))
-        x += 34 + text_w(name, 17) + 26
-    b.append(t(36, 250, 'Nearly five years at Bosch: production ML, 40 TB-scale data pipelines', 14.5, SIGN['dim']))
-    b.append(t(36, 271, 'and multi-agent GenAI. Now completing a Master of Data Science at UBC.', 14.5, SIGN['dim']))
-
-    # Right: the hiring information board
-    bx = 590
-    b.append(f'<rect x="{bx - 22}" y="36" width="1" height="238" fill="{SIGN["line"]}"/>')
-    b.append(t(bx, 52, 'HIRING INFORMATION', 11, SIGN['dim'], 700, ls=1.1))
-    rows = (('BASED IN', 'Vancouver, BC', 'Relocation in Canada & the US, or remote'),
-            ('LOOKING FOR', 'ML Engineer or Data Scientist', 'Production ML · applied GenAI · data'),
-            ('EDUCATION', 'Master of Data Science, UBC', 'Graduating June 2027'))
-    y = 86
-    for dt, dd, sub in rows:
-        b.append(t(bx, y, dt, 10, SIGN['dim'], 700, ls=1))
-        b.append(t(bx, y + 21, dd, 16, SIGN['text'], 500))
-        b.append(t(bx, y + 39, sub, 11.5, SIGN['dim']))
-        y += 64
-    return svg(W, H, '\n'.join(b), 'Shravan Chandra, Machine Learning Engineer: Production ML, Applied GenAI, '
-               'Accessible AI. Based in Vancouver; Master of Data Science at UBC, graduating June 2027.')
+# ── Hero: the album cover with its record, and the pitch ────────────────────
+def album(x, y, s):
+    """The site's cover art: a dark sleeve with a blue circle, a red circle and a gold bar, the name below."""
+    cid = f'art{x}_{y}'
+    return '\n'.join([
+        f'<clipPath id="{cid}"><rect x="{x}" y="{y}" width="{s}" height="{s}"/></clipPath>',
+        f'<rect x="{x}" y="{y}" width="{s}" height="{s}" fill="{ART["bg"]}"/>',
+        f'<g clip-path="url(#{cid})">',
+        f'<circle cx="{x + s * 0.83}" cy="{y + s * 0.19}" r="{s * 0.31}" fill="{ART["blue"]}"/>',
+        f'<circle cx="{x + s * 0.27}" cy="{y + s * 0.49}" r="{s * 0.19}" fill="{ART["red"]}"/>',
+        f'<rect x="{x + s * 0.52}" y="{y + s * 0.22}" width="{s * 0.24}" height="{s * 0.09}" fill="{ART["gold"]}"/>',
+        '</g>',
+        t(x + 16, y + 26, 'SC-2027', 10, ART['ink'], 400, cls='m', ls=1.4),
+        t(x + 16, y + 40, 'MACHINE LEARNING ENGINEER', 10, ART['ink'], 400, cls='m', ls=1.4),
+        t(x + 14, y + s - 52, 'Shravan', 40, ART['ink'], 900, cls='d', ls=-0.5),
+        t(x + 14, y + s - 16, 'Chandra', 40, ART['ink'], 900, cls='d', ls=-0.5),
+    ])
 
 
-# ── Section header: a route strip (6px rule, bullet + name, summary right) ──
+def record(cx, cy, r):
+    rings = ''.join(f'<circle cx="{cx}" cy="{cy}" r="{rr}" fill="none" stroke="#23232A" stroke-width="1.4"/>'
+                    for rr in range(int(r * 0.38), int(r) - 2, 5))
+    return (f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="#121214" stroke="#3A3A40" stroke-width="2.5"/>{rings}'
+            f'<circle cx="{cx}" cy="{cy}" r="{r * 0.3}" fill="{ART["red"]}"/><circle cx="{cx}" cy="{cy}" r="{r * 0.06}" fill="#EFE7D6"/>')
+
+
+def hero(th):
+    H, s = 320, 272
+    b = [panel(W, H, th), record(24 + s - 40, 24 + s / 2, s / 2 - 6), album(24, 24, s)]
+    x = 410
+    b.append(t(x, 52, 'THE DEBUT LP · VANCOUVER, BC', 11, th['ink'], 400, cls='m', ls=1.4))
+    b.append(t(x, 92, 'I build AI that actually works', 28, th['ink'], 600))
+    b.append(t(x, 124, 'for the people who need it.', 28, th['ink'], 600))
+    for i, line in enumerate(('Nearly five years at Bosch: production ML, 40 TB-scale',
+                              'data pipelines and multi-agent GenAI. Now completing a',
+                              'Master of Data Science at UBC, graduating June 2027.')):
+        b.append(t(x, 160 + i * 21, line, 15, th['dim']))
+    y = 238
+    n = counts()
+    for code, fill, text in (('SIDE A', th['a_fill'], f"Industry · {n['a']} tracks"),
+                             ('SIDE B', th['b_fill'], f"Research & accessible AI · {n['b']} tracks + a hidden track")):
+        c, w = chip(x, y, code, fill)
+        b.append(c)
+        b.append(t(x + w + 10, y + 14.5, text, 12, th['ink'], 400, cls='m'))
+        y += 30
+    return svg(W, H, '\n'.join(b), 'Shravan Chandra, Machine Learning Engineer, Vancouver. I build AI that actually works '
+               'for the people who need it. Nearly five years at Bosch: production ML, 40 TB-scale data pipelines and '
+               'multi-agent GenAI; now completing a Master of Data Science at UBC, graduating June 2027.')
+
+
+# ── Section heads: double rule, mono kicker, display title (as on the site) ──
 SECTIONS = {
-    1: ('red', 'At a Glance', '3 projects · the result each one is measured by'),
-    2: ('blue', 'Experience', 'Now at UBC · nearly 5 years at Bosch · nearly 3 in ML'),
-    3: ('orange', 'Selected Work', '3 case studies · ownership → decision → result'),
-    4: ('purple', 'Research', '3 projects · 1 IEEE publication'),
-    5: ('yellow', 'Live Demo', 'Runs in your browser · nothing uploaded'),
-    6: ('green', 'Stack', 'What I reach for'),
-    7: ('brown', 'Now', 'Updated Nov 2026'),
-    8: ('grey', 'Next Stop', "Let's build something real"),
+    # {…} slots are counted from TRACKS and STACK (counts()), so adding a track can't leave them behind
+    'tracklist': ('THE RECORD · SIDE A + SIDE B', 'Tracklist', '{n} tracks + a hidden track'),
+    'side-a': ('SIDE A · INDUSTRY · {a_min} MIN', 'Side A', 'Bosch · Goldman Sachs'),
+    'side-b': ('SIDE B · RESEARCH & ACCESSIBLE AI · {b_min} MIN + LIVE', 'Side B', 'Personal project · research · UBC'),
+    'discography': ('EXPERIENCE · NEWEST FIRST', 'Discography', 'Now at UBC · nearly five years at Bosch'),
+    'hidden': ('SIDE B · {hid} · HIDDEN TRACK', 'Try ASL Guide live', 'Runs in your browser · nothing uploaded'),
+    'personnel': ('SKILLS · THE CREDITS', 'Personnel', '{tools} tools · bold ones play on a track'),
+    'now': ('LINER NOTES · UPDATED DEC 2026', 'Now playing', 'What I’m working on'),   # change with the notes
+    'booking': ('BACK COVER · CONTACT', 'Let’s make the next record', 'ML Engineer · Data Scientist'),
 }
 
 
-def header(n, th):
-    route, name, meta = SECTIONS[n]
-    H = 62
-    b = [f'<rect x="0" y="0" width="{W}" height="6" fill="{ROUTES[route][0]}"/>',
-         bullet(19, 38, 36, str(n), route, th['outline']),
-         t(48, 47, name, 28, th['text'], 500, ls=-0.4),
-         t(W, 45, meta, 13, th['muted'], 400, 'end')]
-    return svg(W, H, '\n'.join(b), f'{n} · {name}')
+def counts():
+    played = {s: [x for x in TRACKS[s] if x[3] != 'live'] for s in TRACKS}
+    mins = {s: sum(int(x[3].split()[0]) for x in played[s]) for s in played}
+    return {'a': len(played['A']), 'b': len(played['B']), 'n': len(played['A']) + len(played['B']),
+            'a_min': mins['A'], 'b_min': mins['B'], 'hid': f"{len(played['B']) + 1:02d}",
+            'tools': sum(len(tools) for _, tools in STACK)}
 
 
-# ── 1 · At a Glance: three line cards ─────────────────────────────────────
-TILES = (
-    ('blue', [('M', 'blue')], 'BOSCH · PRODUCTION ML', 'Predictive maintenance', '€300K+',
-     ['a year, estimated · testing cycles', '4 months shorter'], ['Owned the anomaly-detection model,', 'from data to production.']),
-    ('purple', [('G', 'purple')], 'BOSCH · APPLIED GENAI', 'Valfred: GenAI data assistant', '1–2 min',
-     ['self-serve answers, instead of data', 'requests that took hours to days'], ['Wrote the design doc and orchestrated', 'the multi-agent assistant on Databricks.']),
-    ('yellow', [('A', 'yellow'), ('G', 'purple')], 'PERSONAL PROJECT · LIVE', 'ASL Guide', '84%',
-     ['fingerspelling recognized for people it', 'never saw, in a free app anyone can use'], ['Built and launched the whole platform:', 'recognition, translation, practice.']),
+def header(key, th):
+    k, title, meta = (x.format(**counts()) for x in SECTIONS[key])
+    H = 92
+    accent = {'side-a': th['a_fill'], 'side-b': th['b_fill']}.get(key)
+    b = [f'<rect x="0" y="0" width="{W}" height="3" fill="{th["ink"]}"/>',
+         f'<rect x="0" y="7" width="{W}" height="1" fill="{th["ink"]}"/>']
+    if accent:   # a side's head carries its colour, as the side buttons on the site do
+        b.append(f'<rect x="0" y="{H - 5}" width="120" height="5" fill="{accent}"/>')
+    b += [t(0, 34, k, 11, th['ink'], 400, cls='m', ls=1.4),
+          t(-2, 76, title, 40, th['ink'], 900, cls='d', ls=-0.4),
+          t(W, 74, meta, 12, th['muted'], 400, 'end', cls='m')]
+    return svg(W, H, '\n'.join(b), f'{title}. {k.title()}')
+
+
+# ── Tracklist: both sides, as on the site ─────────────────────────────────
+TRACKS = {
+    'A': [('A1', 'Predictive maintenance', '€300K+ a year · testing 4 months shorter', '1 min', True),
+          ('A2', 'Valfred', 'Data requests: hours → 2 minutes', '2 min', True),
+          ('A3', '40 TB telemetry pipeline', 'Half the processing time and compute', '1 min', False),
+          ('A4', 'Circuit-board cost estimates', '60–90 minutes → 5–10, with 30% less error', '1 min', False),
+          ('A5', 'Goldman Sachs', 'Trade bookings 65% faster', '1 min', False)],
+    'B': [('B1', 'ASL Guide', '84% on signers it never saw', '2 min', True),
+          ('B2', 'Signer-independent recognition', '53% → 73% for new Deaf signers', '2 min', True),
+          ('B3', 'A Skip Is Not a No', '38% more artists people come to love', '2 min', True),
+          ('B4', 'IEEE ICCAR 2022', '90%+ on 15 sign phrases, in real time', '1 min', False),
+          ('B5', 'Retinopathy classifier', '0.96 kappa · interpretable grading', '1 min', False),
+          ('B6', 'Try ASL Guide live', 'Hidden track · fingerspell to your camera', 'live', False)],
+}
+
+
+def tracklist(th):
+    rh, top, gap = 52, 52, 24
+    cw = (W - 48 - gap) / 2
+    H = top + rh * max(len(v) for v in TRACKS.values()) + 26
+    b = [panel(W, H, th)]
+    for col, side in enumerate('AB'):
+        x = 24 + col * (cw + gap)
+        fill = side_fill(th, side)
+        c, _ = chip(x, 20, f'SIDE {side}', fill)
+        b.append(c)
+        label = f"INDUSTRY · {counts()['a_min']} MIN" if side == 'A' else f"RESEARCH & ACCESSIBLE AI · {counts()['b_min']} MIN + LIVE"
+        b.append(t(x + 74, 34, label, 10.5, th['ink'], 400, cls='m', ls=1.1))
+        y = top
+        b.append(f'<rect x="{x}" y="{y}" width="{cw}" height="2" fill="{th["ink"]}"/>')
+        for code, title, sub, length, case in TRACKS[side]:
+            hidden = length == 'live'
+            b.append(t(x + 2, y + 31, code[1:].zfill(2), 12, side_ink(th, code), 600, cls='m'))
+            b.append(t(x + 36, y + 24, title, 17, th['ink'], 600))
+            # Right column: the reading time, and under it the tag (FULL CASE opens a gatefold on the site)
+            b.append(t(x + cw - 2, y + 22, length, 11, th['muted'], 400, 'end', cls='m'))
+            if case or hidden:
+                tw = 66 if case else 46
+                tx = x + cw - 2 - tw
+                if case:
+                    b.append(f'<rect x="{tx}" y="{y + 29}" width="{tw}" height="15" fill="none" stroke="{th["ink"]}" stroke-width="1"/>')
+                else:
+                    b.append(f'<rect x="{tx}" y="{y + 29}" width="{tw}" height="15" fill="{th["gold"]}"/>')
+                b.append(t(tx + tw / 2, y + 40, 'FULL CASE' if case else 'BONUS', 9, th['ink'] if case else '#17171A', 600, 'middle', cls='m', ls=0.8))
+            b.append(t(x + 36, y + 42, sub, 13.5, th['dim'], 400, extra=' font-style="italic"'))
+            y += rh
+            b.append(f'<rect x="{x}" y="{y}" width="{cw}" height="1" fill="{th["line"]}"/>')
+    label = '; '.join(f'{c} {ti}: {s}' for side in 'AB' for c, ti, s, _, _ in TRACKS[side])
+    return svg(W, H, '\n'.join(b), f'Tracklist. Side A, industry; Side B, research and accessible AI. {label}.')
+
+
+# ── Discography: experience, newest first ─────────────────────────────────
+ROLES = (   # mirrors html/discography.html
+    ('2026–27', 'Master of Data Science', 'University of British Columbia · Vancouver',
+     'Graduate study, alongside the sign-recognition research on Side B.', ['B2'], True),
+    ('2025–26', 'Senior Machine Learning Engineer', 'Bosch Global Software Technologies · Bengaluru',
+     'Production ML, applied GenAI and data infrastructure; point of contact for 5+ initiatives.', ['A1', 'A2', 'A3'], False),
+    ('2023–24', 'Machine Learning Engineer', 'Bosch Global Software Technologies · Bengaluru',
+     'Failure prediction, drift detection and training infrastructure on vehicle diagnostic data.', [], False),
+    ('2021–23', 'Software Developer', 'Bosch Global Software Technologies · Bengaluru',
+     'Automation tools, GUIs and analysis pipelines for hardware engineering teams.', ['A4'], False),
+    ('2021', 'Junior Analyst (Intern)', 'Goldman Sachs · Bengaluru · Remote', 'Automated booking verification.', ['A5'], False),
+    ('2017–21', 'BTech, Electrical & Electronics', 'PES University', 'Capstone published at IEEE ICCAR 2022.', ['B4'], False),
 )
 
 
-def transfer(x, cy, letters):
-    """Two lines meeting: both bullets in a white station pill with a black ring."""
-    d, gap = 16, 2
-    w = len(letters) * d + (len(letters) - 1) * gap + 8
-    out = [f'<rect x="{x}" y="{cy - 13}" width="{w}" height="26" rx="13" fill="#ffffff" stroke="#0a0a0a" stroke-width="3"/>']
-    cx = x + 4 + d / 2
-    for letter, route in letters:
-        out.append(bullet(cx, cy, d, letter, route))
-        cx += d + gap
-    return '\n'.join(out), w
+def discography(th):
+    rh = 64
+    H = 20 + rh * len(ROLES) + 8
+    b = [panel(W, H, th)]
+    y = 20
+    for yrs, role, org, what, feat, now in ROLES:
+        b.append(t(24, y + 24, yrs, 18, th['ink'], 900, cls='d'))
+        b.append(t(150, y + 20, role, 17, th['ink'], 600))
+        rx = round(150 + text_w(role, 17, 'serif') + 12, 1)
+        if now:
+            b.append(f'<rect x="{rx}" y="{y + 6}" width="40" height="18" fill="{th["gold"]}"/>')
+            b.append(t(rx + 20, y + 19, 'NOW', 10, '#17171A', 600, 'middle', cls='m', ls=1))
+        b.append(t(150, y + 37, org, 10.5, th['muted'], 400, cls='m', ls=0.6))
+        b.append(t(150, y + 54, what, 13.5, th['dim']))
+        fx = W - 24
+        for code in reversed(feat):
+            c, w = chip(0, 0, code, side_fill(th, code), size=10)
+            fx = round(fx - w, 1)
+            b.append(f'<g transform="translate({fx},{y + 8})">{c}</g>')
+            fx -= 6
+        if feat:
+            b.append(t(fx - 4, y + 21, 'FEATURED ON', 9.5, th['muted'], 400, 'end', cls='m', ls=0.8))
+        y += rh
+        if yrs != ROLES[-1][0]:
+            b.append(f'<rect x="24" y="{y - 2}" width="{W - 48}" height="1" fill="{th["line"]}"/>')
+    label = '; '.join(f'{r[0]}, {r[1]}, {r[2]}' for r in ROLES)
+    return svg(W, H, '\n'.join(b), f'Discography, newest first: {label}.')
 
 
-def impact(th):
-    H, gap = 250, 14
-    cw = (W - 2 * gap) / 3
-    b = []
-    for i, (route, bullets, badge, name, val, label, owned) in enumerate(TILES):
-        x = round(i * (cw + gap), 1)
-        b.append(line_card(x, 0, cw, H, route, th))
-        if len(bullets) == 1:
-            b.append(bullet(x + 31, 36, 20, bullets[0][0], bullets[0][1], th['outline']))
-            bx = x + 48
-        else:
-            pill, pw = transfer(x + 20, 36, bullets)
-            b.append(pill)
-            bx = x + 28 + pw
-        b.append(t(bx, 40.5, badge, 11, th['text'], 700, ls=0.9))
-        b.append(t(x + 21, 72, name, 17, th['text'], 700, ls=-0.2))
-        b.append(t(x + 19, 122, val, 44, th['text'], 700, ls=-1.6))
-        b.append(t(x + 21, 146, label[0], 12.5, th['text'], 700))
-        b.append(t(x + 21, 163, label[1], 12.5, th['text'], 700))
-        b.append(f'<rect x="{x + 21}" y="177" width="{cw - 42}" height="1" fill="{th["border"]}"/>')
-        b.append(t(x + 21, 199, owned[0], 12.5, th['dim']))
-        b.append(t(x + 21, 216, owned[1], 12.5, th['dim']))
-        b.append(t(x + 21, 238, 'Case study', 12, th['text'], 700, extra=' text-decoration="underline"'))
-        ax = round(x + 21 + text_w('Case study', 12, True) * 0.93 + 14, 1)     # NYCTA arrow, as on the buttons
-        b.append(f'<g transform="translate({ax},234)" fill="{th["text"]}">'
-                 f'<rect x="-6" y="-1.25" width="9" height="2.5"/><path d="M2 -5 L7 0 L2 5 Z"/></g>')
-    return svg(W, H, '\n'.join(b), 'At a glance: predictive maintenance at Bosch shortened testing cycles by 4 months, '
-               'an estimated €300K+ a year; Valfred answers data questions in 1–2 minutes instead of hours to days; ASL Guide recognizes '
-               'fingerspelling at 84% accuracy on people it never saw.')
-
-
-# ── 2 · Experience: the career as a horizontal line map ───────────────────
-# Tracks top→bottom: M G D S (as the portfolio's columns M 0 · G 1 · D 2 · S 3). Oldest stop left.
-TRACKS = {'M': 'blue', 'G': 'purple', 'D': 'orange', 'S': 'green'}
-ORDER = 'MGDS'
-STOPS = (
-    ('Jan–Jul 2021', 'Junior Analyst (Intern)', 'Goldman Sachs', 'S',
-     ['Trade bookings 65% faster:', 'automated booking verification.']),
-    ('Aug 2021 – Aug 2023', 'Software Developer', 'Bosch', 'DS',
-     ['45% less manual analysis', 'for 25+ engineers.']),
-    ('Aug 2023 – Dec 2024', 'ML Engineer', 'Bosch', 'MD',
-     ['Errors predicted 30 s ahead', 'at 0.92 recall; drift detection.']),
-    ('Jan 2025 – Jun 2026', 'Senior ML Engineer', 'Bosch', 'MGD',
-     ['€300K+ a year (est.);', 'testing cycles 4 months shorter.']),
-    ('Aug 2026 – Jun 2027', 'Master of Data Science', 'UBC · Vancouver', 'MGD',
-     ['Now · graduating', 'in June 2027.']),
+# ── Personnel: the credits, as on the site ────────────────────────────────
+STACK = (   # mirrors html/personnel.html: (tool, tracks it plays on)
+    ('Machine Learning & Deep Learning', [('PyTorch', 'B1 B2 B3 B5'), ('TensorFlow', ''), ('Scikit-learn', ''), ('XGBoost', 'B3 B4'),
+        ('Transformers', ''), ('OpenCV', 'B4 B5'), ('MediaPipe', 'B1 B2 B4'), ('TensorFlow.js', 'B1'), ('ONNX', 'B2'), ('NLTK', '')]),
+    ('Generative AI & LLMs', [('Gemini API', 'B1'), ('GPT-4o', 'A2'), ('LangGraph', ''), ('LangChain', ''), ('RAG', 'A2'),
+        ('Prompt engineering', ''), ('AI agents', 'A2'), ('LLM evaluation', 'A2 B1'), ('Chroma', '')]),
+    ('Data & MLOps', [('PySpark', 'A1 A3'), ('Databricks', 'A1 A2 A3'), ('Azure ML', ''), ('MLflow', 'A2'), ('Unity Catalog', 'A2'), ('Polars', 'B3')]),
+    ('Infrastructure & tooling', [('Docker', 'B1'), ('Kubernetes', ''), ('Cloud Run', 'B1'), ('Git', ''), ('FastAPI', 'B1'),
+        ('PostgreSQL', 'B1'), ('Redis', 'B1'), ('Flask', 'A4')]),
+    ('Languages', [('Python', 'A1 A2 A3 A4 B1 B2 B3 B4 B5'), ('JavaScript', ''), ('TypeScript', ''), ('SQL', 'A2'), ('R', '')]),
 )
 
 
-KEY = (('M', 'blue', 'Production ML'), ('G', 'purple', 'Applied GenAI'),
-       ('D', 'orange', 'Data infrastructure'), ('S', 'green', 'Software & tooling'))
-
-
-def linemap(th):
-    H = 312
-    col = W / len(STOPS)
-    ty0, tgap = 34, 16            # first track y, spacing
-    ty = {k: ty0 + i * tgap for i, k in enumerate(ORDER)}
-    xs = [round(col * i + 30, 1) for i in range(len(STOPS))]
-    b = []
-    # Stripes between consecutive stops for the lines they share
-    for i in range(len(STOPS) - 1):
-        shared = [k for k in ORDER if k in STOPS[i][3] and k in STOPS[i + 1][3]]   # fixed order: stable SVGs
-        for k in shared:
-            stroke = f' stroke="{th["outline"]}" stroke-width="1"' if th['outline'] != 'none' else ''
-            b.append(f'<rect x="{xs[i]}" y="{ty[k] - 4}" width="{xs[i + 1] - xs[i]}" height="8" fill="{ROUTES[TRACKS[k]][0]}"{stroke}/>')
-    # Lines continue past the current stop (the line goes on)
-    for k in STOPS[-1][3]:
-        b.append(f'<rect x="{xs[-1]}" y="{ty[k] - 4}" width="{W - xs[-1] - 6}" height="8" fill="{ROUTES[TRACKS[k]][0]}"/>')
-    for i, (when, role, org, lines, out) in enumerate(STOPS):
-        x = xs[i]
-        rows = [ty[k] for k in lines]
-        top, bot = min(rows) - 9, max(rows) + 9
-        now = i == len(STOPS) - 1
-        b.append(f'<rect x="{x - 9}" y="{top}" width="18" height="{bot - top}" rx="9" fill="#ffffff" '
-                 f'stroke="#0a0a0a" stroke-width="3"/>')
-        if th['outline'] == 'none':   # dark: a faint ring outside the black border, as on the portfolio
-            b.append(f'<rect x="{x - 13}" y="{top - 4}" width="26" height="{bot - top + 8}" rx="13" fill="none" '
-                     f'stroke="{th["ring"]}" stroke-width="1"/>')
-        # Bullets for the lines this stop serves
-        bx = x - 10
-        by = ty0 + 4 * tgap + 24
-        for k in lines:
-            b.append(bullet(bx + 9, by, 18, k, TRACKS[k], th['outline']))
-            bx += 21
-        if now:   # the express diamond and a black-and-white NOW tag (colour stays for routes)
-            dx = bx + 11
-            b.append(f'<rect x="{dx - 6.5}" y="{by - 6.5}" width="13" height="13" fill="{ROUTES["yellow"][0]}" '
-                     f'transform="rotate(45 {dx} {by})"/>')
-            b.append(t(dx, by + 3, '★', 8, ROUTES['yellow'][1], 700, 'middle'))
-            b.append(f'<rect x="{dx + 13}" y="{by - 9}" width="38" height="18" rx="2" fill="{th["text"]}"/>')
-            b.append(t(dx + 32, by + 4, 'NOW', 10, th['surface'], 700, 'middle', ls=0.8))
-        ly = by + 34
-        b.append(t(x - 10, ly, when, 11, th['muted'], 700))
-        b.append(t(x - 10, ly + 22, role, 14.5 if len(role) < 22 else 13.5, th['text'], 700, ls=-0.2))
-        b.append(t(x - 10, ly + 40, org, 12, th['dim']))
-        b.append(t(x - 10, ly + 66, out[0], 11.5, th['dim']))
-        b.append(t(x - 10, ly + 82, out[1], 11.5, th['dim']))
-    # Line key: what each track means
-    kx, ky = 20, H - 14
-    b.append(f'<rect x="0" y="{ky - 22}" width="{W}" height="1" fill="{th["border"]}"/>')
-    for letter, route, name in KEY:
-        b.append(bullet(kx, ky - 4, 16, letter, route, th['outline']))
-        b.append(t(kx + 13, ky + 0.5, name, 12, th['dim']))
-        kx += 13 + text_w(name, 12) * 0.93 + 30
-    return svg(W, H, '\n'.join(b), 'Career line map: Goldman Sachs intern 2021, Bosch Software Developer 2021–2023, '
-               'ML Engineer 2023–2024, Senior ML Engineer 2025–2026, now Master of Data Science at UBC until June 2027. '
-               'Lines: M Production ML, G Applied GenAI, D Data infrastructure, '
-               'S Software and tooling.')
-
-
-# ── 6 · Stack: five route tiles ───────────────────────────────────────────
-STACK = (   # mirrors html/stack.html in the portfolio (37 tools, Dec 2026)
-    ('M', 'blue', 'Machine Learning & Deep Learning', ['PyTorch', 'TensorFlow', 'Scikit-Learn', 'XGBoost', 'Transformers',
-                                                       'OpenCV', 'MediaPipe', 'TensorFlow.js', 'ONNX', 'NLTK']),
-    ('G', 'purple', 'Generative AI & LLMs', ['Gemini API', 'GPT-4o', 'LangGraph', 'LangChain', 'RAG', 'Prompt Eng.',
-                                            'AI Agents', 'LLM Evaluation', 'Chroma']),
-    ('D', 'orange', 'Data & MLOps', ['PySpark', 'Databricks', 'Azure ML', 'MLflow', 'Unity Catalog']),
-    ('S', 'green', 'Infrastructure & tooling', ['Docker', 'Kubernetes', 'Cloud Run', 'Git', 'FastAPI', 'PostgreSQL',
-                                                'Redis', 'Flask']),
-    ('L', 'grey', 'Languages', ['Python', 'JavaScript', 'TypeScript', 'SQL', 'R']),
-)
-
-
-def stack(th):
-    gap = 10
-    cw = (W - 4 * gap) / 5
-    inner = cw - 28
-    tag_h, tag_gap, fs = 22, 5, 11.5
-    layouts, heights = [], []
-    for _, _, title, tags in STACK:
-        rows, cur, cur_w = [], [], 0
-        for tag in tags:
-            w = text_w(tag, fs, True) + 14
-            if cur and cur_w + w > inner:
-                rows.append(cur); cur, cur_w = [], 0
-            cur.append((tag, w)); cur_w += w + tag_gap
-        rows.append(cur)
-        layouts.append(rows)
-        heights.append(len(rows))
-    H = 98 + max(heights) * (tag_h + tag_gap) + 10
-    b = []
-    for i, (letter, route, title, _) in enumerate(STACK):
-        x = round(i * (cw + gap), 1)
-        b.append(line_card(x, 0, cw, H, route, th))
-        b.append(bullet(x + 27, 36, 26, letter, route, th['outline']))
-        words = title.split(' ')
-        l1, l2 = title, ''
-        if text_w(title, 14, True) > inner:
+def personnel(th):
+    gap = 14
+    cw = (W - 48 - 4 * gap) / 5
+    rows = max(len(tools) for _, tools in STACK)
+    lh = 36
+    H = 74 + rows * lh + 10
+    b = [panel(W, H, th)]
+    for i, (group, tools) in enumerate(STACK):
+        x = round(24 + i * (cw + gap), 1)
+        words, l1, l2 = group.split(' '), group, ''
+        if text_w(group, 10.5, 'mono', 0.8) > cw:
             for j in range(len(words), 0, -1):
-                if text_w(' '.join(words[:j]), 14, True) <= inner:
+                if text_w(' '.join(words[:j]), 10.5, 'mono', 0.8) <= cw:
                     l1, l2 = ' '.join(words[:j]), ' '.join(words[j:]); break
-        b.append(t(x + 14, 70, l1, 14, th['text'], 700))
+        b.append(t(x, 32 if l2 else 46, l1, 10.5, th['ink'], 600, cls='m', ls=0.8))
         if l2:
-            b.append(t(x + 14, 87, l2, 14, th['text'], 700))
-        y = 100
-        for row in layouts[i]:
-            tx = x + 14
-            for tag, w in row:
-                b.append(f'<rect x="{tx}" y="{y}" width="{round(w, 1)}" height="{tag_h}" rx="{R}" fill="{th["hi"]}" stroke="{th["border"]}"/>')
-                b.append(t(round(tx + w / 2, 1), y + 15, tag, fs, th['text'], 500, 'middle'))
-                tx += w + tag_gap
-            y += tag_h + tag_gap
-    names = '; '.join(f'{title}: {", ".join(tags)}' for _, _, title, tags in STACK)
-    return svg(W, int(H), '\n'.join(b), f'Stack. {names}')
+            b.append(t(x, 46, l2, 10.5, th['ink'], 600, cls='m', ls=0.8))
+        b.append(f'<rect x="{x}" y="56" width="{cw}" height="2" fill="{th["ink"]}"/>')
+        y = 78
+        for tool, credits in tools:
+            played = bool(credits)
+            b.append(t(x, y, tool, 15, th['ink'] if played else th['muted'], 600 if played else 400))
+            if played:   # the tracks it plays on, in each side's colour
+                cx = x
+                for code in credits.split():
+                    if cx + 20 > x + cw:
+                        break
+                    b.append(t(cx, y + 14, code, 9.5, side_ink(th, code), 600, cls='m'))
+                    cx += 21
+            y += lh
+    names = '; '.join(f'{g}: ' + ', '.join(n + (f' (on {c})' if c else '') for n, c in tl) for g, tl in STACK)
+    return svg(W, int(H), '\n'.join(b), f'Personnel. Bold tools play on at least one track. {names}')
 
 
-# ── Buttons: rectangles, like the portfolio's .v2-btn-* (black signs, both themes) ──
+# ── Buttons and track chips (one version: they read on GitHub's white and dark alike) ──
 BUTTONS = {
-    'portfolio': ('Portfolio', True), 'live': ('Try ASL Guide live', True), 'resume': ('Résumé (PDF)', False),
-    'linkedin': ('LinkedIn', False), 'contact': ('Say hi', False), 'source': ('Source on GitHub', False),
-    'log': ('Experiment log', False), 'case': ('Case studies', False), 'paper': ('IEEE paper', False),
-    'demo': ('Open the live demo', True),
+    'portfolio': ('Play the record', True), 'live': ('Try ASL Guide live', True), 'resume': ('Résumé (PDF)', False),
+    'linkedin': ('LinkedIn', False), 'contact': ('Booking', False), 'source': ('Source on GitHub', False),
+    'log': ('Experiment log', False), 'case': ('Read the full case', False), 'paper': ('IEEE paper', False),
+    'demo': ('Open the hidden track', True),
 }
 
 
-def button(label, primary):
+def button(label, primary, th):
+    """Primary: solid in the theme's ink (as the site's Play button). Secondary: an outline on paper."""
     fs, h = 13, 34
-    w = round(text_w(label, fs, True) * 0.93 + 50)
-    arrow_x = w - 22
-    fill, ink, stroke = ('#f5f5f5', '#0a0a0a', '#0a0a0a') if primary else ('#050505', '#f5f5f5', '#5a5a5a')
-    b = [f'<rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="{R}" fill="{fill}" stroke="{stroke}" stroke-width="2"/>',
-         t(16, 21.5, label, fs, ink, 700),
-         # NYCTA arrow, pointing up-right (opens elsewhere)
-         f'<g transform="translate({arrow_x},{h / 2}) rotate(-45)" fill="{ink}">'
-         f'<rect x="-6" y="-1.25" width="9" height="2.5"/><path d="M2 -5 L7 0 L2 5 Z"/></g>']
+    w = round(text_w(label, fs, 'mono') + 52)
+    if primary:
+        fill, ink, stroke = th['ink'], th['bg'], th['ink']
+    else:
+        fill, ink, stroke = th['bg'], th['ink'], th['ink']
+    b = [f'<rect x="1" y="1" width="{w - 2}" height="{h - 2}" fill="{fill}" stroke="{stroke}" stroke-width="2"/>',
+         t(16, 21.5, label, fs, ink, 600, cls='m'),
+         t(w - 16, 21.5, '↗', fs, ink, 600, 'end', cls='m')]
     return svg(w, h, '\n'.join(b), label)
 
 
-def route_bullet(letters):
-    """Inline bullet for README headings: one route bullet, or a transfer pill for two."""
-    if len(letters) == 1:
-        letter, route = letters[0]
-        return svg(24, 24, bullet(12, 12, 22, letter, route), f'Line {letter}')
-    pill, w = transfer(2, 13, letters)
-    return svg(round(w + 4), 26, pill, 'Transfer: lines ' + ' and '.join(l for l, _ in letters))
+def track_chip(code):
+    fill = THEMES['light']['a_fill'] if code[0] == 'A' else THEMES['light']['b_fill']
+    c, w = chip(1, 1, code, fill, size=12)
+    return svg(round(w + 2), 23, c, f'Side {code[0]}, track {code[1]}')
 
 
 def main():
-    for name, letters in (('m', [('M', 'blue')]), ('g', [('G', 'purple')]), ('a', [('A', 'yellow')]),
-                          ('r', [('R', 'teal')]), ('ag', [('A', 'yellow'), ('G', 'purple')])):
-        write(f'bullet-{name}.svg', route_bullet(letters))
-    write('hero.svg', hero())
+    for code in [x[0] for side in TRACKS.values() for x in side if x[3] != 'live']:
+        write(f'track-{code.lower()}.svg', track_chip(code))
     for mode, th in THEMES.items():
-        write(f'glance-{mode}.svg', impact(th))
-        write(f'line-{mode}.svg', linemap(th))
-        write(f'stack-{mode}.svg', stack(th))
-        for n in SECTIONS:
-            write(f'h{n}-{mode}.svg', header(n, th))
+        write(f'hero-{mode}.svg', hero(th))
+        write(f'tracklist-{mode}.svg', tracklist(th))
+        write(f'discography-{mode}.svg', discography(th))
+        write(f'personnel-{mode}.svg', personnel(th))
+        for key in SECTIONS:
+            write(f'h-{key}-{mode}.svg', header(key, th))
     for key, (label, primary) in BUTTONS.items():
-        write(f'btn-{key}.svg', button(label, primary))
+        for mode, th in THEMES.items():
+            write(f'btn-{key}-{mode}.svg', button(label, primary, th))
 
 
 if __name__ == '__main__':
