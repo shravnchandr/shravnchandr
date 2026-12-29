@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" width="880" height="300" role="img" aria-label="GitHub activity: 990 contributions in the last year across 29 original repositories; top language Jupyter Notebook at 63.0 percent">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" width="880" height="300" role="img" aria-label="GitHub activity: 998 contributions in the last year across 29 original repositories; top language Jupyter Notebook at 63.2 percent">
 <style>.d{font-family:'Archivo Black','Arial Black',Impact,sans-serif;font-weight:900;text-transform:uppercase}.s{font-family:Newsreader,Georgia,'Times New Roman',serif}.m{font-family:'IBM Plex Mono','SF Mono',ui-monospace,Menlo,Consolas,monospace}</style>
 <rect x="0.5" y="0.5" width="879" height="299" fill="#141416" stroke="#EFE7D6" stroke-width="1"/>
 <rect x="480" y="24" width="1" height="252" fill="#3A3A40"/>
 <text x="24" y="36" class="m" font-size="10.5" font-weight="400" fill="#EFE7D6" text-anchor="start" letter-spacing="1.1">RUN-OUT GROOVE · GITHUB ACTIVITY · 12 MONTHS</text>
 <rect x="24" y="46" width="432" height="2" fill="#EFE7D6"/>
-<text x="24" y="92" class="d" font-size="30" font-weight="900" fill="#EFE7D6" text-anchor="start">990</text>
+<text x="24" y="92" class="d" font-size="30" font-weight="900" fill="#EFE7D6" text-anchor="start">998</text>
 <text x="24" y="110" class="s" font-size="13" font-weight="400" fill="#B9B2A3" text-anchor="start">contributions</text>
 <text x="174" y="92" class="d" font-size="30" font-weight="900" fill="#EFE7D6" text-anchor="start">29</text>
 <text x="174" y="110" class="s" font-size="13" font-weight="400" fill="#B9B2A3" text-anchor="start">original repos</text>
-<text x="324" y="92" class="d" font-size="30" font-weight="900" fill="#EFE7D6" text-anchor="start">84</text>
+<text x="324" y="92" class="d" font-size="30" font-weight="900" fill="#EFE7D6" text-anchor="start">85</text>
 <text x="324" y="110" class="s" font-size="13" font-weight="400" fill="#B9B2A3" text-anchor="start">active days · 9d best</text>
 <text x="24.0" y="142" class="m" font-size="9" font-weight="400" fill="#8F897D" text-anchor="start" letter-spacing="0.6">DEC</text>
 <rect x="24.0" y="150.0" width="6.3" height="9" fill="#25252A"/>
@@ -355,15 +355,15 @@
 <rect x="412.8" y="150.0" width="6.3" height="9" fill="#3A3A40"/>
 <rect x="412.8" y="160.8" width="6.3" height="9" fill="#3A3A40"/>
 <rect x="412.8" y="171.6" width="6.3" height="9" fill="#25252A"/>
-<rect x="412.8" y="182.4" width="6.3" height="9" fill="#3A3A40"/>
+<rect x="412.8" y="182.4" width="6.3" height="9" fill="#6B675E"/>
 <rect x="412.8" y="193.2" width="6.3" height="9" fill="#3A3A40"/>
 <rect x="412.8" y="204.0" width="6.3" height="9" fill="#3A3A40"/>
-<rect x="412.8" y="214.8" width="6.3" height="9" fill="#3A3A40"/>
+<rect x="412.8" y="214.8" width="6.3" height="9" fill="#6B675E"/>
 <rect x="420.9" y="150.0" width="6.3" height="9" fill="#25252A"/>
 <rect x="420.9" y="160.8" width="6.3" height="9" fill="#EFE7D6"/>
 <rect x="420.9" y="171.6" width="6.3" height="9" fill="#6B675E"/>
 <rect x="420.9" y="182.4" width="6.3" height="9" fill="#6B675E"/>
-<rect x="420.9" y="193.2" width="6.3" height="9" fill="#6B675E"/>
+<rect x="420.9" y="193.2" width="6.3" height="9" fill="#B9B2A3"/>
 <rect x="420.9" y="204.0" width="6.3" height="9" fill="#EFE7D6"/>
 <rect x="420.9" y="214.8" width="6.3" height="9" fill="#EFE7D6"/>
 <rect x="429.0" y="150.0" width="6.3" height="9" fill="#B9B2A3"/>
@@ -379,7 +379,7 @@
 <rect x="437.1" y="182.4" width="6.3" height="9" fill="#25252A"/>
 <rect x="437.1" y="193.2" width="6.3" height="9" fill="#25252A"/>
 <rect x="437.1" y="204.0" width="6.3" height="9" fill="#3A3A40"/>
-<rect x="437.1" y="214.8" width="6.3" height="9" fill="#25252A"/>
+<rect x="437.1" y="214.8" width="6.3" height="9" fill="#3A3A40"/>
 <text x="24" y="272" class="m" font-size="10" font-weight="400" fill="#8F897D" text-anchor="start">52 weeks · refreshed daily · updated Dec 29</text>
 <rect x="356" y="263" width="10" height="10" fill="#25252A"/>
 <rect x="370" y="263" width="10" height="10" fill="#3A3A40"/>
@@ -390,19 +390,19 @@
 <text x="428" y="272" class="m" font-size="9.5" font-weight="400" fill="#8F897D" text-anchor="start">More</text>
 <text x="504" y="36" class="m" font-size="10.5" font-weight="400" fill="#EFE7D6" text-anchor="start" letter-spacing="1.1">TOP LANGUAGES · PUBLIC, NON-FORK</text>
 <rect x="504" y="46" width="352" height="2" fill="#EFE7D6"/>
-<rect x="504.0" y="66" width="220.0" height="12" fill="#3B5FE0"/>
-<rect x="726.0" y="66" width="70.9" height="12" fill="#E4572E"/>
-<rect x="798.9" y="66" width="21.3" height="12" fill="#E9B23C"/>
-<rect x="822.2" y="66" width="20.2" height="12" fill="#EFE7D6"/>
-<rect x="844.4" y="66" width="6.5" height="12" fill="#8F897D"/>
+<rect x="504.0" y="66" width="220.7" height="12" fill="#3B5FE0"/>
+<rect x="726.7" y="66" width="71.6" height="12" fill="#E4572E"/>
+<rect x="800.3" y="66" width="21.3" height="12" fill="#E9B23C"/>
+<rect x="823.6" y="66" width="19.5" height="12" fill="#EFE7D6"/>
+<rect x="845.1" y="66" width="5.8" height="12" fill="#8F897D"/>
 <rect x="852.8" y="66" width="3.2" height="12" fill="#3A3A40"/>
 <rect x="504.0" y="99" width="12" height="12" fill="#3B5FE0"/>
 <text x="524.0" y="110" class="s" font-size="15" font-weight="600" fill="#EFE7D6" text-anchor="start">Jupyter</text>
-<text x="668.0" y="110" class="m" font-size="11" font-weight="400" fill="#B9B2A3" text-anchor="end">63.0%</text>
+<text x="668.0" y="110" class="m" font-size="11" font-weight="400" fill="#B9B2A3" text-anchor="end">63.2%</text>
 <rect x="504.0" y="122" width="164.0" height="1" fill="#3A3A40"/>
 <rect x="688.0" y="99" width="12" height="12" fill="#E4572E"/>
 <text x="708.0" y="110" class="s" font-size="15" font-weight="600" fill="#EFE7D6" text-anchor="start">Python</text>
-<text x="852.0" y="110" class="m" font-size="11" font-weight="400" fill="#B9B2A3" text-anchor="end">20.7%</text>
+<text x="852.0" y="110" class="m" font-size="11" font-weight="400" fill="#B9B2A3" text-anchor="end">20.9%</text>
 <rect x="688.0" y="122" width="164.0" height="1" fill="#3A3A40"/>
 <rect x="504.0" y="135" width="12" height="12" fill="#E9B23C"/>
 <text x="524.0" y="146" class="s" font-size="15" font-weight="600" fill="#EFE7D6" text-anchor="start">TypeScript</text>
@@ -410,11 +410,11 @@
 <rect x="504.0" y="158" width="164.0" height="1" fill="#3A3A40"/>
 <rect x="688.0" y="135" width="12" height="12" fill="#EFE7D6"/>
 <text x="708.0" y="146" class="s" font-size="15" font-weight="600" fill="#EFE7D6" text-anchor="start">HTML / CSS</text>
-<text x="852.0" y="146" class="m" font-size="11" font-weight="400" fill="#B9B2A3" text-anchor="end">6.3%</text>
+<text x="852.0" y="146" class="m" font-size="11" font-weight="400" fill="#B9B2A3" text-anchor="end">6.1%</text>
 <rect x="688.0" y="158" width="164.0" height="1" fill="#3A3A40"/>
 <rect x="504.0" y="171" width="12" height="12" fill="#8F897D"/>
 <text x="524.0" y="182" class="s" font-size="15" font-weight="600" fill="#EFE7D6" text-anchor="start">JavaScript</text>
-<text x="668.0" y="182" class="m" font-size="11" font-weight="400" fill="#B9B2A3" text-anchor="end">2.4%</text>
+<text x="668.0" y="182" class="m" font-size="11" font-weight="400" fill="#B9B2A3" text-anchor="end">2.2%</text>
 <rect x="504.0" y="194" width="164.0" height="1" fill="#3A3A40"/>
 <rect x="688.0" y="171" width="12" height="12" fill="#3A3A40"/>
 <text x="708.0" y="182" class="s" font-size="15" font-weight="600" fill="#EFE7D6" text-anchor="start">R / Shell</text>
