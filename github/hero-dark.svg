@@ -3,16 +3,16 @@
 <rect x="0.5" y="0.5" width="879" height="319" fill="#141416" stroke="#EFE7D6" stroke-width="1"/>
 <circle cx="256" cy="160.0" r="130.0" fill="#121214" stroke="#3A3A40" stroke-width="2.5"/><circle cx="256" cy="160.0" r="49" fill="none" stroke="#23232A" stroke-width="1.4"/><circle cx="256" cy="160.0" r="54" fill="none" stroke="#23232A" stroke-width="1.4"/><circle cx="256" cy="160.0" r="59" fill="none" stroke="#23232A" stroke-width="1.4"/><circle cx="256" cy="160.0" r="64" fill="none" stroke="#23232A" stroke-width="1.4"/><circle cx="256" cy="160.0" r="69" fill="none" stroke="#23232A" stroke-width="1.4"/><circle cx="256" cy="160.0" r="74" fill="none" stroke="#23232A" stroke-width="1.4"/><circle cx="256" cy="160.0" r="79" fill="none" stroke="#23232A" stroke-width="1.4"/><circle cx="256" cy="160.0" r="84" fill="none" stroke="#23232A" stroke-width="1.4"/><circle cx="256" cy="160.0" r="89" fill="none" stroke="#23232A" stroke-width="1.4"/><circle cx="256" cy="160.0" r="94" fill="none" stroke="#23232A" stroke-width="1.4"/><circle cx="256" cy="160.0" r="99" fill="none" stroke="#23232A" stroke-width="1.4"/><circle cx="256" cy="160.0" r="104" fill="none" stroke="#23232A" stroke-width="1.4"/><circle cx="256" cy="160.0" r="109" fill="none" stroke="#23232A" stroke-width="1.4"/><circle cx="256" cy="160.0" r="114" fill="none" stroke="#23232A" stroke-width="1.4"/><circle cx="256" cy="160.0" r="119" fill="none" stroke="#23232A" stroke-width="1.4"/><circle cx="256" cy="160.0" r="124" fill="none" stroke="#23232A" stroke-width="1.4"/><circle cx="256" cy="160.0" r="39.0" fill="#D2421B"/><circle cx="256" cy="160.0" r="7.8" fill="#EFE7D6"/>
 <clipPath id="art24_24"><rect x="24" y="24" width="272" height="272"/></clipPath>
-<rect x="24" y="24" width="272" height="272" fill="#16161A"/>
+<rect x="24" y="24" width="272" height="272" fill="#EFE7D6"/>
 <g clip-path="url(#art24_24)">
-<circle cx="249.76" cy="75.68" r="84.32" fill="#1E44C2"/>
-<circle cx="97.44" cy="157.28" r="51.68" fill="#D2421B"/>
-<rect x="165.44" y="83.84" width="65.28" height="24.48" fill="#E3A92B"/>
+<circle cx="249.76" cy="75.68" r="84.32" fill="#3B5FE0"/>
+<circle cx="97.44" cy="157.28" r="51.68" fill="#E4572E"/>
+<rect x="165.44" y="83.84" width="65.28" height="24.48" fill="#E9B23C"/>
 </g>
-<text x="40" y="50" class="m" font-size="10" font-weight="400" fill="#F4EFE3" text-anchor="start" letter-spacing="1.4">SC-2027</text>
-<text x="40" y="64" class="m" font-size="10" font-weight="400" fill="#F4EFE3" text-anchor="start" letter-spacing="1.4">MACHINE LEARNING ENGINEER</text>
-<text x="38" y="244" class="d" font-size="40" font-weight="900" fill="#F4EFE3" text-anchor="start" letter-spacing="-0.5">Shravan</text>
-<text x="38" y="280" class="d" font-size="40" font-weight="900" fill="#F4EFE3" text-anchor="start" letter-spacing="-0.5">Chandra</text>
+<text x="40" y="50" class="m" font-size="10" font-weight="400" fill="#141416" text-anchor="start" letter-spacing="1.4">SC-2027</text>
+<text x="40" y="64" class="m" font-size="10" font-weight="400" fill="#141416" text-anchor="start" letter-spacing="1.4">MACHINE LEARNING ENGINEER</text>
+<text x="38" y="244" class="d" font-size="40" font-weight="900" fill="#141416" text-anchor="start" letter-spacing="-0.5">Shravan</text>
+<text x="38" y="280" class="d" font-size="40" font-weight="900" fill="#141416" text-anchor="start" letter-spacing="-0.5">Chandra</text>
 <text x="410" y="52" class="m" font-size="11" font-weight="400" fill="#EFE7D6" text-anchor="start" letter-spacing="1.4">THE DEBUT LP · VANCOUVER, BC</text>
 <text x="410" y="92" class="s" font-size="28" font-weight="600" fill="#EFE7D6" text-anchor="start">I build AI that actually works</text>
 <text x="410" y="124" class="s" font-size="28" font-weight="600" fill="#EFE7D6" text-anchor="start">for the people who need it.</text>
