@@ -38,8 +38,8 @@ is written by hand: update it with the images. `update_analytics.py` imports its
 SVG text doesn't wrap and `text_w()` only estimates widths (GitHub can't load web fonts, so the
 SVGs fall back to Arial Black, Georgia and the system mono), so render and look after any copy change.
 
-`previews/card.py` makes the social-preview images for the public repos (ASL-App, music_discovery,
-Sign-Language-Translation); upload them in each repo's Settings → Social preview. Not committed.
+`previews/card.py` makes the social-preview images for the public repos (ASL-App, Diabetic-Retinopathy,
+music_discovery, Sign-Language-Translation); upload them in each repo's Settings → Social preview. Not committed.
 
 ## Design
 
