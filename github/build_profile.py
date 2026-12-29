@@ -35,7 +35,14 @@ THEMES = {
              'line': '#3A3A40', 'a': '#F07A55', 'b': '#9DB2FF', 'a_fill': '#E4572E', 'b_fill': '#3B5FE0',
              'gold': '#E9B23C', 'on_fill': '#FFFDF8'},
 }
-ART = {'bg': '#16161A', 'ink': '#F4EFE3', 'red': '#D2421B', 'blue': '#1E44C2', 'gold': '#E3A92B'}   # album art, both themes
+ART = {'bg': '#16161A', 'ink': '#F4EFE3', 'red': '#D2421B', 'blue': '#1E44C2', 'gold': '#E3A92B'}   # album art (the record's label too)
+
+
+def cover_art(th):
+    """The hero's sleeve. As on the site, it swaps paper and ink with the theme: dark in light mode, cream in dark mode."""
+    if th is THEMES['light']:
+        return ART
+    return {'bg': th['ink'], 'ink': th['bg'], 'red': th['a_fill'], 'blue': th['b_fill'], 'gold': th['gold']}
 
 
 # ── Helpers ────────────────────────────────────────────────────────────────
@@ -84,21 +91,21 @@ def write(name, content):
 
 
 # ── Hero: the album cover with its record, and the pitch ────────────────────
-def album(x, y, s):
-    """The site's cover art: a dark sleeve with a blue circle, a red circle and a gold bar, the name below."""
+def album(x, y, s, art=ART):
+    """The site's cover art: a sleeve with a blue circle, a red circle and a gold bar, the name below."""
     cid = f'art{x}_{y}'
     return '\n'.join([
         f'<clipPath id="{cid}"><rect x="{x}" y="{y}" width="{s}" height="{s}"/></clipPath>',
-        f'<rect x="{x}" y="{y}" width="{s}" height="{s}" fill="{ART["bg"]}"/>',
+        f'<rect x="{x}" y="{y}" width="{s}" height="{s}" fill="{art["bg"]}"/>',
         f'<g clip-path="url(#{cid})">',
-        f'<circle cx="{x + s * 0.83}" cy="{y + s * 0.19}" r="{s * 0.31}" fill="{ART["blue"]}"/>',
-        f'<circle cx="{x + s * 0.27}" cy="{y + s * 0.49}" r="{s * 0.19}" fill="{ART["red"]}"/>',
-        f'<rect x="{x + s * 0.52}" y="{y + s * 0.22}" width="{s * 0.24}" height="{s * 0.09}" fill="{ART["gold"]}"/>',
+        f'<circle cx="{x + s * 0.83}" cy="{y + s * 0.19}" r="{s * 0.31}" fill="{art["blue"]}"/>',
+        f'<circle cx="{x + s * 0.27}" cy="{y + s * 0.49}" r="{s * 0.19}" fill="{art["red"]}"/>',
+        f'<rect x="{x + s * 0.52}" y="{y + s * 0.22}" width="{s * 0.24}" height="{s * 0.09}" fill="{art["gold"]}"/>',
         '</g>',
-        t(x + 16, y + 26, 'SC-2027', 10, ART['ink'], 400, cls='m', ls=1.4),
-        t(x + 16, y + 40, 'MACHINE LEARNING ENGINEER', 10, ART['ink'], 400, cls='m', ls=1.4),
-        t(x + 14, y + s - 52, 'Shravan', 40, ART['ink'], 900, cls='d', ls=-0.5),
-        t(x + 14, y + s - 16, 'Chandra', 40, ART['ink'], 900, cls='d', ls=-0.5),
+        t(x + 16, y + 26, 'SC-2027', 10, art['ink'], 400, cls='m', ls=1.4),
+        t(x + 16, y + 40, 'MACHINE LEARNING ENGINEER', 10, art['ink'], 400, cls='m', ls=1.4),
+        t(x + 14, y + s - 52, 'Shravan', 40, art['ink'], 900, cls='d', ls=-0.5),
+        t(x + 14, y + s - 16, 'Chandra', 40, art['ink'], 900, cls='d', ls=-0.5),
     ])
 
 
@@ -111,7 +118,7 @@ def record(cx, cy, r):
 
 def hero(th):
     H, s = 320, 272
-    b = [panel(W, H, th), record(24 + s - 40, 24 + s / 2, s / 2 - 6), album(24, 24, s)]
+    b = [panel(W, H, th), record(24 + s - 40, 24 + s / 2, s / 2 - 6), album(24, 24, s, cover_art(th))]
     x = 410
     b.append(t(x, 52, 'THE DEBUT LP · VANCOUVER, BC', 11, th['ink'], 400, cls='m', ls=1.4))
     b.append(t(x, 92, 'I build AI that actually works', 28, th['ink'], 600))
