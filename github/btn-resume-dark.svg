@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 146 34" width="146" height="34" role="img" aria-label="Résumé (PDF)">
+<style>.d{font-family:'Archivo Black','Arial Black',Impact,sans-serif;font-weight:900;text-transform:uppercase}.s{font-family:Newsreader,Georgia,'Times New Roman',serif}.m{font-family:'IBM Plex Mono','SF Mono',ui-monospace,Menlo,Consolas,monospace}</style>
+<rect x="1" y="1" width="144" height="32" fill="#141416" stroke="#EFE7D6" stroke-width="2"/>
+<text x="16" y="21.5" class="m" font-size="13" font-weight="600" fill="#EFE7D6" text-anchor="start">Résumé (PDF)</text>
+<text x="130" y="21.5" class="m" font-size="13" font-weight="600" fill="#EFE7D6" text-anchor="end">↗</text>
+</svg>
